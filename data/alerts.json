@@ -1,11 +1,89 @@
 {
- "updatedAt": "2026-11-28T17:54:18.478Z",
+ "updatedAt": "2026-11-28T18:58:29.522Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
  "refresh": "Cada 15–30 minutos",
  "data": {
   "items": [
+   {
+    "id": "colombia deja dolar semana volatil",
+    "type": "arancel",
+    "title": "Dólar en Colombia : la semana más volátil del año deja la TRM en $3 . 498 , 46",
+    "url": "https://www.portafolio.co/economia/dolar-en-colombia-la-semana-mas-volatil-del-ano-deja-la-trm-en-3-630-507302",
+    "domain": "portafolio.co",
+    "lang": "es",
+    "sourceCountry": "Colombia",
+    "at": "2026-11-28T18:30:00Z",
+    "countries": [
+     "CO"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "bilateral canada modi puts talks ties trade visit",
+    "type": "regulacion",
+    "title": "PM Modi Canada visit puts bilateral ties , trade talks in focus",
+    "url": "https://ianslive.in/pm-modis-canada-visit-puts-bilateral-ties-trade-talks-in-focus--20261128214202",
+    "domain": "ianslive.in",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-11-28T18:30:00Z",
+    "countries": [
+     "CA"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "arab dollar falls iran million near news rial",
+    "type": "sancion",
+    "title": "Arab News | Iran rial falls to near 3 million to US dollar as sanctions , blockade weigh",
+    "url": "https://www.arabnews.com/middle-east/iran-rial-falls-to-near-3-million-to-us-dollar-as-sanctions-blockade-weigh-3014407",
+    "domain": "arabnews.com",
+    "lang": "en",
+    "sourceCountry": "Saudi Arabia",
+    "at": "2026-11-28T17:45:00Z",
+    "countries": [
+     "US",
+     "IR"
+    ],
+    "sectors": [],
+    "severity": "alta"
+   },
+   {
+    "id": "blockade dollar falls iran million near rial sanctions",
+    "type": "sancion",
+    "title": "Iran Rial Falls to Near 3 Million to US Dollar as Sanctions , Blockade Weigh",
+    "url": "https://english.aawsat.com/world/5346669-iran-rial-falls-near-3-million-us-dollar-sanctions-blockade-weigh",
+    "domain": "english.aawsat.com",
+    "lang": "en",
+    "sourceCountry": "Syria",
+    "at": "2026-11-28T17:45:00Z",
+    "countries": [
+     "US",
+     "IR"
+    ],
+    "sectors": [],
+    "severity": "alta"
+   },
+   {
+    "id": "2027 definitiva extiende gobierno hasta importacion mexico noviembre",
+    "type": "arancel",
+    "title": "Gobierno de México extiende hasta noviembre de 2027 la importación definitiva de autos usados de EU",
+    "url": "https://eldiariodesonora.com.mx/mexico/2026/11/28/gobierno-mexico-extiende-hasta-noviembre-2027-importacion-definitiva-autos-usados-eu.html",
+    "domain": "eldiariodesonora.com.mx",
+    "lang": "es",
+    "sourceCountry": "Mexico",
+    "at": "2026-11-28T17:30:00Z",
+    "countries": [
+     "MX",
+     "EU"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
    {
     "id": "accelerate airlangga deal indonesia says tariffs trade",
     "type": "regulacion",
@@ -21,23 +99,6 @@
     ],
     "sectors": [],
     "severity": "media"
-   },
-   {
-    "id": "china chips controls export finds insidious nvidia workarounds",
-    "type": "sancion",
-    "title": "China finds insidious workarounds to export controls on Nvidia chips",
-    "url": "https://nypost.com/2026/11/28/opinion/china-finds-insidious-workarounds-to-export-controls-on-nvidia-chips/",
-    "domain": "nypost.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-28T15:30:00Z",
-    "countries": [
-     "CN"
-    ],
-    "sectors": [
-     "tech"
-    ],
-    "severity": "baja"
    },
    {
     "id": "chemical combat exports myanmar pollution river thailand",
@@ -70,6 +131,23 @@
     "severity": "baja"
    },
    {
+    "id": "china chips controls export finds insidious nvidia workarounds",
+    "type": "sancion",
+    "title": "China finds insidious workarounds to export controls on Nvidia chips",
+    "url": "https://nypost.com/2026/11/28/opinion/china-finds-insidious-workarounds-to-export-controls-on-nvidia-chips/",
+    "domain": "nypost.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-11-28T15:30:00Z",
+    "countries": [
+     "CN"
+    ],
+    "sectors": [
+     "tech"
+    ],
+    "severity": "baja"
+   },
+   {
     "id": "against cooperating iran iraq naval trump warns with",
     "type": "geo",
     "title": "Iran warns Iraq against cooperating with Trump as US naval blockade hurts oil exports",
@@ -86,6 +164,21 @@
      "energia"
     ],
     "severity": "alta"
+   },
+   {
+    "id": "actividad baja comercio encarnacion enfrenta falta jornadas tiempo",
+    "type": "divisa",
+    "title": "El comercio en Encarnación enfrenta jornadas de baja actividad por el mal tiempo y la falta de compradores argentinos",
+    "url": "https://misionesonline.net/2026/11/28/comercio-en-encarnacion/",
+    "domain": "misionesonline.net",
+    "lang": "es",
+    "sourceCountry": "Argentina",
+    "at": "2026-11-28T14:15:00Z",
+    "countries": [
+     "AR"
+    ],
+    "sectors": [],
+    "severity": "baja"
    },
    {
     "id": "biggest economist labels loser president shreds trade trump",
@@ -135,21 +228,6 @@
     "severity": "baja"
    },
    {
-    "id": "amazon billions fedex from government issues refunds tariff",
-    "type": "arancel",
-    "title": "From Amazon to FedEx , US Government Issues Billions in Tariff Refunds to Businesses",
-    "url": "https://www.theepochtimes.com/business/from-amazon-to-fedex-us-government-issues-billions-in-tariff-refunds-to-businesses-6129982",
-    "domain": "theepochtimes.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-28T12:30:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
     "id": "acuerdo comercial controversias rumbo solventadas",
     "type": "arancel",
     "title": "Controversias con EU solventadas rumbo a acuerdo comercial",
@@ -160,6 +238,21 @@
     "at": "2026-11-28T12:30:00Z",
     "countries": [
      "EU"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "amazon billions fedex from government issues refunds tariff",
+    "type": "arancel",
+    "title": "From Amazon to FedEx , US Government Issues Billions in Tariff Refunds to Businesses",
+    "url": "https://www.theepochtimes.com/business/from-amazon-to-fedex-us-government-issues-billions-in-tariff-refunds-to-businesses-6129982",
+    "domain": "theepochtimes.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-11-28T12:30:00Z",
+    "countries": [
+     "US"
     ],
     "sectors": [],
     "severity": "baja"
@@ -336,6 +429,21 @@
     "severity": "baja"
    },
    {
+    "id": "algunos aranceles bajo impuestos lupa ponen republicanos trump",
+    "type": "arancel",
+    "title": "Republicanos ponen bajo la lupa algunos aranceles impuestos por Trump | GDA – Grupo de Diarios América",
+    "url": "https://gda.com/detalle-de-la-noticia/?article=6242890",
+    "domain": "gda.com",
+    "lang": "es",
+    "sourceCountry": "Mexico",
+    "at": "2026-11-28T06:30:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
     "id": "challenge democrats giving opening republicans rethink tariffs trump",
     "type": "regulacion",
     "title": "Republicans rethink tariffs , giving Democrats an opening to challenge Trump",
@@ -383,21 +491,6 @@
     "sectors": [
      "tech"
     ],
-    "severity": "baja"
-   },
-   {
-    "id": "algunos aranceles bajo impuestos lupa ponen republicanos trump",
-    "type": "arancel",
-    "title": "Republicanos ponen bajo la lupa algunos aranceles impuestos por Trump | GDA – Grupo de Diarios América",
-    "url": "https://gda.com/detalle-de-la-noticia/?article=6242890",
-    "domain": "gda.com",
-    "lang": "es",
-    "sourceCountry": "Mexico",
-    "at": "2026-11-28T06:30:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
     "severity": "baja"
    },
    {
@@ -501,21 +594,6 @@
     "severity": "media"
    },
    {
-    "id": "aranceles dividen donald paliza partido republicano tras trump",
-    "type": "regulacion",
-    "title": "Los aranceles de Donald Trump dividen al Partido Republicano tras la paliza en las elecciones legislativas",
-    "url": "https://www.clarin.com/mundo/aranceles-donald-trump-dividen-partido-republicano-paliza-elecciones-legislativas_0_XQpHPiCAFP.html",
-    "domain": "clarin.com",
-    "lang": "es",
-    "sourceCountry": "Argentina",
-    "at": "2026-11-28T02:30:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
     "id": "chapo descarta extradicion isidro negociacion posible sheinbaum vincular",
     "type": "arancel",
     "title": "Sheinbaum descarta vincular posible extradición de El Chapo Isidro con negociación arancelaria de México y EU",
@@ -542,6 +620,21 @@
     "at": "2026-11-28T02:30:00Z",
     "countries": [
      "MX"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "aranceles dividen donald paliza partido republicano tras trump",
+    "type": "arancel",
+    "title": "Los aranceles de Donald Trump dividen al Partido Republicano tras la paliza en las elecciones legislativas",
+    "url": "https://www.clarin.com/mundo/aranceles-donald-trump-dividen-partido-republicano-paliza-elecciones-legislativas_0_XQpHPiCAFP.html",
+    "domain": "clarin.com",
+    "lang": "es",
+    "sourceCountry": "Argentina",
+    "at": "2026-11-28T02:30:00Z",
+    "countries": [
+     "US"
     ],
     "sectors": [],
     "severity": "baja"
@@ -656,21 +749,6 @@
     "severity": "baja"
    },
    {
-    "id": "aranceles busca cerrar colombia gobierno negociacion",
-    "type": "regulacion",
-    "title": "Aranceles de EE . UU . a Colombia : la negociación que busca cerrar el Gobierno",
-    "url": "https://www.elespectador.com/economia/gobierno-espera-eliminar-en-cuatro-meses-el-arancel-para-productos-colombianos-en-ee-uu/",
-    "domain": "elespectador.com",
-    "lang": "es",
-    "sourceCountry": "Colombia",
-    "at": "2026-11-27T22:45:00Z",
-    "countries": [
-     "CO"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
     "id": "amenaza arancelaria contra donald lanza mundo otra trump",
     "type": "arancel",
     "title": "Lanza Donald Trump otra amenaza arancelaria contra el mundo - Almomento | Noticias , información nacional e internacional",
@@ -681,6 +759,21 @@
     "at": "2026-11-27T22:45:00Z",
     "countries": [
      "US"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "aranceles busca cerrar colombia gobierno negociacion",
+    "type": "arancel",
+    "title": "Aranceles de EE . UU . a Colombia : la negociación que busca cerrar el Gobierno",
+    "url": "https://www.elespectador.com/economia/gobierno-espera-eliminar-en-cuatro-meses-el-arancel-para-productos-colombianos-en-ee-uu/",
+    "domain": "elespectador.com",
+    "lang": "es",
+    "sourceCountry": "Colombia",
+    "at": "2026-11-27T22:45:00Z",
+    "countries": [
+     "CO"
     ],
     "sectors": [],
     "severity": "baja"
@@ -4288,14 +4381,10 @@
   ],
   "partialErrors": [
    "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
