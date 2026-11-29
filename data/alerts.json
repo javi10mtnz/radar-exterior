@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T03:38:17.364Z",
+ "updatedAt": "2026-11-29T04:46:45.082Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
@@ -7,8 +7,24 @@
  "data": {
   "items": [
    {
-    "id": "challenge dems leaving open republicans rethink tariffs trump",
+    "id": "acuerdo ampliar colombia diciembre estados firmara para unidos",
     "type": "arancel",
+    "title": "Colombia firmará en diciembre un acuerdo con Estados Unidos para ampliar de 69 % a más de 80 % sus exportaciones libres de aranceles",
+    "url": "https://www.elimparcial.com/mundo/2026/11/28/colombia-firmara-en-diciembre-un-acuerdo-con-estados-unidos-para-ampliar-de-69-a-mas-de-80-sus-exportaciones-libres-de-aranceles/",
+    "domain": "elimparcial.com",
+    "lang": "es",
+    "sourceCountry": "Mexico",
+    "at": "2026-11-29T01:45:00Z",
+    "countries": [
+     "US",
+     "CO"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "challenge dems leaving open republicans rethink tariffs trump",
+    "type": "regulacion",
     "title": "Republicans rethink tariffs , leaving Dems open to challenge Trump",
     "url": "https://www.timesleader.com/business/1766711/republicans-rethink-tariffs-leaving-dems-open-to-challenge-trump",
     "domain": "timesleader.com",
@@ -22,20 +38,19 @@
     "severity": "baja"
    },
    {
-    "id": "acuerdo ampliar colombia diciembre estados firmara para unidos",
+    "id": "beyond defense denmark handshakes india quietly their weld",
     "type": "regulacion",
-    "title": "Colombia firmará en diciembre un acuerdo con Estados Unidos para ampliar de 69 % a más de 80 % sus exportaciones libres de aranceles",
-    "url": "https://www.elimparcial.com/mundo/2026/11/28/colombia-firmara-en-diciembre-un-acuerdo-con-estados-unidos-para-ampliar-de-69-a-mas-de-80-sus-exportaciones-libres-de-aranceles/",
-    "domain": "elimparcial.com",
-    "lang": "es",
-    "sourceCountry": "Mexico",
-    "at": "2026-11-29T01:45:00Z",
+    "title": "Beyond handshakes : India and Denmark quietly weld their defense and supply chains together",
+    "url": "https://english.pravda.ru/news/world/174821-india-denmark-strategic-defense-partnership/",
+    "domain": "english.pravda.ru",
+    "lang": "en",
+    "sourceCountry": "Russia",
+    "at": "2026-11-29T01:15:00Z",
     "countries": [
-     "US",
-     "CO"
+     "IN"
     ],
     "sectors": [],
-    "severity": "media"
+    "severity": "baja"
    },
    {
     "id": "bill brazil cant export financial gold hide rising",
@@ -84,13 +99,13 @@
     "severity": "media"
    },
    {
-    "id": "coercion economic limits policy trade washington",
+    "id": "aranceles eeuu noticias rechazan socios ultimas",
     "type": "arancel",
-    "title": "Washington trade policy and the limits of economic coercion",
-    "url": "https://dailypioneer.com/opinion/washingtons-trade-policy-and-the-limits-of-economic-coercion",
-    "domain": "dailypioneer.com",
-    "lang": "en",
-    "sourceCountry": "India",
+    "title": "Socios de EEUU rechazan aranceles - Últimas Noticias",
+    "url": "https://ultimasnoticias.com.ve/mundo/socios-de-eeuu-rechazan-aranceles/",
+    "domain": "ultimasnoticias.com.ve",
+    "lang": "es",
+    "sourceCountry": "Venezuela",
     "at": "2026-11-28T20:30:00Z",
     "countries": [
      "US"
@@ -99,13 +114,13 @@
     "severity": "baja"
    },
    {
-    "id": "aranceles eeuu noticias rechazan socios ultimas",
-    "type": "arancel",
-    "title": "Socios de EEUU rechazan aranceles - Últimas Noticias",
-    "url": "https://ultimasnoticias.com.ve/mundo/socios-de-eeuu-rechazan-aranceles/",
-    "domain": "ultimasnoticias.com.ve",
-    "lang": "es",
-    "sourceCountry": "Venezuela",
+    "id": "coercion economic limits policy trade washington",
+    "type": "regulacion",
+    "title": "Washington trade policy and the limits of economic coercion",
+    "url": "https://dailypioneer.com/opinion/washingtons-trade-policy-and-the-limits-of-economic-coercion",
+    "domain": "dailypioneer.com",
+    "lang": "en",
+    "sourceCountry": "India",
     "at": "2026-11-28T20:30:00Z",
     "countries": [
      "US"
@@ -131,6 +146,21 @@
     "severity": "media"
    },
    {
+    "id": "cinco empresas explotacion iniciamos procesos quirno sancionatorios siguen",
+    "type": "sancion",
+    "title": "Quirno : Iniciamos cinco procesos sancionatorios a empresas que siguen la explotación ilegal de petróleo en Malvinas",
+    "url": "https://www.perfil.com/politica/quirno-iniciamos-cinco-procesos-sancionatorios-ante-nuevas-empresas-que-siguen-con-mecanismos-ilegales-para-explotar-petroleo-en-malvinas-apWbw4O2Ybv3",
+    "domain": "perfil.com",
+    "lang": "es",
+    "sourceCountry": "Argentina",
+    "at": "2026-11-28T19:45:00Z",
+    "countries": [],
+    "sectors": [
+     "energia"
+    ],
+    "severity": "media"
+   },
+   {
     "id": "costa llega mexico prohibicion relatora rica tras visita",
     "type": "regulacion",
     "title": "Relatora de la ONU llega a México tras prohibición de visita a Costa Rica",
@@ -147,7 +177,7 @@
    },
    {
     "id": "challenge democrats giving opening republicans rethink tariffs trump",
-    "type": "arancel",
+    "type": "regulacion",
     "title": "Republicans rethink tariffs , giving Democrats an opening to challenge Trump",
     "url": "https://www.eldoradonews.com/news/2026/nov/27/republicans-rethink-tariffs-giving-democrats-an/",
     "domain": "eldoradonews.com",
@@ -192,6 +222,21 @@
     "severity": "baja"
    },
    {
+    "id": "bilateral canada modi puts talks ties trade visit",
+    "type": "regulacion",
+    "title": "PM Modi Canada visit puts bilateral ties , trade talks in focus",
+    "url": "https://ianslive.in/pm-modis-canada-visit-puts-bilateral-ties-trade-talks-in-focus--20261128214202",
+    "domain": "ianslive.in",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-11-28T18:30:00Z",
+    "countries": [
+     "CA"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
     "id": "blockade iran port ship targets violating",
     "type": "geo",
     "title": "US targets ship for violating Iran port blockade",
@@ -208,21 +253,6 @@
      "transporte"
     ],
     "severity": "alta"
-   },
-   {
-    "id": "bilateral canada modi puts talks ties trade visit",
-    "type": "regulacion",
-    "title": "PM Modi Canada visit puts bilateral ties , trade talks in focus",
-    "url": "https://ianslive.in/pm-modis-canada-visit-puts-bilateral-ties-trade-talks-in-focus--20261128214202",
-    "domain": "ianslive.in",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-28T18:30:00Z",
-    "countries": [
-     "CA"
-    ],
-    "sectors": [],
-    "severity": "baja"
    },
    {
     "id": "arab dollar falls iran million near news rial",
@@ -307,21 +337,6 @@
     "severity": "alta"
    },
    {
-    "id": "australia city exports eyes food gateway minh premium",
-    "type": "arancel",
-    "title": "Australia eyes Ho Chi Minh City as gateway for premium food exports",
-    "url": "https://news.tuoitre.vn/australia-eyes-ho-chi-minh-city-as-gateway-for-premium-food-exports-103261128211435948.htm",
-    "domain": "news.tuoitre.vn",
-    "lang": "en",
-    "sourceCountry": "",
-    "at": "2026-11-28T17:30:00Z",
-    "countries": [],
-    "sectors": [
-     "alim"
-    ],
-    "severity": "baja"
-   },
-   {
     "id": "2027 definitiva extiende gobierno hasta importacion mexico noviembre",
     "type": "arancel",
     "title": "Gobierno de México extiende hasta noviembre de 2027 la importación definitiva de autos usados de EU",
@@ -338,8 +353,23 @@
     "severity": "media"
    },
    {
-    "id": "accelerate airlangga deal indonesia says tariffs trade",
+    "id": "australia city exports eyes food gateway minh premium",
     "type": "arancel",
+    "title": "Australia eyes Ho Chi Minh City as gateway for premium food exports",
+    "url": "https://news.tuoitre.vn/australia-eyes-ho-chi-minh-city-as-gateway-for-premium-food-exports-103261128211435948.htm",
+    "domain": "news.tuoitre.vn",
+    "lang": "en",
+    "sourceCountry": "",
+    "at": "2026-11-28T17:30:00Z",
+    "countries": [],
+    "sectors": [
+     "alim"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "accelerate airlangga deal indonesia says tariffs trade",
+    "type": "regulacion",
     "title": "US tariffs accelerate Indonesia - EU trade deal , Airlangga says",
     "url": "https://en.antaranews.com/news/446119/us-tariffs-accelerate-indonesia-eu-trade-deal-airlangga-says",
     "domain": "en.antaranews.com",
@@ -352,24 +382,6 @@
     ],
     "sectors": [],
     "severity": "media"
-   },
-   {
-    "id": "against cooperating iran iraq naval trump warns with",
-    "type": "geo",
-    "title": "Iran warns Iraq against cooperating with Trump as US naval blockade hurts oil exports",
-    "url": "https://nypost.com/2026/11/28/world-news/iran-warns-iraq-against-cooperating-with-trump-as-us-naval-blockade-hurts-oil-exports/",
-    "domain": "nypost.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-28T15:30:00Z",
-    "countries": [
-     "US",
-     "IR"
-    ],
-    "sectors": [
-     "energia"
-    ],
-    "severity": "alta"
    },
    {
     "id": "chemical combat exports myanmar pollution river thailand",
@@ -400,6 +412,24 @@
     ],
     "sectors": [],
     "severity": "baja"
+   },
+   {
+    "id": "against cooperating iran iraq naval trump warns with",
+    "type": "geo",
+    "title": "Iran warns Iraq against cooperating with Trump as US naval blockade hurts oil exports",
+    "url": "https://nypost.com/2026/11/28/world-news/iran-warns-iraq-against-cooperating-with-trump-as-us-naval-blockade-hurts-oil-exports/",
+    "domain": "nypost.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-11-28T15:30:00Z",
+    "countries": [
+     "US",
+     "IR"
+    ],
+    "sectors": [
+     "energia"
+    ],
+    "severity": "alta"
    },
    {
     "id": "china chips controls export finds insidious nvidia workarounds",
@@ -4175,22 +4205,6 @@
     "severity": "media"
    },
    {
-    "id": "could deal envoy help proposed says shield taiwan",
-    "type": "regulacion",
-    "title": "Taiwan envoy says proposed deal could help shield Canada from Chinese trade coercion – Brandon Sun",
-    "url": "https://www.brandonsun.com/business/2026/11/23/taiwan-envoy-says-proposed-deal-could-help-shield-canada-from-chinese-trade-coercion",
-    "domain": "brandonsun.com",
-    "lang": "en",
-    "sourceCountry": "Canada",
-    "at": "2026-11-23T21:30:00Z",
-    "countries": [
-     "CN",
-     "CA"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
     "id": "canada curbs pentagon social ties trade troop with",
     "type": "geo",
     "title": "Pentagon curbs troop social ties with Canada as trade war turns personal – NaturalNews . com",
@@ -4265,22 +4279,6 @@
     ],
     "sectors": [],
     "severity": "baja"
-   },
-   {
-    "id": "canada chief faults progress sees talks trade trade",
-    "type": "regulacion",
-    "title": "U . S . trade chief sees progress in trade talks but faults Canada for Beijing - friendly moves",
-    "url": "https://www.cinaradio.com/2026/11/22/u-s-trade-chief-sees-progress-in-trade-talks-but-faults-canada-for-beijing-friendly-moves/",
-    "domain": "cinaradio.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-23T03:30:00Z",
-    "countries": [
-     "CN",
-     "CA"
-    ],
-    "sectors": [],
-    "severity": "media"
    },
    {
     "id": "leaving less lower margins market refining room tanker",
@@ -4427,13 +4425,12 @@
   ],
   "partialErrors": [
    "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "logistica/spanish: fetch failed",
-   "regulacion/english: fetch failed",
    "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "geo/english: fetch failed",
    "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
