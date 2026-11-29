@@ -1,11 +1,74 @@
 {
- "updatedAt": "2026-11-29T13:48:27.540Z",
+ "updatedAt": "2026-11-29T14:57:42.767Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
  "refresh": "Cada 15–30 minutos",
  "data": {
   "items": [
+   {
+    "id": "arms ease exit export rules strict switzerland votes",
+    "type": "regulacion",
+    "title": "Switzerland votes to ease strict arms export rules , exit polls suggest",
+    "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo",
+    "domain": "bbc.co.uk",
+    "lang": "en",
+    "sourceCountry": "United Kingdom",
+    "at": "2026-11-29T14:30:00Z",
+    "countries": [
+     "CH"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "china could potential risk tariffs trade truce",
+    "type": "arancel",
+    "title": "Could potential US tariffs put the US - China trade truce at risk ?",
+    "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/29/could-potential-us-tariffs-put-the-us-china-trade-truce-at-risk",
+    "domain": "thestar.com.my",
+    "lang": "en",
+    "sourceCountry": "Malaysia",
+    "at": "2026-11-29T13:45:00Z",
+    "countries": [
+     "US",
+     "CN"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "businesse have illinois over screwed small tariffs trump",
+    "type": "arancel",
+    "title": "Trump tariffs have screwed over small businesse : Illinois governor urges new Congress to act",
+    "url": "https://timesofindia.indiatimes.com/world/us/trumps-tariffs-have-screwed-over-small-businesses-illinois-governor-urges-new-congress-to-act/articleshow/136268130.cms",
+    "domain": "timesofindia.indiatimes.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-11-29T13:45:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "claim import india news parts rivals says world",
+    "type": "arancel",
+    "title": "World News : India says VW claim rivals import car parts the same way is misleading",
+    "url": "https://www.gdnonline.com:443/Details/1414312",
+    "domain": "gdnonline.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-11-29T13:15:00Z",
+    "countries": [
+     "IN"
+    ],
+    "sectors": [
+     "industria"
+    ],
+    "severity": "baja"
+   },
    {
     "id": "consider easing export rules switzerland test voters weapons",
     "type": "sancion",
@@ -40,6 +103,54 @@
     "severity": "baja"
    },
    {
+    "id": "despite exporters gtri hurt indian regulations regulations small",
+    "type": "arancel",
+    "title": "EU regulations : Web of EU regulations to hurt small Indian exporters despite FTA : GTRI",
+    "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/web-of-eu-regulations-to-hurt-small-indian-exporters-despite-fta-gtri/articleshow/136265368.cms",
+    "domain": "economictimes.indiatimes.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-11-29T12:30:00Z",
+    "countries": [
+     "IN",
+     "EU"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "claim import india misleading parts rivals same says",
+    "type": "arancel",
+    "title": "India says VWs claim rivals import car parts the same way is misleading",
+    "url": "https://www.livemint.com/companies/india-says-vws-claim-rivals-import-car-parts-the-same-way-is-misleading-11795936865271.html",
+    "domain": "livemint.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-11-29T12:30:00Z",
+    "countries": [
+     "IN"
+    ],
+    "sectors": [
+     "industria"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "corridor east economic europe india india middle proposed",
+    "type": "regulacion",
+    "title": "India - Middle East - Europe Economic Corridor : Why the proposed India - West Asia - Europe trade route remains difficult to realise",
+    "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/why-the-proposed-india-west-asia-europe-trade-route-remains-difficult-to-realise/articleshow/136265824.cms",
+    "domain": "economictimes.indiatimes.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-11-29T12:30:00Z",
+    "countries": [
+     "IN"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
     "id": "abarata devaluacion doble efecto encarece exportaciones real turismo",
     "type": "arancel",
     "title": "Doble efecto : la devaluación del real encarece las exportaciones y abarata el turismo en Brasil",
@@ -65,24 +176,6 @@
     "at": "2026-11-29T10:30:00Z",
     "countries": [
      "US"
-    ],
-    "sectors": [
-     "energia"
-    ],
-    "severity": "media"
-   },
-   {
-    "id": "east imports india middle recover russian slide supplies",
-    "type": "sancion",
-    "title": "India Russian oil imports slide as Middle East supplies recover , refiners diversify crude sourcing",
-    "url": "https://www.moneycontrol.com/news/business/india-s-russian-oil-imports-slide-as-middle-east-supplies-recover-refiners-diversify-crude-sourcing-14091172.html",
-    "domain": "moneycontrol.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-29T10:15:00Z",
-    "countries": [
-     "IN",
-     "RU"
     ],
     "sectors": [
      "energia"
@@ -122,19 +215,21 @@
     "severity": "baja"
    },
    {
-    "id": "crashes currency dollar historic iranian million surges towards",
+    "id": "east imports india middle recover russian slide supplies",
     "type": "sancion",
-    "title": "Iranian Currency crashes to Historic Low as US Dollar surges towards 3 Million Rials",
-    "url": "https://en.dailypakistan.com.pk/29-Nov-2026/iranian-currency-crashes-to-historic-low-as-us-dollar-surges-towards-3-million-rials",
-    "domain": "en.dailypakistan.com.pk",
+    "title": "India Russian oil imports slide as Middle East supplies recover , refiners diversify crude sourcing",
+    "url": "https://www.moneycontrol.com/news/business/india-s-russian-oil-imports-slide-as-middle-east-supplies-recover-refiners-diversify-crude-sourcing-14091172.html",
+    "domain": "moneycontrol.com",
     "lang": "en",
-    "sourceCountry": "Pakistan",
-    "at": "2026-11-29T09:30:00Z",
+    "sourceCountry": "India",
+    "at": "2026-11-29T10:15:00Z",
     "countries": [
-     "US",
-     "IR"
+     "IN",
+     "RU"
     ],
-    "sectors": [],
+    "sectors": [
+     "energia"
+    ],
     "severity": "media"
    },
    {
@@ -153,6 +248,22 @@
      "alim"
     ],
     "severity": "baja"
+   },
+   {
+    "id": "crashes currency dollar historic iranian million surges towards",
+    "type": "sancion",
+    "title": "Iranian Currency crashes to Historic Low as US Dollar surges towards 3 Million Rials",
+    "url": "https://en.dailypakistan.com.pk/29-Nov-2026/iranian-currency-crashes-to-historic-low-as-us-dollar-surges-towards-3-million-rials",
+    "domain": "en.dailypakistan.com.pk",
+    "lang": "en",
+    "sourceCountry": "Pakistan",
+    "at": "2026-11-29T09:30:00Z",
+    "countries": [
+     "US",
+     "IR"
+    ],
+    "sectors": [],
+    "severity": "media"
    },
    {
     "id": "back handing money prices raised some tariff they",
@@ -344,7 +455,7 @@
    },
    {
     "id": "challenge dems leaving open republicans rethink tariffs trump",
-    "type": "arancel",
+    "type": "regulacion",
     "title": "Republicans rethink tariffs , leaving Dems open to challenge Trump",
     "url": "https://www.timesleader.com/business/1766711/republicans-rethink-tariffs-leaving-dems-open-to-challenge-trump",
     "domain": "timesleader.com",
@@ -353,21 +464,6 @@
     "at": "2026-11-29T01:45:00Z",
     "countries": [
      "US"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "bill brazil cant export financial gold hide rising",
-    "type": "divisa",
-    "title": "Brazil Export Gold Cant Hide the Rising Financial Bill : A Fragile Foundation Revealed",
-    "url": "https://english.pravda.ru/news/world/174773-brazil-fragile-export-gold/",
-    "domain": "english.pravda.ru",
-    "lang": "en",
-    "sourceCountry": "Russia",
-    "at": "2026-11-29T01:15:00Z",
-    "countries": [
-     "BR"
     ],
     "sectors": [],
     "severity": "baja"
@@ -383,6 +479,21 @@
     "at": "2026-11-29T01:15:00Z",
     "countries": [
      "IN"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "bill brazil cant export financial gold hide rising",
+    "type": "divisa",
+    "title": "Brazil Export Gold Cant Hide the Rising Financial Bill : A Fragile Foundation Revealed",
+    "url": "https://english.pravda.ru/news/world/174773-brazil-fragile-export-gold/",
+    "domain": "english.pravda.ru",
+    "lang": "en",
+    "sourceCountry": "Russia",
+    "at": "2026-11-29T01:15:00Z",
+    "countries": [
+     "BR"
     ],
     "sectors": [],
     "severity": "baja"
@@ -434,6 +545,21 @@
     "severity": "baja"
    },
    {
+    "id": "coercion economic limits policy trade washington",
+    "type": "regulacion",
+    "title": "Washington trade policy and the limits of economic coercion",
+    "url": "https://dailypioneer.com/opinion/washingtons-trade-policy-and-the-limits-of-economic-coercion",
+    "domain": "dailypioneer.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-11-28T20:30:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
     "id": "iran iran strikes tanker trade",
     "type": "geo",
     "title": "Iran War Day 274 : U . S ., Iran Trade Tanker Strikes",
@@ -449,21 +575,6 @@
      "transporte"
     ],
     "severity": "media"
-   },
-   {
-    "id": "coercion economic limits policy trade washington",
-    "type": "arancel",
-    "title": "Washington trade policy and the limits of economic coercion",
-    "url": "https://dailypioneer.com/opinion/washingtons-trade-policy-and-the-limits-of-economic-coercion",
-    "domain": "dailypioneer.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-28T20:30:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "baja"
    },
    {
     "id": "costa llega mexico prohibicion relatora rica tras visita",
@@ -497,7 +608,7 @@
    },
    {
     "id": "challenge democrats giving opening republicans rethink tariffs trump",
-    "type": "arancel",
+    "type": "regulacion",
     "title": "Republicans rethink tariffs , giving Democrats an opening to challenge Trump",
     "url": "https://www.eldoradonews.com/news/2026/nov/27/republicans-rethink-tariffs-giving-democrats-an/",
     "domain": "eldoradonews.com",
@@ -542,6 +653,21 @@
     "severity": "baja"
    },
    {
+    "id": "bilateral canada modi puts talks ties trade visit",
+    "type": "regulacion",
+    "title": "PM Modi Canada visit puts bilateral ties , trade talks in focus",
+    "url": "https://ianslive.in/pm-modis-canada-visit-puts-bilateral-ties-trade-talks-in-focus--20261128214202",
+    "domain": "ianslive.in",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-11-28T18:30:00Z",
+    "countries": [
+     "CA"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
     "id": "blockade iran port ship targets violating",
     "type": "geo",
     "title": "US targets ship for violating Iran port blockade",
@@ -558,21 +684,6 @@
      "transporte"
     ],
     "severity": "alta"
-   },
-   {
-    "id": "bilateral canada modi puts talks ties trade visit",
-    "type": "regulacion",
-    "title": "PM Modi Canada visit puts bilateral ties , trade talks in focus",
-    "url": "https://ianslive.in/pm-modis-canada-visit-puts-bilateral-ties-trade-talks-in-focus--20261128214202",
-    "domain": "ianslive.in",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-28T18:30:00Z",
-    "countries": [
-     "CA"
-    ],
-    "sectors": [],
-    "severity": "baja"
    },
    {
     "id": "arab dollar falls iran million near news rial",
@@ -2575,39 +2686,6 @@
     "severity": "media"
    },
    {
-    "id": "calls china copenhagen false post premise reasoning tariff",
-    "type": "arancel",
-    "title": "China calls US tariff reasoning a false premise - The Copenhagen Post",
-    "url": "https://cphpost.dk/2026-11-26/global/china-calls-us-tariff-reasoning-a-false-premise/",
-    "domain": "cphpost.dk",
-    "lang": "en",
-    "sourceCountry": "Denmark",
-    "at": "2026-11-26T12:45:00Z",
-    "countries": [
-     "US",
-     "CN"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "aranceles china economias hasta impuso india otras trump",
-    "type": "arancel",
-    "title": "Trump impuso aranceles de hasta 20 % a China , India y otras 12 economías",
-    "url": "https://www.anroca.com.ar/noticias/2026/11/26/234297-trump-impuso-aranceles-de-hasta-20por_ciento-a-china-india-y-otras-12-economias",
-    "domain": "anroca.com.ar",
-    "lang": "es",
-    "sourceCountry": "Argentina",
-    "at": "2026-11-26T06:15:00Z",
-    "countries": [
-     "US",
-     "CN",
-     "IN"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
     "id": "bargaining calls coercive gtri section tariff tool under",
     "type": "regulacion",
     "title": "GTRI calls US tariff under Section 301 coercive bargaining tool , urges India to reject it",
@@ -4376,40 +4454,6 @@
     "severity": "media"
    },
    {
-    "id": "back committed india kingdom pullback push trade united",
-    "type": "regulacion",
-    "title": "No pullback , push back : India committed to united kingdom trade deal concessions on Scotch , says Commerce Secretary",
-    "url": "http://www.theuknews.com/news/279450937/no-pullback-push-back-india-committed-to-uk-trade-deal-concessions-on-scotch-says-commerce-secretary",
-    "domain": "theuknews.com",
-    "lang": "en",
-    "sourceCountry": "United Kingdom",
-    "at": "2026-11-23T22:30:00Z",
-    "countries": [
-     "GB",
-     "IN"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "bulk dispute india rollback scotch tariff technical working",
-    "type": "regulacion",
-    "title": "India working on technical fix to bulk Scotch tariff dispute , no rollback of united kingdom trade pact commitments : Commerce Secretary",
-    "url": "http://www.theuknews.com/news/279450921/india-working-on-technical-fix-to-bulk-scotch-tariff-dispute-no-rollback-of-uk-trade-pact-commitments-commerce-secretary",
-    "domain": "theuknews.com",
-    "lang": "en",
-    "sourceCountry": "United Kingdom",
-    "at": "2026-11-23T22:30:00Z",
-    "countries": [
-     "GB",
-     "IN"
-    ],
-    "sectors": [
-     "tech"
-    ],
-    "severity": "media"
-   },
-   {
     "id": "canada curbs pentagon social ties trade troop with",
     "type": "geo",
     "title": "Pentagon curbs troop social ties with Canada as trade war turns personal – NaturalNews . com",
@@ -4580,10 +4624,13 @@
    }
   ],
   "partialErrors": [
-   "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "logistica/spanish: fetch failed",
-   "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
