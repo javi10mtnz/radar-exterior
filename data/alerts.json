@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T21:56:48.296Z",
+ "updatedAt": "2026-11-29T22:56:33.110Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
@@ -34,6 +34,21 @@
     "sectors": [
      "transporte"
     ],
+    "severity": "baja"
+   },
+   {
+    "id": "expensive failed lives making more tariffs trump",
+    "type": "regulacion",
+    "title": "Pro / Con : Trump failed tariffs are making our lives more expensive",
+    "url": "https://www.duluthnewstribune.com/opinion/columns/pro-con-trumps-failed-tariffs-are-making-our-lives-more-expensive",
+    "domain": "duluthnewstribune.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-11-29T19:30:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
     "severity": "baja"
    },
    {
@@ -179,6 +194,21 @@
     "severity": "alta"
    },
    {
+    "id": "baltic exchange insights shipping",
+    "type": "logistica",
+    "title": "Baltic Exchange Shipping Insights",
+    "url": "https://www.businesstimes.com.sg/international/baltic-exchange-shipping-insights97",
+    "domain": "businesstimes.com.sg",
+    "lang": "en",
+    "sourceCountry": "Singapore",
+    "at": "2026-11-29T18:15:00Z",
+    "countries": [],
+    "sectors": [
+     "transporte"
+    ],
+    "severity": "baja"
+   },
+   {
     "id": "cuba retirar sanciones urge",
     "type": "sancion",
     "title": "OMS urge a EU retirar sanciones a Cuba",
@@ -256,7 +286,7 @@
    },
    {
     "id": "allies back china escalates naturalnews push tariff trump",
-    "type": "arancel",
+    "type": "regulacion",
     "title": "Trump tariff war escalates as China , EU and allies push back – NaturalNews . com",
     "url": "https://www.naturalnews.com/2026-11-29-tariff-war-escalates-china-eu-allies-push-back.html",
     "domain": "naturalnews.com",
@@ -352,6 +382,24 @@
     "severity": "baja"
    },
    {
+    "id": "crude freight indian lock raises refiners tankers volatility",
+    "type": "logistica",
+    "title": "Indian refiners lock in tankers as freight volatility raises crude import costs",
+    "url": "https://www.businesstimes.com.sg/international/global/indian-refiners-lock-tankers-freight-volatility-raises-crude-import-costs",
+    "domain": "businesstimes.com.sg",
+    "lang": "en",
+    "sourceCountry": "Singapore",
+    "at": "2026-11-29T13:15:00Z",
+    "countries": [
+     "IN"
+    ],
+    "sectors": [
+     "energia",
+     "transporte"
+    ],
+    "severity": "baja"
+   },
+   {
     "id": "claim import india news parts rivals says world",
     "type": "arancel",
     "title": "World News : India says VW claim rivals import car parts the same way is misleading",
@@ -381,24 +429,6 @@
      "CH"
     ],
     "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "crude freight indian lock raises refiners tankers volatility",
-    "type": "logistica",
-    "title": "Indian refiners lock in tankers as freight volatility raises crude import costs",
-    "url": "https://www.businesstimes.com.sg/international/global/indian-refiners-lock-tankers-freight-volatility-raises-crude-import-costs",
-    "domain": "businesstimes.com.sg",
-    "lang": "en",
-    "sourceCountry": "Singapore",
-    "at": "2026-11-29T13:15:00Z",
-    "countries": [
-     "IN"
-    ],
-    "sectors": [
-     "energia",
-     "transporte"
-    ],
     "severity": "baja"
    },
    {
@@ -451,7 +481,7 @@
    },
    {
     "id": "abarata devaluacion doble efecto encarece exportaciones real turismo",
-    "type": "arancel",
+    "type": "divisa",
     "title": "Doble efecto : la devaluación del real encarece las exportaciones y abarata el turismo en Brasil",
     "url": "http://www.eldia.com/politica-y-economia/doble-efecto-la-devaluacion-del-real-encarece-las-exportaciones-y-abarata-el-turismo-en-brasil-politica-y-economia_1795928575",
     "domain": "eldia.com",
@@ -475,6 +505,24 @@
     "at": "2026-11-29T10:30:00Z",
     "countries": [
      "US"
+    ],
+    "sectors": [
+     "energia"
+    ],
+    "severity": "media"
+   },
+   {
+    "id": "east imports india middle recover russian slide supplies",
+    "type": "logistica",
+    "title": "India Russian oil imports slide as Middle East supplies recover , refiners diversify crude sourcing",
+    "url": "https://www.moneycontrol.com/news/business/india-s-russian-oil-imports-slide-as-middle-east-supplies-recover-refiners-diversify-crude-sourcing-14091172.html",
+    "domain": "moneycontrol.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-11-29T10:15:00Z",
+    "countries": [
+     "IN",
+     "RU"
     ],
     "sectors": [
      "energia"
@@ -512,24 +560,6 @@
      "energia"
     ],
     "severity": "baja"
-   },
-   {
-    "id": "east imports india middle recover russian slide supplies",
-    "type": "sancion",
-    "title": "India Russian oil imports slide as Middle East supplies recover , refiners diversify crude sourcing",
-    "url": "https://www.moneycontrol.com/news/business/india-s-russian-oil-imports-slide-as-middle-east-supplies-recover-refiners-diversify-crude-sourcing-14091172.html",
-    "domain": "moneycontrol.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-29T10:15:00Z",
-    "countries": [
-     "IN",
-     "RU"
-    ],
-    "sectors": [
-     "energia"
-    ],
-    "severity": "media"
    },
    {
     "id": "crashes currency dollar historic iranian million surges towards",
@@ -580,23 +610,8 @@
     "severity": "baja"
    },
    {
-    "id": "chief cuba lift sanctions urges",
-    "type": "sancion",
-    "title": "WHO Chief Urges US to Lift Sanctions on Cuba",
-    "url": "https://arynews.tv/who-chief-urges-us-lift-sanctions-cuba",
-    "domain": "arynews.tv",
-    "lang": "en",
-    "sourceCountry": "Pakistan",
-    "at": "2026-11-29T07:15:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
     "id": "asia imports india recover russian slide supplies west",
-    "type": "sancion",
+    "type": "logistica",
     "title": "India Russian oil imports slide as West Asia supplies recover , refiners diversify crude sourcing",
     "url": "https://www.thehindubusinessline.com/economy/indias-russian-oil-imports-slide-as-west-asia-supplies-recover-refiners-diversify-crude-sourcing/article71757023.ece",
     "domain": "thehindubusinessline.com",
@@ -610,6 +625,21 @@
     "sectors": [
      "energia"
     ],
+    "severity": "media"
+   },
+   {
+    "id": "chief cuba lift sanctions urges",
+    "type": "sancion",
+    "title": "WHO Chief Urges US to Lift Sanctions on Cuba",
+    "url": "https://arynews.tv/who-chief-urges-us-lift-sanctions-cuba",
+    "domain": "arynews.tv",
+    "lang": "en",
+    "sourceCountry": "Pakistan",
+    "at": "2026-11-29T07:15:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
     "severity": "media"
    },
    {
@@ -644,7 +674,7 @@
    },
    {
     "id": "crude cuts diversify imports india refiners russian sourcing",
-    "type": "sancion",
+    "type": "logistica",
     "title": "India cuts Russian oil imports as refiners diversify crude oil sourcing",
     "url": "https://www.business-standard.com/economy/news/india-cuts-russian-oil-imports-as-refiners-diversify-crude-oil-sourcing-126112900130_1.html",
     "domain": "business-standard.com",
@@ -737,6 +767,21 @@
     "severity": "baja"
    },
    {
+    "id": "challenge dems leaving open republicans rethink tariffs trump",
+    "type": "regulacion",
+    "title": "Republicans rethink tariffs , leaving Dems open to challenge Trump",
+    "url": "https://www.timesleader.com/business/1766711/republicans-rethink-tariffs-leaving-dems-open-to-challenge-trump",
+    "domain": "timesleader.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-11-29T01:45:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
     "id": "acuerdo ampliar colombia diciembre estados firmara para unidos",
     "type": "arancel",
     "title": "Colombia firmará en diciembre un acuerdo con Estados Unidos para ampliar de 69 % a más de 80 % sus exportaciones libres de aranceles",
@@ -751,21 +796,6 @@
     ],
     "sectors": [],
     "severity": "media"
-   },
-   {
-    "id": "challenge dems leaving open republicans rethink tariffs trump",
-    "type": "regulacion",
-    "title": "Republicans rethink tariffs , leaving Dems open to challenge Trump",
-    "url": "https://www.timesleader.com/business/1766711/republicans-rethink-tariffs-leaving-dems-open-to-challenge-trump",
-    "domain": "timesleader.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-29T01:45:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "baja"
    },
    {
     "id": "beyond defense denmark handshakes india quietly their weld",
@@ -4749,33 +4779,16 @@
     ],
     "sectors": [],
     "severity": "baja"
-   },
-   {
-    "id": "leaving less lower margins market refining room tanker",
-    "type": "logistica",
-    "title": "Tanker Market : Lower Refining Margins Leaving Less Room to Pay for Freight | Hellenic Shipping News Worldwide",
-    "url": "https://www.hellenicshippingnews.com/tanker-market-lower-refining-margins-leaving-less-room-to-pay-for-freight/",
-    "domain": "hellenicshippingnews.com",
-    "lang": "en",
-    "sourceCountry": "China",
-    "at": "2026-11-22T22:30:00Z",
-    "countries": [],
-    "sectors": [
-     "transporte"
-    ],
-    "severity": "baja"
    }
   ],
   "partialErrors": [
-   "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "arancel/english: fetch failed",
+   "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
+   "geo/english: fetch failed"
   ]
  }
 }
