@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T08:36:51.802Z",
+ "updatedAt": "2026-11-29T09:34:48.048Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
@@ -61,6 +61,22 @@
     "severity": "media"
    },
    {
+    "id": "acuerdo aranceles colombia diciembre eliminar firmar para preve",
+    "type": "arancel",
+    "title": "Colombia prevé firmar en diciembre acuerdo con EU para eliminar aranceles – Periódico Zócalo",
+    "url": "https://www.zocalo.com.mx/colombia-preve-firmar-en-diciembre-acuerdo-con-eu-para-eliminar-aranceles/",
+    "domain": "zocalo.com.mx",
+    "lang": "es",
+    "sourceCountry": "Mexico",
+    "at": "2026-11-29T05:15:00Z",
+    "countries": [
+     "CO",
+     "EU"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
     "id": "acuerdo ampliar colombia diciembre estados firmara para unidos",
     "type": "arancel",
     "title": "Colombia firmará en diciembre un acuerdo con Estados Unidos para ampliar de 69 % a más de 80 % sus exportaciones libres de aranceles",
@@ -92,21 +108,6 @@
     "severity": "baja"
    },
    {
-    "id": "beyond defense denmark handshakes india quietly their weld",
-    "type": "regulacion",
-    "title": "Beyond handshakes : India and Denmark quietly weld their defense and supply chains together",
-    "url": "https://english.pravda.ru/news/world/174821-india-denmark-strategic-defense-partnership/",
-    "domain": "english.pravda.ru",
-    "lang": "en",
-    "sourceCountry": "Russia",
-    "at": "2026-11-29T01:15:00Z",
-    "countries": [
-     "IN"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
     "id": "bill brazil cant export financial gold hide rising",
     "type": "divisa",
     "title": "Brazil Export Gold Cant Hide the Rising Financial Bill : A Fragile Foundation Revealed",
@@ -117,6 +118,21 @@
     "at": "2026-11-29T01:15:00Z",
     "countries": [
      "BR"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "beyond defense denmark handshakes india quietly their weld",
+    "type": "regulacion",
+    "title": "Beyond handshakes : India and Denmark quietly weld their defense and supply chains together",
+    "url": "https://english.pravda.ru/news/world/174821-india-denmark-strategic-defense-partnership/",
+    "domain": "english.pravda.ru",
+    "lang": "en",
+    "sourceCountry": "Russia",
+    "at": "2026-11-29T01:15:00Z",
+    "countries": [
+     "IN"
     ],
     "sectors": [],
     "severity": "baja"
@@ -4512,16 +4528,15 @@
    }
   ],
   "partialErrors": [
-   "arancel/english: fetch failed",
-   "arancel/spanish: fetch failed",
+   "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "sancion/english: fetch failed",
-   "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "regulacion/spanish: fetch failed",
-   "divisa/english: This operation was aborted",
+   "sancion/spanish: fetch failed",
+   "logistica/english: fetch failed",
+   "logistica/spanish: fetch failed",
+   "regulacion/english: fetch failed",
+   "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
+   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
 }
