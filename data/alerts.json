@@ -1,11 +1,26 @@
 {
- "updatedAt": "2026-11-29T20:58:00.425Z",
+ "updatedAt": "2026-11-29T21:56:48.296Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
  "refresh": "Cada 15–30 minutos",
  "data": {
   "items": [
+   {
+    "id": "another currency hits iran mideast news other record",
+    "type": "geo",
+    "title": "Iran currency hits another record low , and other Mideast news",
+    "url": "https://www.mesabitribune.com/ap/business/irans-currency-hits-another-record-low-and-other-mideast-news/article_57cdaa97-b045-558f-8996-6b98bd38d3dd.html",
+    "domain": "mesabitribune.com",
+    "lang": "en",
+    "sourceCountry": "",
+    "at": "2026-11-29T21:30:00Z",
+    "countries": [
+     "IR"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
    {
     "id": "best echidna here idea maybe telling universe were",
     "type": "sancion",
@@ -22,19 +37,19 @@
     "severity": "baja"
    },
    {
-    "id": "another currency hits iran mideast news other record",
-    "type": "sancion",
-    "title": "Iran currency hits another record low , and other Mideast news",
-    "url": "http://www.hngnews.com/nation_world/irans-currency-hits-another-record-low-and-other-mideast-news/article_25c5364a-bfb6-5714-ae01-3a4c7dcfbb33.html",
-    "domain": "hngnews.com",
+    "id": "currency dollar grim hits iran milestone million rials",
+    "type": "geo",
+    "title": "Iran currency hits grim new milestone of 3 million rials to the dollar – The Frontier Post",
+    "url": "https://thefrontierpost.com/irans-currency-hits-grim-new-milestone-of-3-million-rials-to-the-dollar/",
+    "domain": "thefrontierpost.com",
     "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-29T19:30:00Z",
+    "sourceCountry": "Pakistan",
+    "at": "2026-11-29T18:45:00Z",
     "countries": [
      "IR"
     ],
     "sectors": [],
-    "severity": "media"
+    "severity": "baja"
    },
    {
     "id": "approve arms easing export rules swiss voters western",
@@ -47,21 +62,6 @@
     "at": "2026-11-29T18:45:00Z",
     "countries": [
      "CH"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "currency dollar grim hits iran milestone million rials",
-    "type": "sancion",
-    "title": "Iran currency hits grim new milestone of 3 million rials to the dollar – The Frontier Post",
-    "url": "https://thefrontierpost.com/irans-currency-hits-grim-new-milestone-of-3-million-rials-to-the-dollar/",
-    "domain": "thefrontierpost.com",
-    "lang": "en",
-    "sourceCountry": "Pakistan",
-    "at": "2026-11-29T18:45:00Z",
-    "countries": [
-     "IR"
     ],
     "sectors": [],
     "severity": "baja"
@@ -98,7 +98,7 @@
    },
    {
     "id": "currency iran mideast news other reaches record",
-    "type": "sancion",
+    "type": "geo",
     "title": "Iran currency reaches a record low , and other Mideast news",
     "url": "https://www.wdbo.com/news/world/israel-shoots-kills/4NHNTAVW5MYOXGAY53SIFJGFSQ/",
     "domain": "wdbo.com",
@@ -110,6 +110,24 @@
     ],
     "sectors": [],
     "severity": "media"
+   },
+   {
+    "id": "analyst arab blockade constitutes crime iranian ports",
+    "type": "geo",
+    "title": "US blockade of Iranian ports constitutes war crime : Arab analyst",
+    "url": "https://article.wn.com/view/2026/11/29/US_blockade_of_Iranian_ports_constitutes_war_crime_Arab_anal/",
+    "domain": "article.wn.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-11-29T18:30:00Z",
+    "countries": [
+     "US",
+     "IR"
+    ],
+    "sectors": [
+     "transporte"
+    ],
+    "severity": "alta"
    },
    {
     "id": "dollar economic food freefall iran million nears rial",
@@ -127,24 +145,6 @@
      "alim"
     ],
     "severity": "baja"
-   },
-   {
-    "id": "analyst arab blockade constitutes crime iranian ports",
-    "type": "sancion",
-    "title": "US blockade of Iranian ports constitutes war crime : Arab analyst",
-    "url": "https://article.wn.com/view/2026/11/29/US_blockade_of_Iranian_ports_constitutes_war_crime_Arab_anal/",
-    "domain": "article.wn.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-29T18:30:00Z",
-    "countries": [
-     "US",
-     "IR"
-    ],
-    "sectors": [
-     "transporte"
-    ],
-    "severity": "alta"
    },
    {
     "id": "association biggest care dead iran obstacle sanctions thalassemia",
@@ -209,21 +209,6 @@
     "severity": "baja"
    },
    {
-    "id": "eases export rules switzerland weaponry",
-    "type": "sancion",
-    "title": "Switzerland eases weaponry export rules",
-    "url": "https://www.wsbradio.com/news/business/swiss-voters-approve/UMJC2RWKK455NN3SGIJFELFT2U/",
-    "domain": "wsbradio.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-29T16:45:00Z",
-    "countries": [
-     "CH"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
     "id": "central could from notes push taiwan tariff uncertainty",
     "type": "geo",
     "title": "Notes from Central Taiwan : US tariff uncertainty could push Taiwanese firms to diversify production",
@@ -239,8 +224,23 @@
     "severity": "baja"
    },
    {
-    "id": "blockade currency deepens historic hits iran panicking theyre",
+    "id": "eases export rules switzerland weaponry",
     "type": "sancion",
+    "title": "Switzerland eases weaponry export rules",
+    "url": "https://www.wsbradio.com/news/business/swiss-voters-approve/UMJC2RWKK455NN3SGIJFELFT2U/",
+    "domain": "wsbradio.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-11-29T16:45:00Z",
+    "countries": [
+     "CH"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "blockade currency deepens historic hits iran panicking theyre",
+    "type": "geo",
     "title": "Theyre panicking : Iran currency hits historic low as US blockade deepens economi",
     "url": "https://www.ynetnews.com/article/h1b1h9fjmx",
     "domain": "ynetnews.com",
@@ -4764,31 +4764,18 @@
      "transporte"
     ],
     "severity": "baja"
-   },
-   {
-    "id": "against case europe germany shelved shield thirty years",
-    "type": "sancion",
-    "title": "One case in thirty years : how Germany shelved Europe shield against US sanctions - On Line Opinion",
-    "url": "https://www.onlineopinion.com.au/view.asp?article=24260",
-    "domain": "onlineopinion.com.au",
-    "lang": "en",
-    "sourceCountry": "Australia",
-    "at": "2026-11-22T21:30:00Z",
-    "countries": [
-     "US",
-     "DE"
-    ],
-    "sectors": [],
-    "severity": "alta"
    }
   ],
   "partialErrors": [
    "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/spanish: fetch failed",
-   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
+   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
 }
