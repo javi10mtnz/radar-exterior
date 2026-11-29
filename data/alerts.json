@@ -1,11 +1,65 @@
 {
- "updatedAt": "2026-11-29T04:46:45.082Z",
+ "updatedAt": "2026-11-29T08:36:51.802Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
  "refresh": "Cada 15–30 minutos",
  "data": {
   "items": [
+   {
+    "id": "asia imports india recover russian slide supplies west",
+    "type": "logistica",
+    "title": "India Russian oil imports slide as West Asia supplies recover , refiners diversify crude sourcing",
+    "url": "https://www.thehindubusinessline.com/economy/indias-russian-oil-imports-slide-as-west-asia-supplies-recover-refiners-diversify-crude-sourcing/article71757023.ece",
+    "domain": "thehindubusinessline.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-11-29T07:15:00Z",
+    "countries": [
+     "IN",
+     "RU"
+    ],
+    "sectors": [
+     "energia"
+    ],
+    "severity": "media"
+   },
+   {
+    "id": "east imports india middle recover russian slide supplies",
+    "type": "logistica",
+    "title": "India Russian oil imports slide as Middle East supplies recover , refiners diversify crude sourcing",
+    "url": "https://www.dailyexcelsior.com/indias-russian-oil-imports-slide-as-middle-east-supplies-recover-refiners-diversify-crude-sourcing/",
+    "domain": "dailyexcelsior.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-11-29T06:30:00Z",
+    "countries": [
+     "IN",
+     "RU"
+    ],
+    "sectors": [
+     "energia"
+    ],
+    "severity": "media"
+   },
+   {
+    "id": "crude cuts diversify imports india refiners russian sourcing",
+    "type": "logistica",
+    "title": "India cuts Russian oil imports as refiners diversify crude oil sourcing",
+    "url": "https://www.business-standard.com/economy/news/india-cuts-russian-oil-imports-as-refiners-diversify-crude-oil-sourcing-126112900130_1.html",
+    "domain": "business-standard.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-11-29T05:45:00Z",
+    "countries": [
+     "IN",
+     "RU"
+    ],
+    "sectors": [
+     "energia"
+    ],
+    "severity": "media"
+   },
    {
     "id": "acuerdo ampliar colombia diciembre estados firmara para unidos",
     "type": "arancel",
@@ -494,6 +548,40 @@
     "severity": "baja"
    },
    {
+    "id": "china first logistics revenue rises sector trillion yuan",
+    "type": "logistica",
+    "title": "China logistics sector revenue rises 4 . 2 % to 12 . 3 trillion yuan in first 10 months",
+    "url": "https://www.globaltimes.cn/page/202611/1375220.shtml",
+    "domain": "globaltimes.cn",
+    "lang": "en",
+    "sourceCountry": "China",
+    "at": "2026-11-28T12:45:00Z",
+    "countries": [
+     "CN"
+    ],
+    "sectors": [
+     "transporte"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "advisor annual bill energy highlights import india trillion",
+    "type": "logistica",
+    "title": "India ₹6 - 7 Trillion Annual Energy Import Bill : PM Advisor Highlights Vulnerability",
+    "url": "https://www.rediff.com/business/report/indias-6-7-trillion-annual-energy-import-bill-pms-advisor-highlights-vulnerability/20261128.htm",
+    "domain": "rediff.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-11-28T12:45:00Z",
+    "countries": [
+     "IN"
+    ],
+    "sectors": [
+     "energia"
+    ],
+    "severity": "baja"
+   },
+   {
     "id": "deepen denmark economic explore india ties trade ways",
     "type": "regulacion",
     "title": "India , Denmark explore ways to deepen trade and economic ties : Piyush Goyal",
@@ -536,6 +624,21 @@
      "US"
     ],
     "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "bills freight hormuz impact import maritime risks strait",
+    "type": "logistica",
+    "title": "Strait of Hormuz risks may impact oil import bills , maritime freight rates : Finance Ministry",
+    "url": "https://ianslive.in/strait-of-hormuz-risks-may-impact-oil-import-bills-maritime-freight-rates-finance-ministry--20261128150848",
+    "domain": "ianslive.in",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-11-28T10:45:00Z",
+    "countries": [],
+    "sectors": [
+     "transporte"
+    ],
     "severity": "baja"
    },
    {
@@ -582,21 +685,6 @@
     ],
     "sectors": [
      "alim",
-     "transporte"
-    ],
-    "severity": "baja"
-   },
-   {
-    "id": "bills freight hormuz impact import maritime risks strait",
-    "type": "logistica",
-    "title": "Strait of Hormuz risks may impact oil import bills , maritime freight rates : Finance Ministry",
-    "url": "https://ianslive.in/strait-of-hormuz-risks-may-impact-oil-import-bills-maritime-freight-rates-finance-ministry--20261128150848",
-    "domain": "ianslive.in",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-28T10:45:00Z",
-    "countries": [],
-    "sectors": [
      "transporte"
     ],
     "severity": "baja"
@@ -4424,13 +4512,15 @@
    }
   ],
   "partialErrors": [
-   "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "arancel/english: fetch failed",
+   "arancel/spanish: fetch failed",
+   "sancion/english: fetch failed",
+   "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "regulacion/spanish: fetch failed",
+   "divisa/english: This operation was aborted",
    "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/english: fetch failed",
+   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
