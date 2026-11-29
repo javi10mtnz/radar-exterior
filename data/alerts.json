@@ -1,11 +1,45 @@
 {
- "updatedAt": "2026-11-29T14:57:42.767Z",
+ "updatedAt": "2026-11-29T15:54:19.689Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
  "refresh": "Cada 15–30 minutos",
  "data": {
   "items": [
+   {
+    "id": "amid coalition houthi ports saudi strikes targets threats",
+    "type": "geo",
+    "title": "Saudi - led coalition strikes Houthi targets amid threats to ports",
+    "url": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html",
+    "domain": "cnbc.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-11-29T14:45:00Z",
+    "countries": [
+     "SA"
+    ],
+    "sectors": [
+     "transporte"
+    ],
+    "severity": "media"
+   },
+   {
+    "id": "attack evacuation issues ports retaliation saudi warning yemen",
+    "type": "geo",
+    "title": "Yemen issues evacuation warning for all Saudi ports in retaliation for Ras Isa attack",
+    "url": "https://www.presstv.co.uk/Detail/2026/11/29/781896/yemen-issues-evacuation-warning-for-saudi-ports-in-retaliation-for-ras-isa-attack",
+    "domain": "presstv.co.uk",
+    "lang": "en",
+    "sourceCountry": "",
+    "at": "2026-11-29T14:45:00Z",
+    "countries": [
+     "SA"
+    ],
+    "sectors": [
+     "transporte"
+    ],
+    "severity": "media"
+   },
    {
     "id": "arms ease exit export rules strict switzerland votes",
     "type": "regulacion",
@@ -233,6 +267,22 @@
     "severity": "media"
    },
    {
+    "id": "crashes currency dollar historic iranian million surges towards",
+    "type": "geo",
+    "title": "Iranian Currency crashes to Historic Low as US Dollar surges towards 3 Million Rials",
+    "url": "https://en.dailypakistan.com.pk/29-Nov-2026/iranian-currency-crashes-to-historic-low-as-us-dollar-surges-towards-3-million-rials",
+    "domain": "en.dailypakistan.com.pk",
+    "lang": "en",
+    "sourceCountry": "Pakistan",
+    "at": "2026-11-29T09:30:00Z",
+    "countries": [
+     "US",
+     "IR"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
     "id": "billion capital exports farm food newspaper",
     "type": "arancel",
     "title": "EU food , farm exports hit €1 billion | Capital Newspaper",
@@ -248,22 +298,6 @@
      "alim"
     ],
     "severity": "baja"
-   },
-   {
-    "id": "crashes currency dollar historic iranian million surges towards",
-    "type": "sancion",
-    "title": "Iranian Currency crashes to Historic Low as US Dollar surges towards 3 Million Rials",
-    "url": "https://en.dailypakistan.com.pk/29-Nov-2026/iranian-currency-crashes-to-historic-low-as-us-dollar-surges-towards-3-million-rials",
-    "domain": "en.dailypakistan.com.pk",
-    "lang": "en",
-    "sourceCountry": "Pakistan",
-    "at": "2026-11-29T09:30:00Z",
-    "countries": [
-     "US",
-     "IR"
-    ],
-    "sectors": [],
-    "severity": "media"
    },
    {
     "id": "back handing money prices raised some tariff they",
@@ -4624,13 +4658,15 @@
    }
   ],
   "partialErrors": [
+   "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
