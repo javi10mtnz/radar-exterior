@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T02:39:21.643Z",
+ "updatedAt": "2026-11-29T03:38:17.364Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
@@ -36,6 +36,21 @@
     ],
     "sectors": [],
     "severity": "media"
+   },
+   {
+    "id": "bill brazil cant export financial gold hide rising",
+    "type": "divisa",
+    "title": "Brazil Export Gold Cant Hide the Rising Financial Bill : A Fragile Foundation Revealed",
+    "url": "https://english.pravda.ru/news/world/174773-brazil-fragile-export-gold/",
+    "domain": "english.pravda.ru",
+    "lang": "en",
+    "sourceCountry": "Russia",
+    "at": "2026-11-29T01:15:00Z",
+    "countries": [
+     "BR"
+    ],
+    "sectors": [],
+    "severity": "baja"
    },
    {
     "id": "comes exports fruit graeme inside think when wild",
@@ -210,6 +225,38 @@
     "severity": "baja"
    },
    {
+    "id": "arab dollar falls iran million near news rial",
+    "type": "sancion",
+    "title": "Arab News | Iran rial falls to near 3 million to US dollar as sanctions , blockade weigh",
+    "url": "https://www.arabnews.com/middle-east/iran-rial-falls-to-near-3-million-to-us-dollar-as-sanctions-blockade-weigh-3014407",
+    "domain": "arabnews.com",
+    "lang": "en",
+    "sourceCountry": "Saudi Arabia",
+    "at": "2026-11-28T17:45:00Z",
+    "countries": [
+     "US",
+     "IR"
+    ],
+    "sectors": [],
+    "severity": "alta"
+   },
+   {
+    "id": "blockade dollar falls iran million near rial sanctions",
+    "type": "sancion",
+    "title": "Iran Rial Falls to Near 3 Million to US Dollar as Sanctions , Blockade Weigh",
+    "url": "https://english.aawsat.com/world/5346669-iran-rial-falls-near-3-million-us-dollar-sanctions-blockade-weigh",
+    "domain": "english.aawsat.com",
+    "lang": "en",
+    "sourceCountry": "Syria",
+    "at": "2026-11-28T17:45:00Z",
+    "countries": [
+     "US",
+     "IR"
+    ],
+    "sectors": [],
+    "severity": "alta"
+   },
+   {
     "id": "important investors issues pomerantz reminder skechers states united",
     "type": "arancel",
     "title": "Pomerantz LLP Issues Important Reminder to Investors in Skechers united states A ., ...",
@@ -242,22 +289,6 @@
     "severity": "baja"
    },
    {
-    "id": "arab dollar falls iran million near news rial",
-    "type": "geo",
-    "title": "Arab News | Iran rial falls to near 3 million to US dollar as sanctions , blockade weigh",
-    "url": "https://www.arabnews.com/middle-east/iran-rial-falls-to-near-3-million-to-us-dollar-as-sanctions-blockade-weigh-3014407",
-    "domain": "arabnews.com",
-    "lang": "en",
-    "sourceCountry": "Saudi Arabia",
-    "at": "2026-11-28T17:45:00Z",
-    "countries": [
-     "US",
-     "IR"
-    ],
-    "sectors": [],
-    "severity": "alta"
-   },
-   {
     "id": "blockade disables iranian merchant military ports ship trying",
     "type": "geo",
     "title": "US military disables merchant ship trying to run blockade of Iranian ports",
@@ -273,22 +304,6 @@
     "sectors": [
      "transporte"
     ],
-    "severity": "alta"
-   },
-   {
-    "id": "blockade dollar falls iran million near rial sanctions",
-    "type": "geo",
-    "title": "Iran Rial Falls to Near 3 Million to US Dollar as Sanctions , Blockade Weigh",
-    "url": "https://english.aawsat.com/world/5346669-iran-rial-falls-near-3-million-us-dollar-sanctions-blockade-weigh",
-    "domain": "english.aawsat.com",
-    "lang": "en",
-    "sourceCountry": "Syria",
-    "at": "2026-11-28T17:45:00Z",
-    "countries": [
-     "US",
-     "IR"
-    ],
-    "sectors": [],
     "severity": "alta"
    },
    {
@@ -419,21 +434,6 @@
     "severity": "media"
    },
    {
-    "id": "biggest economist labels loser president shreds trade trump",
-    "type": "arancel",
-    "title": "Economist labels Trump the biggest loser of any president as he shreds key trade policy",
-    "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-economy-loser-trade-tariffs-peter-schiff-b3093030.html",
-    "domain": "independent.co.uk",
-    "lang": "en",
-    "sourceCountry": "United Kingdom",
-    "at": "2026-11-28T14:15:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
     "id": "actividad baja comercio encarnacion enfrenta falta jornadas tiempo",
     "type": "divisa",
     "title": "El comercio en Encarnación enfrenta jornadas de baja actividad por el mal tiempo y la falta de compradores argentinos",
@@ -444,6 +444,21 @@
     "at": "2026-11-28T14:15:00Z",
     "countries": [
      "AR"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "biggest economist labels loser president shreds trade trump",
+    "type": "arancel",
+    "title": "Economist labels Trump the biggest loser of any president as he shreds key trade policy",
+    "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-economy-loser-trade-tariffs-peter-schiff-b3093030.html",
+    "domain": "independent.co.uk",
+    "lang": "en",
+    "sourceCountry": "United Kingdom",
+    "at": "2026-11-28T14:15:00Z",
+    "countries": [
+     "US"
     ],
     "sectors": [],
     "severity": "baja"
@@ -4411,14 +4426,15 @@
    }
   ],
   "partialErrors": [
+   "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "logistica/english: fetch failed",
+   "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "logistica/spanish: fetch failed",
-   "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
+   "regulacion/english: fetch failed",
+   "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
 }
