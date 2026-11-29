@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T22:56:33.110Z",
+ "updatedAt": "2026-11-29T23:54:54.812Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
@@ -38,7 +38,7 @@
    },
    {
     "id": "expensive failed lives making more tariffs trump",
-    "type": "regulacion",
+    "type": "arancel",
     "title": "Pro / Con : Trump failed tariffs are making our lives more expensive",
     "url": "https://www.duluthnewstribune.com/opinion/columns/pro-con-trumps-failed-tariffs-are-making-our-lives-more-expensive",
     "domain": "duluthnewstribune.com",
@@ -50,6 +50,37 @@
     ],
     "sectors": [],
     "severity": "baja"
+   },
+   {
+    "id": "causing inflation numbers show tariffs trump",
+    "type": "arancel",
+    "title": "Pro / Con : Fed numbers show Trump tariffs not causing inflation",
+    "url": "https://www.duluthnewstribune.com/opinion/columns/pro-con-feds-numbers-show-trumps-tariffs-not-causing-inflation",
+    "domain": "duluthnewstribune.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-11-29T19:30:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "again between choice india tariffs threaten tough trump",
+    "type": "arancel",
+    "title": "Trump tariffs threaten India again : The tough choice between trade and politics",
+    "url": "https://economictimes.indiatimes.com/opinion/et-commentary/trump-tariffs-threaten-india-again-the-tough-choice-between-trade-and-politics/articleshow/136272950.cms",
+    "domain": "economictimes.indiatimes.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-11-29T18:45:00Z",
+    "countries": [
+     "US",
+     "IN"
+    ],
+    "sectors": [],
+    "severity": "media"
    },
    {
     "id": "currency dollar grim hits iran milestone million rials",
@@ -194,21 +225,6 @@
     "severity": "alta"
    },
    {
-    "id": "baltic exchange insights shipping",
-    "type": "logistica",
-    "title": "Baltic Exchange Shipping Insights",
-    "url": "https://www.businesstimes.com.sg/international/baltic-exchange-shipping-insights97",
-    "domain": "businesstimes.com.sg",
-    "lang": "en",
-    "sourceCountry": "Singapore",
-    "at": "2026-11-29T18:15:00Z",
-    "countries": [],
-    "sectors": [
-     "transporte"
-    ],
-    "severity": "baja"
-   },
-   {
     "id": "cuba retirar sanciones urge",
     "type": "sancion",
     "title": "OMS urge a EU retirar sanciones a Cuba",
@@ -222,6 +238,21 @@
     ],
     "sectors": [],
     "severity": "media"
+   },
+   {
+    "id": "baltic exchange insights shipping",
+    "type": "logistica",
+    "title": "Baltic Exchange Shipping Insights",
+    "url": "https://www.businesstimes.com.sg/international/baltic-exchange-shipping-insights97",
+    "domain": "businesstimes.com.sg",
+    "lang": "en",
+    "sourceCountry": "Singapore",
+    "at": "2026-11-29T18:15:00Z",
+    "countries": [],
+    "sectors": [
+     "transporte"
+    ],
+    "severity": "baja"
    },
    {
     "id": "2027 ampliar autos hasta importacion mexico tras usados",
@@ -270,7 +301,7 @@
    },
    {
     "id": "blockade currency deepens historic hits iran panicking theyre",
-    "type": "geo",
+    "type": "divisa",
     "title": "Theyre panicking : Iran currency hits historic low as US blockade deepens economi",
     "url": "https://www.ynetnews.com/article/h1b1h9fjmx",
     "domain": "ynetnews.com",
@@ -481,7 +512,7 @@
    },
    {
     "id": "abarata devaluacion doble efecto encarece exportaciones real turismo",
-    "type": "divisa",
+    "type": "arancel",
     "title": "Doble efecto : la devaluación del real encarece las exportaciones y abarata el turismo en Brasil",
     "url": "http://www.eldia.com/politica-y-economia/doble-efecto-la-devaluacion-del-real-encarece-las-exportaciones-y-abarata-el-turismo-en-brasil-politica-y-economia_1795928575",
     "domain": "eldia.com",
@@ -563,7 +594,7 @@
    },
    {
     "id": "crashes currency dollar historic iranian million surges towards",
-    "type": "geo",
+    "type": "divisa",
     "title": "Iranian Currency crashes to Historic Low as US Dollar surges towards 3 Million Rials",
     "url": "https://en.dailypakistan.com.pk/29-Nov-2026/iranian-currency-crashes-to-historic-low-as-us-dollar-surges-towards-3-million-rials",
     "domain": "en.dailypakistan.com.pk",
@@ -767,21 +798,6 @@
     "severity": "baja"
    },
    {
-    "id": "challenge dems leaving open republicans rethink tariffs trump",
-    "type": "regulacion",
-    "title": "Republicans rethink tariffs , leaving Dems open to challenge Trump",
-    "url": "https://www.timesleader.com/business/1766711/republicans-rethink-tariffs-leaving-dems-open-to-challenge-trump",
-    "domain": "timesleader.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-29T01:45:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
     "id": "acuerdo ampliar colombia diciembre estados firmara para unidos",
     "type": "arancel",
     "title": "Colombia firmará en diciembre un acuerdo con Estados Unidos para ampliar de 69 % a más de 80 % sus exportaciones libres de aranceles",
@@ -796,6 +812,21 @@
     ],
     "sectors": [],
     "severity": "media"
+   },
+   {
+    "id": "challenge dems leaving open republicans rethink tariffs trump",
+    "type": "regulacion",
+    "title": "Republicans rethink tariffs , leaving Dems open to challenge Trump",
+    "url": "https://www.timesleader.com/business/1766711/republicans-rethink-tariffs-leaving-dems-open-to-challenge-trump",
+    "domain": "timesleader.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-11-29T01:45:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "baja"
    },
    {
     "id": "beyond defense denmark handshakes india quietly their weld",
@@ -2953,36 +2984,6 @@
     "severity": "media"
    },
    {
-    "id": "additional china china economies firmly opposes other tariffs",
-    "type": "arancel",
-    "title": "China firmly opposes U . S . additional tariffs on China , other economies : commerce ministry - Xinhua",
-    "url": "https://english.news.cn/20261126/8c1dee5ce2df4f5e936be1468bf4c3b1/c.html",
-    "domain": "english.news.cn",
-    "lang": "en",
-    "sourceCountry": "",
-    "at": "2026-11-26T12:45:00Z",
-    "countries": [
-     "CN"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "kaine opposes proposed shares tariffs trump",
-    "type": "arancel",
-    "title": "Sen . Tim Kaine , D - Va ., shares why he opposes Trump proposed tariffs",
-    "url": "https://www.capeandislands.org/2026-11-26/sen-tim-kaine-d-va-shares-why-he-opposes-trumps-proposed-tariffs",
-    "domain": "capeandislands.org",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-26T12:45:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
     "id": "bargaining calls coercive gtri section tariff tool under",
     "type": "regulacion",
     "title": "GTRI calls US tariff under Section 301 coercive bargaining tool , urges India to reject it",
@@ -4782,13 +4783,12 @@
    }
   ],
   "partialErrors": [
-   "arancel/english: fetch failed",
-   "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/english: fetch failed"
+   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
 }
