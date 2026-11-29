@@ -1,11 +1,59 @@
 {
- "updatedAt": "2026-11-29T11:33:37.705Z",
+ "updatedAt": "2026-11-29T13:48:27.540Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
  "refresh": "Cada 15–30 minutos",
  "data": {
   "items": [
+   {
+    "id": "consider easing export rules switzerland test voters weapons",
+    "type": "sancion",
+    "title": "Voters in Switzerland consider easing weapons export rules in a test of country neutrality",
+    "url": "http://www.reflector.com/news/national/voters-in-switzerland-consider-easing-weapons-export-rules-in-a-test-of-countrys-neutrality/article_d291ddd8-1024-53dd-b5b9-09a9820e94ba.html",
+    "domain": "reflector.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-11-29T13:15:00Z",
+    "countries": [
+     "CH"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "crude freight indian lock raises refiners tankers volatility",
+    "type": "logistica",
+    "title": "Indian refiners lock in tankers as freight volatility raises crude import costs",
+    "url": "https://www.businesstimes.com.sg/international/global/indian-refiners-lock-tankers-freight-volatility-raises-crude-import-costs",
+    "domain": "businesstimes.com.sg",
+    "lang": "en",
+    "sourceCountry": "Singapore",
+    "at": "2026-11-29T13:15:00Z",
+    "countries": [
+     "IN"
+    ],
+    "sectors": [
+     "energia",
+     "transporte"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "abarata devaluacion doble efecto encarece exportaciones real turismo",
+    "type": "arancel",
+    "title": "Doble efecto : la devaluación del real encarece las exportaciones y abarata el turismo en Brasil",
+    "url": "http://www.eldia.com/politica-y-economia/doble-efecto-la-devaluacion-del-real-encarece-las-exportaciones-y-abarata-el-turismo-en-brasil-politica-y-economia_1795928575",
+    "domain": "eldia.com",
+    "lang": "es",
+    "sourceCountry": "Argentina",
+    "at": "2026-11-29T12:15:00Z",
+    "countries": [
+     "BR"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
    {
     "id": "change power proposes survive tariffs that trump",
     "type": "arancel",
@@ -17,6 +65,24 @@
     "at": "2026-11-29T10:30:00Z",
     "countries": [
      "US"
+    ],
+    "sectors": [
+     "energia"
+    ],
+    "severity": "media"
+   },
+   {
+    "id": "east imports india middle recover russian slide supplies",
+    "type": "sancion",
+    "title": "India Russian oil imports slide as Middle East supplies recover , refiners diversify crude sourcing",
+    "url": "https://www.moneycontrol.com/news/business/india-s-russian-oil-imports-slide-as-middle-east-supplies-recover-refiners-diversify-crude-sourcing-14091172.html",
+    "domain": "moneycontrol.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-11-29T10:15:00Z",
+    "countries": [
+     "IN",
+     "RU"
     ],
     "sectors": [
      "energia"
@@ -56,6 +122,22 @@
     "severity": "baja"
    },
    {
+    "id": "crashes currency dollar historic iranian million surges towards",
+    "type": "sancion",
+    "title": "Iranian Currency crashes to Historic Low as US Dollar surges towards 3 Million Rials",
+    "url": "https://en.dailypakistan.com.pk/29-Nov-2026/iranian-currency-crashes-to-historic-low-as-us-dollar-surges-towards-3-million-rials",
+    "domain": "en.dailypakistan.com.pk",
+    "lang": "en",
+    "sourceCountry": "Pakistan",
+    "at": "2026-11-29T09:30:00Z",
+    "countries": [
+     "US",
+     "IR"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
     "id": "billion capital exports farm food newspaper",
     "type": "arancel",
     "title": "EU food , farm exports hit €1 billion | Capital Newspaper",
@@ -88,8 +170,23 @@
     "severity": "baja"
    },
    {
+    "id": "chief cuba lift sanctions urges",
+    "type": "sancion",
+    "title": "WHO Chief Urges US to Lift Sanctions on Cuba",
+    "url": "https://arynews.tv/who-chief-urges-us-lift-sanctions-cuba",
+    "domain": "arynews.tv",
+    "lang": "en",
+    "sourceCountry": "Pakistan",
+    "at": "2026-11-29T07:15:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
     "id": "asia imports india recover russian slide supplies west",
-    "type": "logistica",
+    "type": "sancion",
     "title": "India Russian oil imports slide as West Asia supplies recover , refiners diversify crude sourcing",
     "url": "https://www.thehindubusinessline.com/economy/indias-russian-oil-imports-slide-as-west-asia-supplies-recover-refiners-diversify-crude-sourcing/article71757023.ece",
     "domain": "thehindubusinessline.com",
@@ -106,26 +203,38 @@
     "severity": "media"
    },
    {
-    "id": "east imports india middle recover russian slide supplies",
-    "type": "logistica",
-    "title": "India Russian oil imports slide as Middle East supplies recover , refiners diversify crude sourcing",
-    "url": "https://www.dailyexcelsior.com/indias-russian-oil-imports-slide-as-middle-east-supplies-recover-refiners-diversify-crude-sourcing/",
-    "domain": "dailyexcelsior.com",
+    "id": "argentina companies five more near over production sanction",
+    "type": "sancion",
+    "title": "Argentina to sanction five more companies over oil production near Falkland Islands",
+    "url": "https://en.apa.az/america/argentina-to-sanction-five-more-companies-over-oil-production-near-falkland-islands-539166",
+    "domain": "en.apa.az",
     "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-29T06:30:00Z",
+    "sourceCountry": "Azerbaijan",
+    "at": "2026-11-29T07:15:00Z",
     "countries": [
-     "IN",
-     "RU"
+     "AR"
     ],
-    "sectors": [
-     "energia"
-    ],
+    "sectors": [],
     "severity": "media"
    },
    {
+    "id": "amid arms debate easing export rules swiss vote",
+    "type": "sancion",
+    "title": "Swiss vote on easing arms export rules amid debate over neutrality",
+    "url": "https://www.aljazeera.com/news/2026/11/29/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality",
+    "domain": "aljazeera.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-11-29T07:15:00Z",
+    "countries": [
+     "CH"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
     "id": "crude cuts diversify imports india refiners russian sourcing",
-    "type": "logistica",
+    "type": "sancion",
     "title": "India cuts Russian oil imports as refiners diversify crude oil sourcing",
     "url": "https://www.business-standard.com/economy/news/india-cuts-russian-oil-imports-as-refiners-diversify-crude-oil-sourcing-126112900130_1.html",
     "domain": "business-standard.com",
@@ -140,21 +249,6 @@
      "energia"
     ],
     "severity": "media"
-   },
-   {
-    "id": "businesses funding grant offers oregon program time wake",
-    "type": "arancel",
-    "title": "New Oregon grant program offers one - time funding to businesses in wake of Trump tariffs",
-    "url": "https://www.tillamookheadlightherald.com/news_free/new-oregon-grant-program-offers-one-time-funding-to-businesses-in-wake-of-trump-tariffs/article_ea9abe6a-e9b0-5163-8069-aa3a34e32d6d.html",
-    "domain": "tillamookheadlightherald.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-29T05:15:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "baja"
    },
    {
     "id": "acuerdo aranceles colombia diciembre eliminar firmar para preve",
@@ -173,8 +267,38 @@
     "severity": "media"
    },
    {
-    "id": "business islands pacific tariffs trump",
+    "id": "businesses funding grant offers oregon program time wake",
     "type": "arancel",
+    "title": "New Oregon grant program offers one - time funding to businesses in wake of Trump tariffs",
+    "url": "https://www.tillamookheadlightherald.com/news_free/new-oregon-grant-program-offers-one-time-funding-to-businesses-in-wake-of-trump-tariffs/article_ea9abe6a-e9b0-5163-8069-aa3a34e32d6d.html",
+    "domain": "tillamookheadlightherald.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-11-29T05:15:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "business currency international iran plunges record",
+    "type": "sancion",
+    "title": "International Business : Iran currency plunges to record low",
+    "url": "https://www.gdnonline.com:443/Details/1414257/Iran-currency-plunges-to-record-low",
+    "domain": "gdnonline.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-11-29T04:15:00Z",
+    "countries": [
+     "IR"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "business islands pacific tariffs trump",
+    "type": "geo",
     "title": "Trump tariffs and the Pacific – Islands Business",
     "url": "https://islandsbusiness.com/features/trumps-tariffs-and-the-pacific/",
     "domain": "islandsbusiness.com",
@@ -203,21 +327,6 @@
     "severity": "baja"
    },
    {
-    "id": "challenge dems leaving open republicans rethink tariffs trump",
-    "type": "arancel",
-    "title": "Republicans rethink tariffs , leaving Dems open to challenge Trump",
-    "url": "https://www.timesleader.com/business/1766711/republicans-rethink-tariffs-leaving-dems-open-to-challenge-trump",
-    "domain": "timesleader.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-29T01:45:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
     "id": "acuerdo ampliar colombia diciembre estados firmara para unidos",
     "type": "arancel",
     "title": "Colombia firmará en diciembre un acuerdo con Estados Unidos para ampliar de 69 % a más de 80 % sus exportaciones libres de aranceles",
@@ -232,6 +341,21 @@
     ],
     "sectors": [],
     "severity": "media"
+   },
+   {
+    "id": "challenge dems leaving open republicans rethink tariffs trump",
+    "type": "arancel",
+    "title": "Republicans rethink tariffs , leaving Dems open to challenge Trump",
+    "url": "https://www.timesleader.com/business/1766711/republicans-rethink-tariffs-leaving-dems-open-to-challenge-trump",
+    "domain": "timesleader.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-11-29T01:45:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "baja"
    },
    {
     "id": "bill brazil cant export financial gold hide rising",
@@ -295,21 +419,6 @@
     "severity": "media"
    },
    {
-    "id": "coercion economic limits policy trade washington",
-    "type": "arancel",
-    "title": "Washington trade policy and the limits of economic coercion",
-    "url": "https://dailypioneer.com/opinion/washingtons-trade-policy-and-the-limits-of-economic-coercion",
-    "domain": "dailypioneer.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-28T20:30:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
     "id": "aranceles eeuu noticias rechazan socios ultimas",
     "type": "arancel",
     "title": "Socios de EEUU rechazan aranceles - Últimas Noticias",
@@ -342,19 +451,19 @@
     "severity": "media"
    },
    {
-    "id": "cinco empresas explotacion iniciamos procesos quirno sancionatorios siguen",
-    "type": "sancion",
-    "title": "Quirno : Iniciamos cinco procesos sancionatorios a empresas que siguen la explotación ilegal de petróleo en Malvinas",
-    "url": "https://www.perfil.com/politica/quirno-iniciamos-cinco-procesos-sancionatorios-ante-nuevas-empresas-que-siguen-con-mecanismos-ilegales-para-explotar-petroleo-en-malvinas-apWbw4O2Ybv3",
-    "domain": "perfil.com",
-    "lang": "es",
-    "sourceCountry": "Argentina",
-    "at": "2026-11-28T19:45:00Z",
-    "countries": [],
-    "sectors": [
-     "energia"
+    "id": "coercion economic limits policy trade washington",
+    "type": "arancel",
+    "title": "Washington trade policy and the limits of economic coercion",
+    "url": "https://dailypioneer.com/opinion/washingtons-trade-policy-and-the-limits-of-economic-coercion",
+    "domain": "dailypioneer.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-11-28T20:30:00Z",
+    "countries": [
+     "US"
     ],
-    "severity": "media"
+    "sectors": [],
+    "severity": "baja"
    },
    {
     "id": "costa llega mexico prohibicion relatora rica tras visita",
@@ -369,6 +478,21 @@
      "MX"
     ],
     "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "cinco empresas explotacion iniciamos procesos quirno sancionatorios siguen",
+    "type": "sancion",
+    "title": "Quirno : Iniciamos cinco procesos sancionatorios a empresas que siguen la explotación ilegal de petróleo en Malvinas",
+    "url": "https://www.perfil.com/politica/quirno-iniciamos-cinco-procesos-sancionatorios-ante-nuevas-empresas-que-siguen-con-mecanismos-ilegales-para-explotar-petroleo-en-malvinas-apWbw4O2Ybv3",
+    "domain": "perfil.com",
+    "lang": "es",
+    "sourceCountry": "Argentina",
+    "at": "2026-11-28T19:45:00Z",
+    "countries": [],
+    "sectors": [
+     "energia"
+    ],
     "severity": "media"
    },
    {
@@ -418,21 +542,6 @@
     "severity": "baja"
    },
    {
-    "id": "bilateral canada modi puts talks ties trade visit",
-    "type": "regulacion",
-    "title": "PM Modi Canada visit puts bilateral ties , trade talks in focus",
-    "url": "https://ianslive.in/pm-modis-canada-visit-puts-bilateral-ties-trade-talks-in-focus--20261128214202",
-    "domain": "ianslive.in",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-28T18:30:00Z",
-    "countries": [
-     "CA"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
     "id": "blockade iran port ship targets violating",
     "type": "geo",
     "title": "US targets ship for violating Iran port blockade",
@@ -451,8 +560,23 @@
     "severity": "alta"
    },
    {
+    "id": "bilateral canada modi puts talks ties trade visit",
+    "type": "regulacion",
+    "title": "PM Modi Canada visit puts bilateral ties , trade talks in focus",
+    "url": "https://ianslive.in/pm-modis-canada-visit-puts-bilateral-ties-trade-talks-in-focus--20261128214202",
+    "domain": "ianslive.in",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-11-28T18:30:00Z",
+    "countries": [
+     "CA"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
     "id": "arab dollar falls iran million near news rial",
-    "type": "sancion",
+    "type": "geo",
     "title": "Arab News | Iran rial falls to near 3 million to US dollar as sanctions , blockade weigh",
     "url": "https://www.arabnews.com/middle-east/iran-rial-falls-to-near-3-million-to-us-dollar-as-sanctions-blockade-weigh-3014407",
     "domain": "arabnews.com",
@@ -464,6 +588,24 @@
      "IR"
     ],
     "sectors": [],
+    "severity": "alta"
+   },
+   {
+    "id": "blockade disables iranian merchant military ports ship trying",
+    "type": "geo",
+    "title": "US military disables merchant ship trying to run blockade of Iranian ports",
+    "url": "https://www.kztv10.com/us-news/iran-war/us-military-disables-merchant-ship-trying-to-run-blockade-of-iranian-ports",
+    "domain": "kztv10.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-11-28T17:45:00Z",
+    "countries": [
+     "US",
+     "IR"
+    ],
+    "sectors": [
+     "transporte"
+    ],
     "severity": "alta"
    },
    {
@@ -513,24 +655,6 @@
      "tech"
     ],
     "severity": "baja"
-   },
-   {
-    "id": "blockade disables iranian merchant military ports ship trying",
-    "type": "geo",
-    "title": "US military disables merchant ship trying to run blockade of Iranian ports",
-    "url": "https://www.kztv10.com/us-news/iran-war/us-military-disables-merchant-ship-trying-to-run-blockade-of-iranian-ports",
-    "domain": "kztv10.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-28T17:45:00Z",
-    "countries": [
-     "US",
-     "IR"
-    ],
-    "sectors": [
-     "transporte"
-    ],
-    "severity": "alta"
    },
    {
     "id": "2027 definitiva extiende gobierno hasta importacion mexico noviembre",
@@ -4453,68 +4577,13 @@
     ],
     "sectors": [],
     "severity": "baja"
-   },
-   {
-    "id": "after burning cargo drone russian ship still strike",
-    "type": "sancion",
-    "title": "Russian cargo ship still burning after drone strike off Finland",
-    "url": "https://news.az/news/russian-cargo-ship-still-burning-after-drone-strike-off-finland",
-    "domain": "news.az",
-    "lang": "en",
-    "sourceCountry": "Azerbaijan",
-    "at": "2026-11-22T12:30:00Z",
-    "countries": [
-     "RU"
-    ],
-    "sectors": [
-     "transporte"
-    ],
-    "severity": "media"
-   },
-   {
-    "id": "after cargo drone finland fire russian ship still",
-    "type": "sancion",
-    "title": "Russian cargo ship still on fire off Finland after drone attack",
-    "url": "https://www.aljazeera.com/news/2026/11/22/russian-cargo-ship-still-on-fire-off-finland-after-drone-attack",
-    "domain": "aljazeera.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-22T12:30:00Z",
-    "countries": [
-     "RU"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "charges chinese facing fraud megaspeed national played role",
-    "type": "sancion",
-    "title": "Chinese national facing fraud charges played key role in Megaspeed Nvidia chip trade : Report",
-    "url": "https://www.moneycontrol.com/world/chinese-national-facing-fraud-charges-played-key-role-in-megaspeed-s-nvidia-chip-trade-wsj-article-14086572.html",
-    "domain": "moneycontrol.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-22T12:30:00Z",
-    "countries": [
-     "CN"
-    ],
-    "sectors": [
-     "tech"
-    ],
-    "severity": "baja"
    }
   ],
   "partialErrors": [
-   "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "sancion/english: fetch failed",
+   "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "logistica/spanish: fetch failed",
-   "regulacion/english: fetch failed",
-   "regulacion/spanish: fetch failed",
-   "divisa/english: fetch failed",
-   "divisa/spanish: fetch failed",
-   "geo/english: fetch failed",
+   "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
