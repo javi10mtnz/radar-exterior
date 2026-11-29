@@ -1,11 +1,86 @@
 {
- "updatedAt": "2026-11-29T20:02:55.927Z",
+ "updatedAt": "2026-11-29T20:58:00.425Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
  "refresh": "Cada 15–30 minutos",
  "data": {
   "items": [
+   {
+    "id": "best echidna here idea maybe telling universe were",
+    "type": "sancion",
+    "title": "Echidna | Maybe telling the universe were here is not the best idea | Port Stephens Examiner",
+    "url": "https://www.portstephensexaminer.com.au/story/9399287/echidna-maybe-telling-the-universe-were-here-is-not-the-best-idea/",
+    "domain": "portstephensexaminer.com.au",
+    "lang": "en",
+    "sourceCountry": "Australia",
+    "at": "2026-11-29T20:30:00Z",
+    "countries": [],
+    "sectors": [
+     "transporte"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "another currency hits iran mideast news other record",
+    "type": "sancion",
+    "title": "Iran currency hits another record low , and other Mideast news",
+    "url": "http://www.hngnews.com/nation_world/irans-currency-hits-another-record-low-and-other-mideast-news/article_25c5364a-bfb6-5714-ae01-3a4c7dcfbb33.html",
+    "domain": "hngnews.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-11-29T19:30:00Z",
+    "countries": [
+     "IR"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "approve arms easing export rules swiss voters western",
+    "type": "sancion",
+    "title": "Swiss voters approve easing arms export rules for Western partners",
+    "url": "http://www.thegazette.com/news/world/swiss-voters-approve-easing-arms-export-rules-for-western-partners/article_5e2a5730-0030-5020-bd23-4dc2548bdfbf.html",
+    "domain": "thegazette.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-11-29T18:45:00Z",
+    "countries": [
+     "CH"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "currency dollar grim hits iran milestone million rials",
+    "type": "sancion",
+    "title": "Iran currency hits grim new milestone of 3 million rials to the dollar – The Frontier Post",
+    "url": "https://thefrontierpost.com/irans-currency-hits-grim-new-milestone-of-3-million-rials-to-the-dollar/",
+    "domain": "thefrontierpost.com",
+    "lang": "en",
+    "sourceCountry": "Pakistan",
+    "at": "2026-11-29T18:45:00Z",
+    "countries": [
+     "IR"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "arms ease exports restrictions strict switzerland votes",
+    "type": "sancion",
+    "title": "Switzerland votes to ease strict restrictions on arms exports",
+    "url": "https://www.theguardian.com/world/2026/nov/29/switzerland-votes-to-ease-strict-restrictions-on-arms-exports",
+    "domain": "theguardian.com",
+    "lang": "en",
+    "sourceCountry": "United Kingdom",
+    "at": "2026-11-29T18:45:00Z",
+    "countries": [
+     "CH"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
    {
     "id": "caminos china competir empresas estan para puede tomando",
     "type": "arancel",
@@ -22,8 +97,40 @@
     "severity": "baja"
    },
    {
+    "id": "currency iran mideast news other reaches record",
+    "type": "sancion",
+    "title": "Iran currency reaches a record low , and other Mideast news",
+    "url": "https://www.wdbo.com/news/world/israel-shoots-kills/4NHNTAVW5MYOXGAY53SIFJGFSQ/",
+    "domain": "wdbo.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-11-29T18:30:00Z",
+    "countries": [
+     "IR"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "dollar economic food freefall iran million nears rial",
+    "type": "sancion",
+    "title": "ECONOMIC FREEFALL : Iran Rial Nears 3 Million Per Dollar As Food Prices More Than Double – The Yeshiva World",
+    "url": "https://www.theyeshivaworld.com/news/israel-news/2629712/economic-freefall-irans-rial-nears-3-million-per-dollar-as-food-prices-more-than-double.html",
+    "domain": "theyeshivaworld.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-11-29T18:30:00Z",
+    "countries": [
+     "IR"
+    ],
+    "sectors": [
+     "alim"
+    ],
+    "severity": "baja"
+   },
+   {
     "id": "analyst arab blockade constitutes crime iranian ports",
-    "type": "geo",
+    "type": "sancion",
     "title": "US blockade of Iranian ports constitutes war crime : Arab analyst",
     "url": "https://article.wn.com/view/2026/11/29/US_blockade_of_Iranian_ports_constitutes_war_crime_Arab_anal/",
     "domain": "article.wn.com",
@@ -40,31 +147,48 @@
     "severity": "alta"
    },
    {
-    "id": "currency iran mideast news other reaches record",
-    "type": "geo",
-    "title": "Iran currency reaches a record low , and other Mideast news",
-    "url": "https://www.wdbo.com/news/world/israel-shoots-kills/4NHNTAVW5MYOXGAY53SIFJGFSQ/",
-    "domain": "wdbo.com",
+    "id": "association biggest care dead iran obstacle sanctions thalassemia",
+    "type": "sancion",
+    "title": "US sanctions biggest obstacle to thalassemia care in Iran ; 1 , 400 dead : Association head",
+    "url": "https://www.presstv.co.uk/Detail/2026/11/29/781925/us-sanctions-biggest-obstacle-to-treating-thalassemia-patients-in-iran-expert",
+    "domain": "presstv.co.uk",
     "lang": "en",
-    "sourceCountry": "United States",
+    "sourceCountry": "",
     "at": "2026-11-29T18:30:00Z",
     "countries": [
+     "US",
      "IR"
     ],
     "sectors": [],
-    "severity": "media"
+    "severity": "alta"
    },
    {
-    "id": "another currency hits iran mideast news other record",
-    "type": "geo",
-    "title": "Iran currency hits another record low , and other Mideast news",
-    "url": "https://www.union-bulletin.com/news/national/irans-currency-hits-another-record-low-and-other-mideast-news/article_2050cd79-73e9-521f-a3c1-e64104c74669.html",
-    "domain": "union-bulletin.com",
+    "id": "athletes canada events over russian stripped world",
+    "type": "sancion",
+    "title": "Canada stripped of World Cup events over Russian athletes ban",
+    "url": "http://www.torontotelegraph.com/news/279473074/canada-stripped-of-world-cup-events-over-russian-athletes-ban",
+    "domain": "torontotelegraph.com",
     "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-29T17:30:00Z",
+    "sourceCountry": "Canada",
+    "at": "2026-11-29T18:30:00Z",
     "countries": [
-     "IR"
+     "CA",
+     "RU"
+    ],
+    "sectors": [],
+    "severity": "alta"
+   },
+   {
+    "id": "cuba retirar sanciones urge",
+    "type": "sancion",
+    "title": "OMS urge a EU retirar sanciones a Cuba",
+    "url": "https://www.sinembargo.mx/4911839/oms-urge-a-eu-retirar-sanciones-a-cuba-los-ninos-no-deben-pagar-disputas-politicas/",
+    "domain": "sinembargo.mx",
+    "lang": "es",
+    "sourceCountry": "Mexico",
+    "at": "2026-11-29T18:15:00Z",
+    "countries": [
+     "EU"
     ],
     "sectors": [],
     "severity": "media"
@@ -80,6 +204,21 @@
     "at": "2026-11-29T16:45:00Z",
     "countries": [
      "MX"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "eases export rules switzerland weaponry",
+    "type": "sancion",
+    "title": "Switzerland eases weaponry export rules",
+    "url": "https://www.wsbradio.com/news/business/swiss-voters-approve/UMJC2RWKK455NN3SGIJFELFT2U/",
+    "domain": "wsbradio.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-11-29T16:45:00Z",
+    "countries": [
+     "CH"
     ],
     "sectors": [],
     "severity": "baja"
@@ -101,7 +240,7 @@
    },
    {
     "id": "blockade currency deepens historic hits iran panicking theyre",
-    "type": "geo",
+    "type": "sancion",
     "title": "Theyre panicking : Iran currency hits historic low as US blockade deepens economi",
     "url": "https://www.ynetnews.com/article/h1b1h9fjmx",
     "domain": "ynetnews.com",
@@ -4641,34 +4780,15 @@
     ],
     "sectors": [],
     "severity": "alta"
-   },
-   {
-    "id": "bisleri fssai indian prosecution safe sanctions this water",
-    "type": "sancion",
-    "title": "Bisleri Water NOT Safe , FSSAI Sanctions Prosecution ; This Indian State Already Using Bamboo Bottles",
-    "url": "https://www.oneindia.com/india/bisleri-water-not-safe-fssai-sanctions-prosecution-this-indian-state-already-using-bamboo-bottles-8267253.html",
-    "domain": "oneindia.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-22T20:30:00Z",
-    "countries": [
-     "IN"
-    ],
-    "sectors": [],
-    "severity": "media"
    }
   ],
   "partialErrors": [
    "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "sancion/spanish: fetch failed",
    "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "regulacion/english: fetch failed",
-   "regulacion/spanish: fetch failed",
-   "divisa/english: fetch failed",
+   "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "divisa/spanish: fetch failed",
-   "geo/english: fetch failed"
+   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
 }
