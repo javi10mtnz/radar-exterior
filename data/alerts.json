@@ -1,11 +1,44 @@
 {
- "updatedAt": "2026-11-30T13:30:05.528Z",
+ "updatedAt": "2026-11-30T14:54:30.712Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
  "refresh": "Cada 15–30 minutos",
  "data": {
   "items": [
+   {
+    "id": "automotive chain continental gqeberha halts risk supply tyre",
+    "type": "arancel",
+    "title": "Automotive supply chain at risk as Continental halts Gqeberha tyre plant",
+    "url": "https://dailydispatch.co.za/business/2026-11-30-treat-continental-crisis-as-a-red-flag-for-automotive-supply-chain-aa-warns/",
+    "domain": "dailydispatch.co.za",
+    "lang": "en",
+    "sourceCountry": "",
+    "at": "2026-11-30T11:30:00Z",
+    "countries": [],
+    "sectors": [
+     "industria"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "beyond green groups industry power shore targets urge",
+    "type": "arancel",
+    "title": "Industry and green groups urge EU to set shore power targets beyond 2030 | Hellenic Shipping News Worldwide",
+    "url": "https://www.hellenicshippingnews.com/industry-and-green-groups-urge-eu-to-set-shore-power-targets-beyond-2030/",
+    "domain": "hellenicshippingnews.com",
+    "lang": "en",
+    "sourceCountry": "China",
+    "at": "2026-11-30T11:30:00Z",
+    "countries": [
+     "EU"
+    ],
+    "sectors": [
+     "energia",
+     "transporte"
+    ],
+    "severity": "baja"
+   },
    {
     "id": "court criminal from holds international sanctions under washington",
     "type": "sancion",
@@ -22,8 +55,23 @@
     "severity": "media"
    },
    {
+    "id": "cargo early prompt proposals route shipments tariff transpacific",
+    "type": "arancel",
+    "title": "US tariff proposals may prompt early cargo shipments on Transpacific route : Report",
+    "url": "https://news.webindia123.com/news/Articles/Business/20261130/4526196.html",
+    "domain": "news.webindia123.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-11-30T05:15:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
     "id": "against allegations faces forced indian labour over pushback",
-    "type": "geo",
+    "type": "arancel",
     "title": "US Faces Indian Pushback Over Forced Labour Allegations Against Shrimp Exporters",
     "url": "https://www.siliconindia.com/news/general/us-faces-indian-pushback-over-forced-labour-allegations-against-shrimp-exporters-nid-243288-cid-1.html",
     "domain": "siliconindia.com",
@@ -36,21 +84,6 @@
     ],
     "sectors": [],
     "severity": "media"
-   },
-   {
-    "id": "cargo early prompt proposals route shipments tariff transpacific",
-    "type": "regulacion",
-    "title": "US tariff proposals may prompt early cargo shipments on Transpacific route : Report",
-    "url": "https://news.webindia123.com/news/Articles/Business/20261130/4526196.html",
-    "domain": "news.webindia123.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-30T05:15:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "baja"
    },
    {
     "id": "aluminium duty import indian recyclers scrap seek zero",
@@ -87,7 +120,7 @@
    },
    {
     "id": "contracts european exporters high indian meeting secure value",
-    "type": "regulacion",
+    "type": "arancel",
     "title": "Indian exporters can secure high - value European contracts by meeting EU norms : GTRI",
     "url": "https://aninews.in/news/business/indian-exporters-can-secure-high-value-european-contracts-by-meeting-eu-norms-gtri20261129190735/",
     "domain": "aninews.in",
@@ -103,7 +136,7 @@
    },
    {
     "id": "amid donald fresh modi modi praises tariff trump",
-    "type": "regulacion",
+    "type": "arancel",
     "title": "Im a big Modi fan : Donald Trump praises PM Modi amid fresh tariff tensions between India , US",
     "url": "https://economictimes.indiatimes.com/news/international/world-news/im-a-big-modi-fan-donald-trump-praises-pm-modi-calls-him-a-great-leader/articleshow/136278645.cms",
     "domain": "economictimes.indiatimes.com",
@@ -165,6 +198,21 @@
     "severity": "baja"
    },
    {
+    "id": "association electronics emsnow global issues section statement tariffs",
+    "type": "arancel",
+    "title": "The Global Electronics Association Issues a Section 301 Tariffs Statement · EMSNow",
+    "url": "https://www.emsnow.com/the-global-electronics-association-issues-a-section-301-tariffs-statement/",
+    "domain": "emsnow.com",
+    "lang": "en",
+    "sourceCountry": "China",
+    "at": "2026-11-30T01:30:00Z",
+    "countries": [],
+    "sectors": [
+     "tech"
+    ],
+    "severity": "baja"
+   },
+   {
     "id": "advierte aranceles china exige nuevos posibles retirar trump",
     "type": "arancel",
     "title": "China exige a Trump retirar nuevos aranceles ; advierte posibles represalias comerciales",
@@ -179,21 +227,6 @@
     ],
     "sectors": [],
     "severity": "alta"
-   },
-   {
-    "id": "association electronics emsnow global issues section statement tariffs",
-    "type": "arancel",
-    "title": "The Global Electronics Association Issues a Section 301 Tariffs Statement · EMSNow",
-    "url": "https://www.emsnow.com/the-global-electronics-association-issues-a-section-301-tariffs-statement/",
-    "domain": "emsnow.com",
-    "lang": "en",
-    "sourceCountry": "China",
-    "at": "2026-11-30T01:30:00Z",
-    "countries": [],
-    "sectors": [
-     "tech"
-    ],
-    "severity": "baja"
    },
    {
     "id": "approve arms export liberalisation rules swiss voters",
@@ -2887,21 +2920,6 @@
     "severity": "baja"
    },
    {
-    "id": "back domestic hoeven loss push sugar tariff touts",
-    "type": "arancel",
-    "title": "Sen . Hoeven touts new sugar tariff to push back on $1 . 8B loss for the domestic sugar industry last year",
-    "url": "https://www.wahpetondailynews.com/news/north-dakota/sen-hoeven-touts-new-sugar-tariff-to-push-back-on-1-8b-loss-for-the-domestic-sugar-industry-last-year",
-    "domain": "wahpetondailynews.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-26T22:45:00Z",
-    "countries": [],
-    "sectors": [
-     "alim"
-    ],
-    "severity": "baja"
-   },
-   {
     "id": "2026 amid disruptions global maritime shipping stall trade",
     "type": "logistica",
     "title": "Global maritime trade set to stall in 2026 amid shipping disruptions and trade uncertainty",
@@ -2944,51 +2962,6 @@
     "sectors": [
      "transporte"
     ],
-    "severity": "baja"
-   },
-   {
-    "id": "ahead major partners presses tariffs trading trump with",
-    "type": "arancel",
-    "title": "Trump presses ahead with tariffs on 14 major trading partners",
-    "url": "https://econotimes.com/Trump-presses-ahead-with-tariffs-on-14-major-trading-partners-1780883",
-    "domain": "econotimes.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-26T22:30:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "continuity easing european fears higher leadership stocks tariff",
-    "type": "arancel",
-    "title": "European stocks end higher on easing tariff fears , ECB leadership continuity",
-    "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-stocks-end-higher-easing-tariff-fears-ecb-leadership-continuity",
-    "domain": "businesstimes.com.sg",
-    "lang": "en",
-    "sourceCountry": "Singapore",
-    "at": "2026-11-26T22:30:00Z",
-    "countries": [
-     "EU"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "back partners plans tariff trading trump",
-    "type": "arancel",
-    "title": "US trading partners hit back at Trump tariff plans",
-    "url": "https://www.bostonherald.com/2026/11/26/us-trading-partners-hit-back-at-trumps-tariff-plans/",
-    "domain": "bostonherald.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-26T22:30:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
     "severity": "baja"
    },
    {
@@ -4851,13 +4824,14 @@
    }
   ],
   "partialErrors": [
-   "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
+   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
 }
