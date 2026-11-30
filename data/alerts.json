@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T22:05:52.988Z",
+ "updatedAt": "2026-11-30T23:20:47.917Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
@@ -70,6 +70,22 @@
     "severity": "media"
    },
    {
+    "id": "against allegations faces forced indian labour over pushback",
+    "type": "geo",
+    "title": "US Faces Indian Pushback Over Forced Labour Allegations Against Shrimp Exporters",
+    "url": "https://www.siliconindia.com/news/general/us-faces-indian-pushback-over-forced-labour-allegations-against-shrimp-exporters-nid-243288-cid-1.html",
+    "domain": "siliconindia.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-11-30T05:15:00Z",
+    "countries": [
+     "US",
+     "IN"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
     "id": "cargo early prompt proposals route shipments tariff transpacific",
     "type": "regulacion",
     "title": "US tariff proposals may prompt early cargo shipments on Transpacific route : Report",
@@ -83,22 +99,6 @@
     ],
     "sectors": [],
     "severity": "baja"
-   },
-   {
-    "id": "against allegations faces forced indian labour over pushback",
-    "type": "arancel",
-    "title": "US Faces Indian Pushback Over Forced Labour Allegations Against Shrimp Exporters",
-    "url": "https://www.siliconindia.com/news/general/us-faces-indian-pushback-over-forced-labour-allegations-against-shrimp-exporters-nid-243288-cid-1.html",
-    "domain": "siliconindia.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-30T05:15:00Z",
-    "countries": [
-     "US",
-     "IN"
-    ],
-    "sectors": [],
-    "severity": "media"
    },
    {
     "id": "aluminium duty import indian recyclers scrap seek zero",
@@ -277,21 +277,6 @@
     "severity": "baja"
    },
    {
-    "id": "container hellenic news report shipping week worldwide",
-    "type": "logistica",
-    "title": "Container Report – Week 48 | Hellenic Shipping News Worldwide",
-    "url": "https://www.hellenicshippingnews.com/container-report-week-48-2/",
-    "domain": "hellenicshippingnews.com",
-    "lang": "en",
-    "sourceCountry": "China",
-    "at": "2026-11-30T00:30:00Z",
-    "countries": [],
-    "sectors": [
-     "transporte"
-    ],
-    "severity": "baja"
-   },
-   {
     "id": "blockade fires iranian military ports ship that violated",
     "type": "geo",
     "title": "US military fires at a ship that violated blockade of Iranian ports | Hellenic Shipping News Worldwide",
@@ -323,6 +308,21 @@
     ],
     "sectors": [],
     "severity": "media"
+   },
+   {
+    "id": "container hellenic news report shipping week worldwide",
+    "type": "logistica",
+    "title": "Container Report – Week 48 | Hellenic Shipping News Worldwide",
+    "url": "https://www.hellenicshippingnews.com/container-report-week-48-2/",
+    "domain": "hellenicshippingnews.com",
+    "lang": "en",
+    "sourceCountry": "China",
+    "at": "2026-11-30T00:30:00Z",
+    "countries": [],
+    "sectors": [
+     "transporte"
+    ],
+    "severity": "baja"
    },
    {
     "id": "expensive failed lives making more tariffs trump",
@@ -4799,13 +4799,10 @@
    "arancel/english: fetch failed",
    "arancel/spanish: fetch failed",
    "sancion/english: fetch failed",
-   "sancion/spanish: fetch failed",
-   "logistica/english: fetch failed",
-   "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/english: fetch failed",
-   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/english: fetch failed"
+   "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
 }
