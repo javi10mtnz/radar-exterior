@@ -1,11 +1,92 @@
 {
- "updatedAt": "2026-11-30T04:22:56.554Z",
+ "updatedAt": "2026-11-30T05:57:15.436Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
  "refresh": "Cada 15–30 minutos",
  "data": {
   "items": [
+   {
+    "id": "cargo early prompt proposals route shipments tariff transpacific",
+    "type": "arancel",
+    "title": "US tariff proposals may prompt early cargo shipments on Transpacific route : Report",
+    "url": "https://news.webindia123.com/news/Articles/Business/20261130/4526196.html",
+    "domain": "news.webindia123.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-11-30T05:15:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "against allegations faces forced indian labour over pushback",
+    "type": "arancel",
+    "title": "US Faces Indian Pushback Over Forced Labour Allegations Against Shrimp Exporters",
+    "url": "https://www.siliconindia.com/news/general/us-faces-indian-pushback-over-forced-labour-allegations-against-shrimp-exporters-nid-243288-cid-1.html",
+    "domain": "siliconindia.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-11-30T05:15:00Z",
+    "countries": [
+     "US",
+     "IN"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "aluminium duty import indian recyclers scrap seek zero",
+    "type": "arancel",
+    "title": "Indian recyclers seek zero import duty on aluminium scrap amid EU export curbs",
+    "url": "https://economictimes.indiatimes.com/small-biz/sme-sector/indian-recyclers-seek-zero-import-duty-on-aluminium-scrap-amid-eu-export-curbs/articleshow/136281730.cms",
+    "domain": "economictimes.indiatimes.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-11-30T05:15:00Z",
+    "countries": [
+     "IN",
+     "EU"
+    ],
+    "sectors": [
+     "industria"
+    ],
+    "severity": "media"
+   },
+   {
+    "id": "contracts european exporters high indian meeting secure value",
+    "type": "arancel",
+    "title": "Indian exporters can secure high - value European contracts by meeting EU norms : GTRI",
+    "url": "https://aninews.in/news/business/indian-exporters-can-secure-high-value-european-contracts-by-meeting-eu-norms-gtri20261129190735/",
+    "domain": "aninews.in",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-11-30T04:15:00Z",
+    "countries": [
+     "IN",
+     "EU"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "amid donald fresh modi modi praises tariff trump",
+    "type": "arancel",
+    "title": "Im a big Modi fan : Donald Trump praises PM Modi amid fresh tariff tensions between India , US",
+    "url": "https://economictimes.indiatimes.com/news/international/world-news/im-a-big-modi-fan-donald-trump-praises-pm-modi-calls-him-a-great-leader/articleshow/136278645.cms",
+    "domain": "economictimes.indiatimes.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-11-30T03:30:00Z",
+    "countries": [
+     "US",
+     "IN"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
    {
     "id": "enter general international joint nansha terminal terminals venture",
     "type": "logistica",
@@ -18,6 +99,38 @@
     "countries": [],
     "sectors": [
      "transporte"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "chancellor healey households john kingdom millions united write",
+    "type": "arancel",
+    "title": "Chancellor John Healey set to write to millions of united kingdom households telling them to fix energy tariff before January",
+    "url": "https://www.lbc.co.uk/article/chancellor-john-healey-energy-price-fix-tariff-5Hjdnhh_2/",
+    "domain": "lbc.co.uk",
+    "lang": "en",
+    "sourceCountry": "United Kingdom",
+    "at": "2026-11-30T01:45:00Z",
+    "countries": [
+     "GB"
+    ],
+    "sectors": [
+     "energia"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "association electronics emsnow global issues section statement tariffs",
+    "type": "arancel",
+    "title": "The Global Electronics Association Issues a Section 301 Tariffs Statement · EMSNow",
+    "url": "https://www.emsnow.com/the-global-electronics-association-issues-a-section-301-tariffs-statement/",
+    "domain": "emsnow.com",
+    "lang": "en",
+    "sourceCountry": "China",
+    "at": "2026-11-30T01:30:00Z",
+    "countries": [],
+    "sectors": [
+     "tech"
     ],
     "severity": "baja"
    },
@@ -2815,38 +2928,6 @@
     "severity": "media"
    },
    {
-    "id": "aranceles china evitar interferencias mexico moderar pide terceros",
-    "type": "arancel",
-    "title": "China pide a México moderar aranceles y evitar interferencias de terceros",
-    "url": "https://lasillarota.com/nacion/2026/11/26/china-pide-a-mexico-moderar-aranceles-y-evitar-interferencias-de-terceros-539052.html",
-    "domain": "lasillarota.com",
-    "lang": "es",
-    "sourceCountry": "Mexico",
-    "at": "2026-11-26T22:15:00Z",
-    "countries": [
-     "CN",
-     "MX"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "advierte ante china comerciales medidas mexico pide prudencia",
-    "type": "arancel",
-    "title": "China pide prudencia a México ante medidas comerciales ; advierte sobre aumento de aranceles",
-    "url": "https://intoleranciadiario.com/articles/internacional/2026/11/26/1060909-china-pide-prudencia-a-mexico-ante-medidas-comerciales-advierte-sobre-aumento-de-aranceles.html",
-    "domain": "intoleranciadiario.com",
-    "lang": "es",
-    "sourceCountry": "Mexico",
-    "at": "2026-11-26T22:15:00Z",
-    "countries": [
-     "CN",
-     "MX"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
     "id": "ahead canadian cobalt congo export journal jumps mining",
     "type": "regulacion",
     "title": "Cobalt jumps 33 % ahead of Congo export ban - Canadian Mining Journal",
@@ -2892,21 +2973,6 @@
     "severity": "baja"
    },
    {
-    "id": "arancelaria mexico periodico productiva ventaja ventaja zocalo",
-    "type": "arancel",
-    "title": "México : de la ventaja arancelaria a la ventaja productiva – Periódico Zócalo",
-    "url": "https://www.zocalo.com.mx/mexico-de-la-ventaja-arancelaria-a-la-ventaja-productiva/",
-    "domain": "zocalo.com.mx",
-    "lang": "es",
-    "sourceCountry": "Mexico",
-    "at": "2026-11-26T20:45:00Z",
-    "countries": [
-     "MX"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
     "id": "advierte ante arancelaria china nueva ofensiva represalias trump",
     "type": "geo",
     "title": "China advierte con represalias ante nueva ofensiva arancelaria de Trump y pone en riesgo la tregua comercial",
@@ -2921,21 +2987,6 @@
     ],
     "sectors": [],
     "severity": "alta"
-   },
-   {
-    "id": "economies imposes magazine spotlight tariffs",
-    "type": "arancel",
-    "title": "US imposes new tariffs on 14 economies | New Spotlight Magazine",
-    "url": "https://www.spotlightnepal.com/2026/11/26/us-imposes-new-tariffs-14-economies/",
-    "domain": "spotlightnepal.com",
-    "lang": "en",
-    "sourceCountry": "Nepal",
-    "at": "2026-11-26T19:45:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "media"
    },
    {
     "id": "china china economic foreign headwinds roundtable trade weathers",
@@ -4768,14 +4819,17 @@
    }
   ],
   "partialErrors": [
-   "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "regulacion/english: fetch failed",
-   "regulacion/spanish: fetch failed",
+   "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "divisa/english: fetch failed",
-   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
+   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
 }
