@@ -1,11 +1,26 @@
 {
- "updatedAt": "2026-11-30T02:49:11.888Z",
+ "updatedAt": "2026-11-30T04:22:56.554Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
  "refresh": "Cada 15–30 minutos",
  "data": {
   "items": [
+   {
+    "id": "enter general international joint nansha terminal terminals venture",
+    "type": "logistica",
+    "title": "APM Terminals to enter joint venture in Nansha International General Terminal | Hellenic Shipping News Worldwide",
+    "url": "https://www.hellenicshippingnews.com/apm-terminals-to-enter-joint-venture-in-nansha-international-general-terminal/",
+    "domain": "hellenicshippingnews.com",
+    "lang": "en",
+    "sourceCountry": "China",
+    "at": "2026-11-30T02:45:00Z",
+    "countries": [],
+    "sectors": [
+     "transporte"
+    ],
+    "severity": "baja"
+   },
    {
     "id": "approve arms export liberalisation rules swiss voters",
     "type": "sancion",
@@ -19,6 +34,21 @@
      "CH"
     ],
     "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "container hellenic news report shipping week worldwide",
+    "type": "logistica",
+    "title": "Container Report – Week 48 | Hellenic Shipping News Worldwide",
+    "url": "https://www.hellenicshippingnews.com/container-report-week-48-2/",
+    "domain": "hellenicshippingnews.com",
+    "lang": "en",
+    "sourceCountry": "China",
+    "at": "2026-11-30T00:30:00Z",
+    "countries": [],
+    "sectors": [
+     "transporte"
+    ],
     "severity": "baja"
    },
    {
@@ -512,7 +542,7 @@
    },
    {
     "id": "abarata devaluacion doble efecto encarece exportaciones real turismo",
-    "type": "arancel",
+    "type": "divisa",
     "title": "Doble efecto : la devaluación del real encarece las exportaciones y abarata el turismo en Brasil",
     "url": "http://www.eldia.com/politica-y-economia/doble-efecto-la-devaluacion-del-real-encarece-las-exportaciones-y-abarata-el-turismo-en-brasil-politica-y-economia_1795928575",
     "domain": "eldia.com",
@@ -4735,47 +4765,16 @@
     ],
     "sectors": [],
     "severity": "baja"
-   },
-   {
-    "id": "faces from growth india squeeze story story twin",
-    "type": "divisa",
-    "title": "BT BIG STORY : India growth story faces a twin squeeze from inflation and the rupee",
-    "url": "https://www.businesstoday.in/latest/economy/story/bt-big-story-indias-growth-story-faces-a-twin-squeeze-from-inflation-and-the-rupee-568837-2026-11-20",
-    "domain": "businesstoday.in",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-23T03:30:00Z",
-    "countries": [
-     "IN"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "champions diamond fairer india rules trade",
-    "type": "sancion",
-    "title": "India champions Diamond Trade and fairer rules at UN",
-    "url": "https://newsindiatimes.com/india-champions-diamond-trade-and-fairer-rules-at-un/",
-    "domain": "newsindiatimes.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-23T03:30:00Z",
-    "countries": [
-     "IN"
-    ],
-    "sectors": [],
-    "severity": "baja"
    }
   ],
   "partialErrors": [
    "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "logistica/english: fetch failed",
    "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "regulacion/english: fetch failed",
+   "regulacion/spanish: fetch failed",
+   "divisa/english: fetch failed",
    "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
