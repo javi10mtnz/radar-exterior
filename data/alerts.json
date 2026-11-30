@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T23:54:54.812Z",
+ "updatedAt": "2026-11-30T01:22:31.232Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
@@ -7,34 +7,34 @@
  "data": {
   "items": [
    {
-    "id": "another currency hits iran mideast news other record",
-    "type": "geo",
-    "title": "Iran currency hits another record low , and other Mideast news",
-    "url": "https://www.mesabitribune.com/ap/business/irans-currency-hits-another-record-low-and-other-mideast-news/article_57cdaa97-b045-558f-8996-6b98bd38d3dd.html",
-    "domain": "mesabitribune.com",
+    "id": "approve arms export liberalisation rules swiss voters",
+    "type": "sancion",
+    "title": "Swiss Voters Approve Liberalisation of Arms Export Rules",
+    "url": "https://kenya-today.com/report-swiss-voters-approve-liberalisation-of-arms-export-rules-35340/",
+    "domain": "kenya-today.com",
     "lang": "en",
-    "sourceCountry": "",
-    "at": "2026-11-29T21:30:00Z",
+    "sourceCountry": "Kenya",
+    "at": "2026-11-30T00:45:00Z",
+    "countries": [
+     "CH"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "another currency hits iran mideast news other record",
+    "type": "sancion",
+    "title": "Iran currency hits another record low , and other Mideast news",
+    "url": "https://www.eldoradonews.com/news/2026/nov/29/irans-currency-hits-another-record-low-and-other/",
+    "domain": "eldoradonews.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-11-30T00:30:00Z",
     "countries": [
      "IR"
     ],
     "sectors": [],
     "severity": "media"
-   },
-   {
-    "id": "best echidna here idea maybe telling universe were",
-    "type": "sancion",
-    "title": "Echidna | Maybe telling the universe were here is not the best idea | Port Stephens Examiner",
-    "url": "https://www.portstephensexaminer.com.au/story/9399287/echidna-maybe-telling-the-universe-were-here-is-not-the-best-idea/",
-    "domain": "portstephensexaminer.com.au",
-    "lang": "en",
-    "sourceCountry": "Australia",
-    "at": "2026-11-29T20:30:00Z",
-    "countries": [],
-    "sectors": [
-     "transporte"
-    ],
-    "severity": "baja"
    },
    {
     "id": "expensive failed lives making more tariffs trump",
@@ -4783,12 +4783,16 @@
    }
   ],
   "partialErrors": [
-   "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "arancel/english: fetch failed",
+   "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
+   "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "regulacion/spanish: fetch failed",
+   "divisa/english: fetch failed",
+   "divisa/spanish: fetch failed",
+   "geo/english: fetch failed",
+   "geo/spanish: fetch failed"
   ]
  }
 }
