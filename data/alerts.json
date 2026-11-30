@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T01:22:31.232Z",
+ "updatedAt": "2026-11-30T02:49:11.888Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
@@ -38,7 +38,7 @@
    },
    {
     "id": "expensive failed lives making more tariffs trump",
-    "type": "arancel",
+    "type": "regulacion",
     "title": "Pro / Con : Trump failed tariffs are making our lives more expensive",
     "url": "https://www.duluthnewstribune.com/opinion/columns/pro-con-trumps-failed-tariffs-are-making-our-lives-more-expensive",
     "domain": "duluthnewstribune.com",
@@ -723,7 +723,7 @@
    },
    {
     "id": "acuerdo aranceles colombia diciembre eliminar firmar para preve",
-    "type": "arancel",
+    "type": "regulacion",
     "title": "Colombia prevé firmar en diciembre acuerdo con EU para eliminar aranceles – Periódico Zócalo",
     "url": "https://www.zocalo.com.mx/colombia-preve-firmar-en-diciembre-acuerdo-con-eu-para-eliminar-aranceles/",
     "domain": "zocalo.com.mx",
@@ -4437,21 +4437,6 @@
     "severity": "media"
    },
    {
-    "id": "brands global india look shifts sourcing textile trade",
-    "type": "regulacion",
-    "title": "Global brands look to India for textile sourcing as trade shifts create new export opportunities",
-    "url": "http://www.bangladeshsun.com/news/279451592/global-brands-look-to-india-for-textile-sourcing-as-trade-shifts-create-new-export-opportunities",
-    "domain": "bangladeshsun.com",
-    "lang": "en",
-    "sourceCountry": "Bangladesh",
-    "at": "2026-11-24T07:15:00Z",
-    "countries": [
-     "IN"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
     "id": "bets climbs dollar euphoria fuels hike renewed",
     "type": "divisa",
     "title": "Dollar climbs as renewed AI euphoria fuels Fed hike bets",
@@ -4783,16 +4768,15 @@
    }
   ],
   "partialErrors": [
-   "arancel/english: fetch failed",
+   "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "logistica/english: fetch failed",
    "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "regulacion/spanish: fetch failed",
-   "divisa/english: fetch failed",
-   "divisa/spanish: fetch failed",
-   "geo/english: fetch failed",
-   "geo/spanish: fetch failed"
+   "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
 }
