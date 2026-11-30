@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T12:11:44.732Z",
+ "updatedAt": "2026-11-30T13:30:05.528Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
@@ -22,6 +22,22 @@
     "severity": "media"
    },
    {
+    "id": "against allegations faces forced indian labour over pushback",
+    "type": "geo",
+    "title": "US Faces Indian Pushback Over Forced Labour Allegations Against Shrimp Exporters",
+    "url": "https://www.siliconindia.com/news/general/us-faces-indian-pushback-over-forced-labour-allegations-against-shrimp-exporters-nid-243288-cid-1.html",
+    "domain": "siliconindia.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-11-30T05:15:00Z",
+    "countries": [
+     "US",
+     "IN"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
     "id": "cargo early prompt proposals route shipments tariff transpacific",
     "type": "regulacion",
     "title": "US tariff proposals may prompt early cargo shipments on Transpacific route : Report",
@@ -35,22 +51,6 @@
     ],
     "sectors": [],
     "severity": "baja"
-   },
-   {
-    "id": "against allegations faces forced indian labour over pushback",
-    "type": "arancel",
-    "title": "US Faces Indian Pushback Over Forced Labour Allegations Against Shrimp Exporters",
-    "url": "https://www.siliconindia.com/news/general/us-faces-indian-pushback-over-forced-labour-allegations-against-shrimp-exporters-nid-243288-cid-1.html",
-    "domain": "siliconindia.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-30T05:15:00Z",
-    "countries": [
-     "US",
-     "IN"
-    ],
-    "sectors": [],
-    "severity": "media"
    },
    {
     "id": "aluminium duty import indian recyclers scrap seek zero",
@@ -69,6 +69,21 @@
      "industria"
     ],
     "severity": "media"
+   },
+   {
+    "id": "acuerdo colombia comercial diario diciembre espera firmar",
+    "type": "arancel",
+    "title": "Colombia espera firmar en diciembre un acuerdo comercial con | DIARIO DEL SUR",
+    "url": "http://diariodelsur.com.co/noticias/colombia-espera-firmar-en-diciembre-un-acuerdo-comercial-con-estados-unidos",
+    "domain": "diariodelsur.com.co",
+    "lang": "es",
+    "sourceCountry": "Colombia",
+    "at": "2026-11-30T04:45:00Z",
+    "countries": [
+     "CO"
+    ],
+    "sectors": [],
+    "severity": "baja"
    },
    {
     "id": "contracts european exporters high indian meeting secure value",
@@ -150,6 +165,22 @@
     "severity": "baja"
    },
    {
+    "id": "advierte aranceles china exige nuevos posibles retirar trump",
+    "type": "arancel",
+    "title": "China exige a Trump retirar nuevos aranceles ; advierte posibles represalias comerciales",
+    "url": "https://chihuahua.quadratin.com.mx/internacionales/china-exige-a-trump-retirar-nuevos-aranceles-advierte-posibles-represalias-comerciales/",
+    "domain": "chihuahua.quadratin.com.mx",
+    "lang": "es",
+    "sourceCountry": "Mexico",
+    "at": "2026-11-30T01:30:00Z",
+    "countries": [
+     "US",
+     "CN"
+    ],
+    "sectors": [],
+    "severity": "alta"
+   },
+   {
     "id": "association electronics emsnow global issues section statement tariffs",
     "type": "arancel",
     "title": "The Global Electronics Association Issues a Section 301 Tariffs Statement · EMSNow",
@@ -180,6 +211,39 @@
     "severity": "baja"
    },
    {
+    "id": "blockade fires iranian military ports ship that violated",
+    "type": "geo",
+    "title": "US military fires at a ship that violated blockade of Iranian ports | Hellenic Shipping News Worldwide",
+    "url": "https://www.hellenicshippingnews.com/us-military-fires-at-a-ship-that-violated-blockade-of-iranian-ports/",
+    "domain": "hellenicshippingnews.com",
+    "lang": "en",
+    "sourceCountry": "China",
+    "at": "2026-11-30T00:30:00Z",
+    "countries": [
+     "US",
+     "IR"
+    ],
+    "sectors": [
+     "transporte"
+    ],
+    "severity": "alta"
+   },
+   {
+    "id": "another currency hits iran mideast news other record",
+    "type": "geo",
+    "title": "Iran currency hits another record low , and other Mideast news",
+    "url": "https://www.eldoradonews.com/news/2026/nov/29/irans-currency-hits-another-record-low-and-other/",
+    "domain": "eldoradonews.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-11-30T00:30:00Z",
+    "countries": [
+     "IR"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
     "id": "container hellenic news report shipping week worldwide",
     "type": "logistica",
     "title": "Container Report – Week 48 | Hellenic Shipping News Worldwide",
@@ -193,21 +257,6 @@
      "transporte"
     ],
     "severity": "baja"
-   },
-   {
-    "id": "another currency hits iran mideast news other record",
-    "type": "sancion",
-    "title": "Iran currency hits another record low , and other Mideast news",
-    "url": "https://www.eldoradonews.com/news/2026/nov/29/irans-currency-hits-another-record-low-and-other/",
-    "domain": "eldoradonews.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-30T00:30:00Z",
-    "countries": [
-     "IR"
-    ],
-    "sectors": [],
-    "severity": "media"
    },
    {
     "id": "expensive failed lives making more tariffs trump",
@@ -240,6 +289,21 @@
     "severity": "baja"
    },
    {
+    "id": "currency dollar grim hits iran milestone million rials",
+    "type": "geo",
+    "title": "Iran currency hits grim new milestone of 3 million rials to the dollar – The Frontier Post",
+    "url": "https://thefrontierpost.com/irans-currency-hits-grim-new-milestone-of-3-million-rials-to-the-dollar/",
+    "domain": "thefrontierpost.com",
+    "lang": "en",
+    "sourceCountry": "Pakistan",
+    "at": "2026-11-29T18:45:00Z",
+    "countries": [
+     "IR"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
     "id": "again between choice india tariffs threaten tough trump",
     "type": "arancel",
     "title": "Trump tariffs threaten India again : The tough choice between trade and politics",
@@ -254,21 +318,6 @@
     ],
     "sectors": [],
     "severity": "media"
-   },
-   {
-    "id": "currency dollar grim hits iran milestone million rials",
-    "type": "geo",
-    "title": "Iran currency hits grim new milestone of 3 million rials to the dollar – The Frontier Post",
-    "url": "https://thefrontierpost.com/irans-currency-hits-grim-new-milestone-of-3-million-rials-to-the-dollar/",
-    "domain": "thefrontierpost.com",
-    "lang": "en",
-    "sourceCountry": "Pakistan",
-    "at": "2026-11-29T18:45:00Z",
-    "countries": [
-     "IR"
-    ],
-    "sectors": [],
-    "severity": "baja"
    },
    {
     "id": "approve arms easing export rules swiss voters western",
@@ -4802,14 +4851,13 @@
    }
   ],
   "partialErrors": [
-   "arancel/english: fetch failed",
-   "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/english: fetch failed",
-   "divisa/spanish: fetch failed",
-   "geo/english: fetch failed"
+   "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
 }
