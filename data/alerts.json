@@ -1,11 +1,88 @@
 {
- "updatedAt": "2026-12-01T05:11:48.277Z",
+ "updatedAt": "2026-12-01T10:23:29.765Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
  "refresh": "Cada 15–30 minutos",
  "data": {
   "items": [
+   {
+    "id": "canada have like threats trade trump united wars",
+    "type": "arancel",
+    "title": "Trump threats and trade wars have united Canada like never before , former prime ministers say",
+    "url": "https://www.hindustantimes.com/world-news/trumps-threats-trade-war-have-united-canada-like-never-before-former-prime-ministers-say-101796102877241.html",
+    "domain": "hindustantimes.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-12-01T06:30:00Z",
+    "countries": [
+     "US",
+     "CA"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "exports from higher leather marine risk tariffs textile",
+    "type": "arancel",
+    "title": "Textile , leather , marine exports at risk from higher US tariffs without trade deal : US - India forum advisor",
+    "url": "http://www.vietnamtribune.com/news/279476264/textile-leather-marine-exports-at-risk-from-higher-us-tariffs-without-trade-deal-us-india-forum-advisor",
+    "domain": "vietnamtribune.com",
+    "lang": "en",
+    "sourceCountry": "Vietnam",
+    "at": "2026-12-01T04:30:00Z",
+    "countries": [
+     "US",
+     "IN"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "amid battle calm chretien harper tariff trump urge",
+    "type": "arancel",
+    "title": "Harper , Chrétien urge calm on Trump amid tariff battle",
+    "url": "https://www.niagarafallsreview.ca/politics/federal/harper-chr-tien-urge-calm-in-face-of-trump-at-leadership-event/article_6b60819d-d598-5696-a13c-343a74a550ba.html",
+    "domain": "niagarafallsreview.ca",
+    "lang": "en",
+    "sourceCountry": "Canada",
+    "at": "2026-12-01T04:30:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "calls capacity case excess misguided singapore tariff wrong",
+    "type": "arancel",
+    "title": "Singapore PM calls US excess - capacity tariff case misguided and wrong",
+    "url": "https://ianslive.in/singapore-pm-calls-us-excess-capacity-tariff-case-misguided-and-wrong--20261201074203",
+    "domain": "ianslive.in",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-12-01T04:30:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "control cooperation export impressed singapore with",
+    "type": "sancion",
+    "title": "US impressed with Singapore export control cooperation",
+    "url": "https://www.businesstimes.com.sg/singapore/us-impressed-singapores-export-control-cooperation",
+    "domain": "businesstimes.com.sg",
+    "lang": "en",
+    "sourceCountry": "Singapore",
+    "at": "2026-12-01T04:30:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
    {
     "id": "asean chapter china free promise root takes trade",
     "type": "regulacion",
@@ -22,30 +99,14 @@
     "severity": "baja"
    },
    {
-    "id": "exports from higher leather marine risk tariffs textile",
-    "type": "regulacion",
-    "title": "Textile , leather , marine exports at risk from higher US tariffs without trade deal : US - India forum advisor",
-    "url": "http://www.vietnamtribune.com/news/279476264/textile-leather-marine-exports-at-risk-from-higher-us-tariffs-without-trade-deal-us-india-forum-advisor",
-    "domain": "vietnamtribune.com",
+    "id": "america billions corporate raking refunds tariff trump",
+    "type": "arancel",
+    "title": "Corporate America Is Raking In Billions In Trump Tariff Refunds",
+    "url": "http://www.zerohedge.com/personal-finance/corporate-america-raking-billions-trump-tariff-refunds",
+    "domain": "zerohedge.com",
     "lang": "en",
-    "sourceCountry": "Vietnam",
-    "at": "2026-12-01T04:30:00Z",
-    "countries": [
-     "US",
-     "IN"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "calls capacity case excess misguided singapore tariff wrong",
-    "type": "regulacion",
-    "title": "Singapore PM calls US excess - capacity tariff case misguided and wrong",
-    "url": "https://ianslive.in/singapore-pm-calls-us-excess-capacity-tariff-case-misguided-and-wrong--20261201074203",
-    "domain": "ianslive.in",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-12-01T04:30:00Z",
+    "sourceCountry": "United States",
+    "at": "2026-12-01T03:30:00Z",
     "countries": [
      "US"
     ],
@@ -54,7 +115,7 @@
    },
    {
     "id": "agreement asean china free headlines trade upgraded xinhua",
-    "type": "regulacion",
+    "type": "arancel",
     "title": "Xinhua Headlines : How an upgraded China - ASEAN free trade agreement will deepen regional integration - Xinhua",
     "url": "https://english.news.cn/20261130/90571fb1bb8f4494938ddc27776749e2/c.html",
     "domain": "english.news.cn",
@@ -68,8 +129,88 @@
     "severity": "baja"
    },
    {
+    "id": "capacity discuss excess govt industry targeting tariffs",
+    "type": "arancel",
+    "title": "Govt , industry discuss US tariffs targeting excess capacity",
+    "url": "https://www.koreaherald.com/article/10955194",
+    "domain": "koreaherald.com",
+    "lang": "en",
+    "sourceCountry": "South Korea",
+    "at": "2026-12-01T03:30:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "aplican aumentan casetas cuota incremento mexico segundo tarifas",
+    "type": "arancel",
+    "title": "Aumentan tarifas en casetas de cuota de México ; aplican segundo incremento del año previo a vacaciones decembrinas",
+    "url": "https://noticaribe.com.mx/2026/11/30/aumentan-tarifas-en-casetas-de-cuota-de-mexico-aplican-segundo-incremento-del-ano-previo-a-vacaciones-decembrinas/",
+    "domain": "noticaribe.com.mx",
+    "lang": "es",
+    "sourceCountry": "Mexico",
+    "at": "2026-12-01T03:30:00Z",
+    "countries": [
+     "MX"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "answer china faces huang jensen lawmakers nvidia questions",
+    "type": "sancion",
+    "title": "Jensen Huang faces US lawmakers : Nvidia CEO to answer questions on China spy links and chip exports",
+    "url": "https://www.livemint.com/companies/people/jensen-huang-faces-us-lawmakers-nvidia-ceo-to-answer-questions-on-china-spy-links-and-chip-exports-11796089850047.html",
+    "domain": "livemint.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-12-01T03:30:00Z",
+    "countries": [
+     "US",
+     "CN"
+    ],
+    "sectors": [
+     "tech"
+    ],
+    "severity": "media"
+   },
+   {
+    "id": "free pass polluters proposed rules shipping transshipment",
+    "type": "logistica",
+    "title": "Proposed EU Transshipment Rules Are A Free Pass For Big Shipping Polluters",
+    "url": "https://cleantechnica.com/2026/11/30/proposed-eu-transshipment-rules-are-a-free-pass-for-big-shipping-polluters/",
+    "domain": "cleantechnica.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-01T03:30:00Z",
+    "countries": [
+     "EU"
+    ],
+    "sectors": [
+     "transporte"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "consumer cost estimate proposes tariffs trump",
+    "type": "arancel",
+    "title": "No consumer cost estimate as Trump proposes tariffs up to 35 %",
+    "url": "https://www.djournal.com/news/national/no-consumer-cost-estimate-as-trump-proposes-tariffs-up-to-35/article_9ff70005-cfa4-5f3c-9e98-af19009fcff2.html",
+    "domain": "djournal.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-01T02:30:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
     "id": "conflict deal exporters pass trade worries",
-    "type": "regulacion",
+    "type": "arancel",
     "title": "EU trade deal set to pass as conflict worries exporters",
     "url": "https://www.redlandcitybulletin.com.au/story/9400960/eu-trade-deal-set-to-pass-as-conflict-worries-exporters/",
     "domain": "redlandcitybulletin.com.au",
@@ -83,8 +224,25 @@
     "severity": "baja"
    },
    {
+    "id": "exposure hellenic minimum petrochemical producers proposed saudi weigh",
+    "type": "arancel",
+    "title": "Saudi petrochemical producers weigh exposure to proposed 15 % minimum tax | Hellenic Shipping News Worldwide",
+    "url": "https://www.hellenicshippingnews.com/saudi-petrochemical-producers-weigh-exposure-to-proposed-15-minimum-tax/",
+    "domain": "hellenicshippingnews.com",
+    "lang": "en",
+    "sourceCountry": "China",
+    "at": "2026-12-01T00:30:00Z",
+    "countries": [
+     "SA"
+    ],
+    "sectors": [
+     "transporte"
+    ],
+    "severity": "baja"
+   },
+   {
     "id": "after back deal decade greens labor talks trade",
-    "type": "regulacion",
+    "type": "arancel",
     "title": "Greens to back Labor EU trade deal after a decade of talks with trading bloc | Australian Greens",
     "url": "https://www.theguardian.com/australia-news/2026/dec/01/greens-support-labor-eu-trade-deal",
     "domain": "theguardian.com",
@@ -98,8 +256,40 @@
     "severity": "baja"
    },
    {
+    "id": "billion boom imports lifts october record",
+    "type": "arancel",
+    "title": "AI boom lifts US imports to record $365 billion in October",
+    "url": "http://www.nepalnational.com/news/279468317/ai-boom-lifts-us-imports-to-record-usd365-billion-in-october",
+    "domain": "nepalnational.com",
+    "lang": "en",
+    "sourceCountry": "Nepal",
+    "at": "2026-11-30T22:30:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [
+     "tech"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "bangladesh daily respond should star tariff wall washington",
+    "type": "arancel",
+    "title": "Washington new tariff wall : How should Bangladesh respond ? | The Daily Star | US Section 301 Tariffs : What Bangladesh Exporters Need to Know",
+    "url": "https://www.thedailystar.net/slow-reads/geopolitical-insights/news/washingtons-new-tariff-wall-how-should-bangladesh-respond-4336991",
+    "domain": "thedailystar.net",
+    "lang": "en",
+    "sourceCountry": "Bangladesh",
+    "at": "2026-11-30T22:30:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
     "id": "acuerdo aranceles busca colombia comercial elevar exportaciones",
-    "type": "regulacion",
+    "type": "arancel",
     "title": "Con acuerdo comercial , busca Colombia elevar sus exportaciones sin aranceles a EU",
     "url": "https://www.nvinoticias.com/mundo/con-acuerdo-comercial-busca-colombia-elevar-sus-exportaciones-sin-aranceles-eu/196785",
     "domain": "nvinoticias.com",
@@ -2737,37 +2927,6 @@
     "severity": "media"
    },
    {
-    "id": "2025 arroz baratas importaciones",
-    "type": "arancel",
-    "title": "Importaciones de arroz a la UE , un 22 % más baratas que en 2025",
-    "url": "https://www.agrodigital.com/2026/11/27/importaciones-arroz-ue-mercosur-myanmar-camboya/",
-    "domain": "agrodigital.com",
-    "lang": "es",
-    "sourceCountry": "Spain",
-    "at": "2026-11-27T04:30:00Z",
-    "countries": [
-     "EU"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "agree china commerce group mexico reduction tariff working",
-    "type": "arancel",
-    "title": "China , Mexico agree to set up working group on tariff reduction : commerce ministry",
-    "url": "http://en.people.cn/n3/2026/1127/c90000-20523809.html",
-    "domain": "en.people.cn",
-    "lang": "en",
-    "sourceCountry": "China",
-    "at": "2026-11-27T03:30:00Z",
-    "countries": [
-     "CN",
-     "MX"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
     "id": "exports india india remains same share times",
     "type": "regulacion",
     "title": "Share of US in India exports remains same - The Times of India",
@@ -2799,88 +2958,6 @@
     "sectors": [
      "tech"
     ],
-    "severity": "media"
-   },
-   {
-    "id": "calls says semiconductor taiwan tariff trump",
-    "type": "arancel",
-    "title": "Trump calls for 200 % semiconductor tariff ; Taiwan says cap is 15 %",
-    "url": "https://www.digitimes.com/news/a20261126PD234/taiwan-investigation-overcapacity-2026-investment.html",
-    "domain": "digitimes.com",
-    "lang": "en",
-    "sourceCountry": "China",
-    "at": "2026-11-27T02:15:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [
-     "tech"
-    ],
-    "severity": "baja"
-   },
-   {
-    "id": "acto aranceles china eeuu responde tipico unilateralismo",
-    "type": "arancel",
-    "title": "China responde a aranceles de EEUU : Es un típico acto de unilateralismo",
-    "url": "https://noticiaslatam.lat/20261127/china-responde-a-aranceles-de-eeuu-es-un-tipico-acto-de-unilateralismo-1176038516.html",
-    "domain": "noticiaslatam.lat",
-    "lang": "es",
-    "sourceCountry": "",
-    "at": "2026-11-27T01:45:00Z",
-    "countries": [
-     "US",
-     "CN"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "beef brazilian calls doped macron weeks",
-    "type": "arancel",
-    "title": "Macron Calls Brazilian Beef Doped ; EU Ban Is 12 Weeks Old",
-    "url": "https://www.riotimesonline.com/macron-brazilian-beef-doped-eu-ban-mercosur-2026/",
-    "domain": "riotimesonline.com",
-    "lang": "en",
-    "sourceCountry": "Brazil",
-    "at": "2026-11-27T01:45:00Z",
-    "countries": [
-     "BR",
-     "EU"
-    ],
-    "sectors": [
-     "alim"
-    ],
-    "severity": "alta"
-   },
-   {
-    "id": "anade arancel desploman europa ingresos nueva paga shein",
-    "type": "arancel",
-    "title": "Shein paga el arancel de la UE : sus ingresos se desploman en Europa , que le añade una nueva tasa",
-    "url": "https://www.abc.es/economia/cuentas-corrientes/shein-paga-arancel-ue-ingresos-desploman-europa-20261127013453-nt.html",
-    "domain": "abc.es",
-    "lang": "es",
-    "sourceCountry": "Spain",
-    "at": "2026-11-27T01:15:00Z",
-    "countries": [
-     "EU"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "china importado introduce lamando mexico primer sedan volkswagen",
-    "type": "arancel",
-    "title": "Volkswagen introduce en México el Lamando , su primer sedán importado de China",
-    "url": "https://cincoradio.com.mx/volkswagen-introduce-en-m-xico-el-lamando-su-primer-sed-n-importado-de-china-cr-3eb115c7180ab842712d518eef654b60/",
-    "domain": "cincoradio.com.mx",
-    "lang": "es",
-    "sourceCountry": "Mexico",
-    "at": "2026-11-27T01:15:00Z",
-    "countries": [
-     "CN",
-     "MX"
-    ],
-    "sectors": [],
     "severity": "media"
    },
    {
@@ -2963,21 +3040,6 @@
     "severity": "baja"
    },
    {
-    "id": "aranceles comerciales estados nuevos para propone socios trump",
-    "type": "arancel",
-    "title": "Trump propone nuevos aranceles para 14 socios comerciales de Estados Unidos",
-    "url": "https://abriendobrecha.tv/internacionales/trump-propone-nuevos-aranceles-para-14-socios-comerciales-de-estados-unidos/",
-    "domain": "abriendobrecha.tv",
-    "lang": "es",
-    "sourceCountry": "Honduras",
-    "at": "2026-11-27T00:30:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
     "id": "chips cloud controls export grip nvidia threatening tighten",
     "type": "sancion",
     "title": "US Export Controls Tighten Grip on Nvidia Chips , Threatening AI Cloud Access for Chinese Firms",
@@ -3009,54 +3071,6 @@
     ],
     "sectors": [],
     "severity": "baja"
-   },
-   {
-    "id": "acuerdan china crear grupo mexico reduccion sobre trabajo",
-    "type": "arancel",
-    "title": "China y México acuerdan crear grupo de trabajo sobre reducción de aranceles",
-    "url": "https://confirmado.net/china-y-mexico-acuerdan-crear-grupo-de-trabajo-sobre-reduccion-de-aranceles/",
-    "domain": "confirmado.net",
-    "lang": "es",
-    "sourceCountry": "Ecuador",
-    "at": "2026-11-27T00:15:00Z",
-    "countries": [
-     "CN",
-     "MX"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "china countermeasures over tariff threatens trade trump warning",
-    "type": "arancel",
-    "title": "TRADE WARNING : China Threatens Countermeasures Over New Trump Tariff Proposal",
-    "url": "https://www.theyeshivaworld.com/news/general/2628833/trade-warning-china-threatens-countermeasures-over-new-trump-tariff-proposal.html",
-    "domain": "theyeshivaworld.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-27T00:15:00Z",
-    "countries": [
-     "US",
-     "CN"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "brazil criticizes embraer inflation tariffs travel warns",
-    "type": "arancel",
-    "title": "Brazil Embraer criticizes new US tariffs , warns of air travel inflation",
-    "url": "https://www.spokesman.com/stories/2026/nov/26/brazils-embraer-criticizes-new-us-tariffs-warns-of/",
-    "domain": "spokesman.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-26T23:45:00Z",
-    "countries": [
-     "US",
-     "BR"
-    ],
-    "sectors": [],
-    "severity": "media"
    },
    {
     "id": "builds china gulf hold loadings steady supply vlcc",
@@ -4529,143 +4543,13 @@
     ],
     "sectors": [],
     "severity": "baja"
-   },
-   {
-    "id": "estados financieras iran redes sanciona unidos vinculadas",
-    "type": "sancion",
-    "title": "Estados Unidos sanciona a redes financieras vinculadas a Irán",
-    "url": "https://sana.sy/es/economy/2344847/",
-    "domain": "sana.sy",
-    "lang": "es",
-    "sourceCountry": "Syria",
-    "at": "2026-11-24T07:45:00Z",
-    "countries": [
-     "US",
-     "IR"
-    ],
-    "sectors": [],
-    "severity": "alta"
-   },
-   {
-    "id": "linked megaspeed nvidia probe singapore",
-    "type": "sancion",
-    "title": "Singapore probe and US ban for Nvidia - linked Megaspeed",
-    "url": "https://www.queanbeyanage.com.au/story/9397608/singapore-probe-and-us-ban-for-nvidia-linked-megaspeed/",
-    "domain": "queanbeyanage.com.au",
-    "lang": "en",
-    "sourceCountry": "Australia",
-    "at": "2026-11-24T07:45:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "bets climbs dollar euphoria fuels hike renewed",
-    "type": "divisa",
-    "title": "Dollar climbs as renewed AI euphoria fuels Fed hike bets",
-    "url": "https://www.emirates247.com/business/dollar-climbs-as-renewed-ai-euphoria-fuels-fed-hike-bets/8091",
-    "domain": "emirates247.com",
-    "lang": "en",
-    "sourceCountry": "United Arab Emirates",
-    "at": "2026-11-24T07:15:00Z",
-    "countries": [],
-    "sectors": [
-     "tech"
-    ],
-    "severity": "baja"
-   },
-   {
-    "id": "china foreign growth guangming online ports trade witness",
-    "type": "logistica",
-    "title": "China ports witness growth in foreign trade _ Guangming Online",
-    "url": "https://en.gmw.cn/2026-11/24/content_39116996.htm",
-    "domain": "en.gmw.cn",
-    "lang": "en",
-    "sourceCountry": "",
-    "at": "2026-11-24T06:30:00Z",
-    "countries": [
-     "CN"
-    ],
-    "sectors": [
-     "transporte"
-    ],
-    "severity": "baja"
-   },
-   {
-    "id": "financial global imposes iran networks sanctions targeting",
-    "type": "sancion",
-    "title": "US imposes new sanctions targeting Iran global financial networks",
-    "url": "https://news.az/news/us-imposes-new-sanctions-targeting-iran-s-global-financial-networks",
-    "domain": "news.az",
-    "lang": "en",
-    "sourceCountry": "Azerbaijan",
-    "at": "2026-11-24T06:30:00Z",
-    "countries": [
-     "US",
-     "IR"
-    ],
-    "sectors": [],
-    "severity": "alta"
-   },
-   {
-    "id": "22nd against commission european proposes round russia sanctions",
-    "type": "sancion",
-    "title": "European Commission proposes 22nd round of sanctions against Russia _ Guangming Online",
-    "url": "https://en.gmw.cn/2026-11/24/content_39117321.htm",
-    "domain": "en.gmw.cn",
-    "lang": "en",
-    "sourceCountry": "",
-    "at": "2026-11-24T06:30:00Z",
-    "countries": [
-     "RU",
-     "EU"
-    ],
-    "sectors": [],
-    "severity": "alta"
-   },
-   {
-    "id": "chip enforcement export megaspeed probe spore with working",
-    "type": "sancion",
-    "title": "Spore working with US on chip export enforcement as Megaspeed probe continues : PM Wong",
-    "url": "https://www.straitstimes.com/singapore/spore-working-with-us-on-chip-export-enforcement-as-megaspeed-probe-continues-pm-wong",
-    "domain": "straitstimes.com",
-    "lang": "en",
-    "sourceCountry": "Singapore",
-    "at": "2026-11-24T06:30:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [
-     "tech"
-    ],
-    "severity": "baja"
-   },
-   {
-    "id": "blacklist denies equity firm links msian trade with",
-    "type": "sancion",
-    "title": "Msian firm on US trade blacklist denies equity links with Sporean entity",
-    "url": "https://www.thestar.com.my/news/nation/2026/11/24/m039sian-firm-on-us-trade-blacklist-denies-equity-links-with-s039porean-entity",
-    "domain": "thestar.com.my",
-    "lang": "en",
-    "sourceCountry": "Malaysia",
-    "at": "2026-11-24T06:15:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "baja"
    }
   ],
   "partialErrors": [
-   "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "arancel/spanish: fetch failed",
-   "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/spanish: fetch failed",
+   "regulacion/english: fetch failed",
+   "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
