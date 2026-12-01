@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T02:49:21.462Z",
+ "updatedAt": "2026-12-01T05:11:48.277Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
@@ -7,14 +7,75 @@
  "data": {
   "items": [
    {
+    "id": "asean chapter china free promise root takes trade",
+    "type": "regulacion",
+    "title": "A promise takes root : A new chapter of China - ASEAN free trade - Academia",
+    "url": "http://www.thejakartapost.com/opinion/2026/12/01/a-promise-takes-root-a-new-chapter-of-china-asean-free-trade",
+    "domain": "thejakartapost.com",
+    "lang": "en",
+    "sourceCountry": "Indonesia",
+    "at": "2026-12-01T04:30:00Z",
+    "countries": [
+     "CN"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "exports from higher leather marine risk tariffs textile",
+    "type": "regulacion",
+    "title": "Textile , leather , marine exports at risk from higher US tariffs without trade deal : US - India forum advisor",
+    "url": "http://www.vietnamtribune.com/news/279476264/textile-leather-marine-exports-at-risk-from-higher-us-tariffs-without-trade-deal-us-india-forum-advisor",
+    "domain": "vietnamtribune.com",
+    "lang": "en",
+    "sourceCountry": "Vietnam",
+    "at": "2026-12-01T04:30:00Z",
+    "countries": [
+     "US",
+     "IN"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "calls capacity case excess misguided singapore tariff wrong",
+    "type": "regulacion",
+    "title": "Singapore PM calls US excess - capacity tariff case misguided and wrong",
+    "url": "https://ianslive.in/singapore-pm-calls-us-excess-capacity-tariff-case-misguided-and-wrong--20261201074203",
+    "domain": "ianslive.in",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-12-01T04:30:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "agreement asean china free headlines trade upgraded xinhua",
+    "type": "regulacion",
+    "title": "Xinhua Headlines : How an upgraded China - ASEAN free trade agreement will deepen regional integration - Xinhua",
+    "url": "https://english.news.cn/20261130/90571fb1bb8f4494938ddc27776749e2/c.html",
+    "domain": "english.news.cn",
+    "lang": "en",
+    "sourceCountry": "",
+    "at": "2026-12-01T03:30:00Z",
+    "countries": [
+     "CN"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
     "id": "conflict deal exporters pass trade worries",
     "type": "regulacion",
     "title": "EU trade deal set to pass as conflict worries exporters",
-    "url": "https://www.bunburymail.com.au/story/9400960/eu-trade-deal-set-to-pass-as-conflict-worries-exporters/",
-    "domain": "bunburymail.com.au",
+    "url": "https://www.redlandcitybulletin.com.au/story/9400960/eu-trade-deal-set-to-pass-as-conflict-worries-exporters/",
+    "domain": "redlandcitybulletin.com.au",
     "lang": "en",
     "sourceCountry": "Australia",
-    "at": "2026-11-30T22:30:00Z",
+    "at": "2026-12-01T00:30:00Z",
     "countries": [
      "EU"
     ],
@@ -38,7 +99,7 @@
    },
    {
     "id": "acuerdo aranceles busca colombia comercial elevar exportaciones",
-    "type": "arancel",
+    "type": "regulacion",
     "title": "Con acuerdo comercial , busca Colombia elevar sus exportaciones sin aranceles a EU",
     "url": "https://www.nvinoticias.com/mundo/con-acuerdo-comercial-busca-colombia-elevar-sus-exportaciones-sin-aranceles-eu/196785",
     "domain": "nvinoticias.com",
@@ -82,21 +143,6 @@
     ],
     "sectors": [],
     "severity": "media"
-   },
-   {
-    "id": "agreement asean china free headlines trade upgraded xinhua",
-    "type": "regulacion",
-    "title": "Xinhua Headlines : How an upgraded China - ASEAN free trade agreement will deepen regional integration",
-    "url": "http://www.southeastasiapost.com/news/279475211/xinhua-headlines-how-an-upgraded-china-asean-free-trade-agreement-will-deepen-regional-integration",
-    "domain": "southeastasiapost.com",
-    "lang": "en",
-    "sourceCountry": "Pakistan",
-    "at": "2026-11-30T21:30:00Z",
-    "countries": [
-     "CN"
-    ],
-    "sectors": [],
-    "severity": "baja"
    },
    {
     "id": "automotive chain continental gqeberha halts risk supply tyre",
@@ -147,6 +193,21 @@
     "severity": "media"
    },
    {
+    "id": "cargo early prompt proposals route shipments tariff transpacific",
+    "type": "regulacion",
+    "title": "US tariff proposals may prompt early cargo shipments on Transpacific route : Report",
+    "url": "https://news.webindia123.com/news/Articles/Business/20261130/4526196.html",
+    "domain": "news.webindia123.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-11-30T05:15:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
     "id": "against allegations faces forced indian labour over pushback",
     "type": "geo",
     "title": "US Faces Indian Pushback Over Forced Labour Allegations Against Shrimp Exporters",
@@ -161,21 +222,6 @@
     ],
     "sectors": [],
     "severity": "media"
-   },
-   {
-    "id": "cargo early prompt proposals route shipments tariff transpacific",
-    "type": "logistica",
-    "title": "US tariff proposals may prompt early cargo shipments on Transpacific route : Report",
-    "url": "https://news.webindia123.com/news/Articles/Business/20261130/4526196.html",
-    "domain": "news.webindia123.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-30T05:15:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "baja"
    },
    {
     "id": "aluminium duty import indian recyclers scrap seek zero",
@@ -4148,23 +4194,6 @@
     "severity": "baja"
    },
    {
-    "id": "australia both deal farmers land oppose sides trade",
-    "type": "regulacion",
-    "title": "Why farmers on both sides oppose the Australia - EU trade deal | The Land",
-    "url": "https://www.theland.com.au/story/9394335/why-farmers-on-both-sides-oppose-the-australia-eu-trade-deal/",
-    "domain": "theland.com.au",
-    "lang": "en",
-    "sourceCountry": "Australia",
-    "at": "2026-11-25T03:30:00Z",
-    "countries": [
-     "EU"
-    ],
-    "sectors": [
-     "alim"
-    ],
-    "severity": "baja"
-   },
-   {
     "id": "2027 ajuste brasil cuentas para presidente publicas sanciona",
     "type": "sancion",
     "title": "Presidente de Brasil sanciona ley para ajuste de las cuentas públicas en 2027",
@@ -4197,23 +4226,6 @@
     "severity": "alta"
    },
    {
-    "id": "administration china considering india raising report tariffs trump",
-    "type": "regulacion",
-    "title": "Trump administration considering raising tariffs on India , China : Report",
-    "url": "https://www.tribuneindia.com/news/business/trump-administration-considering-raising-tariffs-on-india-china-result-of-section-301-probe-to-be-announced-report/",
-    "domain": "tribuneindia.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-25T03:15:00Z",
-    "countries": [
-     "US",
-     "CN",
-     "IN"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
     "id": "continues hormuz iran ramps sanctions ships strait targeting",
     "type": "geo",
     "title": "Iran Continues Targeting Ships in Strait of Hormuz as US Ramps Up Sanctions",
@@ -4228,23 +4240,6 @@
     ],
     "sectors": [],
     "severity": "alta"
-   },
-   {
-    "id": "australia both deal farmers oppose sides stock trade",
-    "type": "regulacion",
-    "title": "Why farmers on both sides oppose the Australia - EU trade deal | Stock Journal",
-    "url": "https://www.stockjournal.com.au/story/9394335/why-farmers-on-both-sides-oppose-the-australia-eu-trade-deal/",
-    "domain": "stockjournal.com.au",
-    "lang": "en",
-    "sourceCountry": "Australia",
-    "at": "2026-11-25T02:45:00Z",
-    "countries": [
-     "EU"
-    ],
-    "sectors": [
-     "alim"
-    ],
-    "severity": "baja"
    },
    {
     "id": "altos ataques cargos cuatro huties londres reanudacion sanciona",
@@ -4275,23 +4270,6 @@
     ],
     "sectors": [],
     "severity": "baja"
-   },
-   {
-    "id": "auto canada china could into push tariffs trump",
-    "type": "regulacion",
-    "title": "Could Trump Auto Tariffs Push Canada into China Arms ?",
-    "url": "https://www.autoweek.com/news/a74524458/trump-auto-tariffs-push-canada-to-china/",
-    "domain": "autoweek.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-25T02:15:00Z",
-    "countries": [
-     "US",
-     "CN",
-     "CA"
-    ],
-    "sectors": [],
-    "severity": "media"
    },
    {
     "id": "china conspiring convicts court fraud huawei steal trade",
@@ -4678,94 +4656,17 @@
     ],
     "sectors": [],
     "severity": "baja"
-   },
-   {
-    "id": "corporation expansion fleet india opens shipping tenders",
-    "type": "logistica",
-    "title": "Shipping Corporation of India Opens Tenders for $3B Fleet Expansion",
-    "url": "https://maritime-executive.com/article/shipping-corporation-of-india-opens-tenders-for-3b-fleet-expansion",
-    "domain": "maritime-executive.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-24T04:45:00Z",
-    "countries": [
-     "IN"
-    ],
-    "sectors": [
-     "transporte"
-    ],
-    "severity": "baja"
-   },
-   {
-    "id": "chile chile firms market peso report rise stocks",
-    "type": "divisa",
-    "title": "Chile Stocks Rise 0 . 96 % as Peso Firms | Chile Market Report , Nov 23",
-    "url": "https://www.riotimesonline.com/chile-markets-ipsa-peso-monday-november-23-2026/",
-    "domain": "riotimesonline.com",
-    "lang": "en",
-    "sourceCountry": "Brazil",
-    "at": "2026-11-24T04:45:00Z",
-    "countries": [
-     "CL"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "colombia colombian dollar market peso report slips tops",
-    "type": "divisa",
-    "title": "Colombian Peso Slips as Dollar Tops 3 , 500 | Colombia Market Report …",
-    "url": "https://www.riotimesonline.com/colombia-markets-colcap-peso-monday-november-23-2026/",
-    "domain": "riotimesonline.com",
-    "lang": "en",
-    "sourceCountry": "Brazil",
-    "at": "2026-11-24T04:45:00Z",
-    "countries": [
-     "CO"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "autores bulos china creados desastres epidemias sanciona sobre",
-    "type": "sancion",
-    "title": "China sanciona a autores de bulos creados con IA sobre desastres , epidemias y alimentos",
-    "url": "https://rpp.pe/mundo/china/china-sanciona-a-autores-de-bulos-creados-con-ia-sobre-desastres-epidemias-y-alimentos-noticia-1719387",
-    "domain": "rpp.pe",
-    "lang": "es",
-    "sourceCountry": "Peru",
-    "at": "2026-11-24T03:15:00Z",
-    "countries": [
-     "CN"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "after economy iran leaders panicking secretary treasury underwater",
-    "type": "sancion",
-    "title": "Iran economy is underwater , leaders are panicking : US Treasury Secretary after fresh sanctions",
-    "url": "http://www.iranherald.com/news/279451229/iran-economy-is-underwater-leaders-are-panicking-us-treasury-secretary-after-fresh-sanctions",
-    "domain": "iranherald.com",
-    "lang": "en",
-    "sourceCountry": "Iran",
-    "at": "2026-11-24T03:15:00Z",
-    "countries": [
-     "US",
-     "IR"
-    ],
-    "sectors": [],
-    "severity": "alta"
    }
   ],
   "partialErrors": [
    "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "arancel/spanish: fetch failed",
    "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "logistica/english: fetch failed",
+   "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "divisa/spanish: fetch failed",
+   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
