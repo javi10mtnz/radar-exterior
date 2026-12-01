@@ -1,26 +1,11 @@
 {
- "updatedAt": "2026-12-01T19:32:04.282Z",
+ "updatedAt": "2026-12-01T21:42:20.588Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
  "refresh": "Cada 15–30 minutos",
  "data": {
   "items": [
-   {
-    "id": "chinos coches europa frenazo hibridos importacion llegada restringe",
-    "type": "arancel",
-    "title": "Frenazo de Europa a la importación de coches híbridos chinos : así restringe su llegada desde hoy mismo",
-    "url": "https://www.marca.com/coches-y-motos/coches/2026/12/01/frenazo-europa-importacion-coches-hibridos-chinos-asi-restringe-llegada-hoy.html",
-    "domain": "marca.com",
-    "lang": "es",
-    "sourceCountry": "Spain",
-    "at": "2026-12-01T11:30:00Z",
-    "countries": [
-     "CN"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
    {
     "id": "2027 cargo demand fall growth rates slow xeneta",
     "type": "logistica",
@@ -34,6 +19,21 @@
     "sectors": [
      "transporte"
     ],
+    "severity": "baja"
+   },
+   {
+    "id": "chinos coches europa frenazo hibridos importacion llegada restringe",
+    "type": "arancel",
+    "title": "Frenazo de Europa a la importación de coches híbridos chinos : así restringe su llegada desde hoy mismo",
+    "url": "https://www.marca.com/coches-y-motos/coches/2026/12/01/frenazo-europa-importacion-coches-hibridos-chinos-asi-restringe-llegada-hoy.html",
+    "domain": "marca.com",
+    "lang": "es",
+    "sourceCountry": "Spain",
+    "at": "2026-12-01T11:30:00Z",
+    "countries": [
+     "CN"
+    ],
+    "sectors": [],
     "severity": "baja"
    },
    {
@@ -53,7 +53,7 @@
    },
    {
     "id": "canada have like threats trade trump united wars",
-    "type": "arancel",
+    "type": "geo",
     "title": "Trump threats and trade wars have united Canada like never before , former prime ministers say",
     "url": "https://www.hindustantimes.com/world-news/trumps-threats-trade-war-have-united-canada-like-never-before-former-prime-ministers-say-101796102877241.html",
     "domain": "hindustantimes.com",
@@ -115,7 +115,7 @@
    },
    {
     "id": "amid battle calm chretien harper tariff trump urge",
-    "type": "arancel",
+    "type": "geo",
     "title": "Harper , Chrétien urge calm on Trump amid tariff battle",
     "url": "https://www.niagarafallsreview.ca/politics/federal/harper-chr-tien-urge-calm-in-face-of-trump-at-leadership-event/article_6b60819d-d598-5696-a13c-343a74a550ba.html",
     "domain": "niagarafallsreview.ca",
@@ -141,6 +141,23 @@
      "US"
     ],
     "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "free pass polluters proposed rules shipping transshipment",
+    "type": "logistica",
+    "title": "Proposed EU Transshipment Rules Are A Free Pass For Big Shipping Polluters",
+    "url": "https://cleantechnica.com/2026/11/30/proposed-eu-transshipment-rules-are-a-free-pass-for-big-shipping-polluters/",
+    "domain": "cleantechnica.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-01T03:30:00Z",
+    "countries": [
+     "EU"
+    ],
+    "sectors": [
+     "transporte"
+    ],
     "severity": "baja"
    },
    {
@@ -171,23 +188,6 @@
      "MX"
     ],
     "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "free pass polluters proposed rules shipping transshipment",
-    "type": "logistica",
-    "title": "Proposed EU Transshipment Rules Are A Free Pass For Big Shipping Polluters",
-    "url": "https://cleantechnica.com/2026/11/30/proposed-eu-transshipment-rules-are-a-free-pass-for-big-shipping-polluters/",
-    "domain": "cleantechnica.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-12-01T03:30:00Z",
-    "countries": [
-     "EU"
-    ],
-    "sectors": [
-     "transporte"
-    ],
     "severity": "baja"
    },
    {
@@ -334,7 +334,7 @@
    },
    {
     "id": "acuerdo aranceles busca colombia comercial elevar exportaciones",
-    "type": "arancel",
+    "type": "regulacion",
     "title": "Con acuerdo comercial , busca Colombia elevar sus exportaciones sin aranceles a EU",
     "url": "https://www.nvinoticias.com/mundo/con-acuerdo-comercial-busca-colombia-elevar-sus-exportaciones-sin-aranceles-eu/196785",
     "domain": "nvinoticias.com",
@@ -4525,67 +4525,17 @@
     ],
     "sectors": [],
     "severity": "media"
-   },
-   {
-    "id": "alliance global landmark maersk north shipping south",
-    "type": "logistica",
-    "title": "Maersk and ONE Eye Landmark Global North - South Shipping Alliance",
-    "url": "https://gcaptain.com/maersk-and-one-eye-landmark-global-north-south-shipping-alliance/",
-    "domain": "gcaptain.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-24T21:30:00Z",
-    "countries": [],
-    "sectors": [
-     "transporte"
-    ],
-    "severity": "baja"
-   },
-   {
-    "id": "domestic giant india major seeks shipping ships state",
-    "type": "logistica",
-    "title": "India State Shipping Giant Seeks Up to 22 New Ships in Major Domestic Shipbuilding Push",
-    "url": "https://gcaptain.com/indias-state-shipping-giant-seeks-up-to-22-new-ships-in-major-domestic-shipbuilding-push/",
-    "domain": "gcaptain.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-24T21:30:00Z",
-    "countries": [
-     "IN"
-    ],
-    "sectors": [
-     "transporte"
-    ],
-    "severity": "baja"
-   },
-   {
-    "id": "canadian defence mount pentagon podcast takes tensions trade",
-    "type": "geo",
-    "title": "PODCAST : Pentagon takes aim at Canadian defence as trade tensions mount",
-    "url": "https://www.620ckrm.com/2026/11/24/podcast-pentagon-takes-aim-at-canadian-defence-as-trade-tensions-mount/",
-    "domain": "620ckrm.com",
-    "lang": "en",
-    "sourceCountry": "Canada",
-    "at": "2026-11-24T20:15:00Z",
-    "countries": [
-     "CA"
-    ],
-    "sectors": [],
-    "severity": "baja"
    }
   ],
   "partialErrors": [
-   "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "sancion/english: fetch failed",
+   "arancel/english: fetch failed",
+   "arancel/spanish: fetch failed",
+   "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "divisa/english: fetch failed",
    "divisa/spanish: fetch failed",
-   "geo/english: fetch failed",
-   "geo/spanish: fetch failed"
+   "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
 }
