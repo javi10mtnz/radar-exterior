@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T21:42:20.588Z",
+ "updatedAt": "2026-12-01T23:27:57.742Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
@@ -4442,100 +4442,17 @@
      "alim"
     ],
     "severity": "baja"
-   },
-   {
-    "id": "found giant guilty huawei secrets stealing tech trade",
-    "type": "sancion",
-    "title": "Tech giant Huawei found guilty of stealing trade secrets",
-    "url": "https://www.euronews.com/2026/11/24/tech-giant-huawei-found-guilty-of-stealing-trade-secrets-but-acquitted-of-racketeering",
-    "domain": "euronews.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-24T22:30:00Z",
-    "countries": [],
-    "sectors": [
-     "tech"
-    ],
-    "severity": "baja"
-   },
-   {
-    "id": "deal european libya null parliament sanctions turkey void",
-    "type": "sancion",
-    "title": "European Parliament : Turkey - Libya Deal Null and Void – Sanctions and Cyprus Power Cable on the Agenda - European Parliament : Turkey - Libya Deal Null and Void – Sanctions and Cyprus Power Cable on the Agenda",
-    "url": "https://www.inewsgr.com/330/European-Parliament-Turkey-Libya-Deal-Null-and-Void--Sanctions-and-Cyprus-Power-Cable-on-the-Agenda.htm",
-    "domain": "inewsgr.com",
-    "lang": "en",
-    "sourceCountry": "Greece",
-    "at": "2026-11-24T22:30:00Z",
-    "countries": [
-     "TR",
-     "EU"
-    ],
-    "sectors": [
-     "energia"
-    ],
-    "severity": "alta"
-   },
-   {
-    "id": "chinese conspiracy finds giant guilty huawei jury tech",
-    "type": "sancion",
-    "title": "Jury finds Chinese tech giant Huawei guilty of conspiracy to steal trade secrets",
-    "url": "https://nypost.com/2026/11/24/business/jury-finds-chinese-tech-giant-huawei-guilty-of-conspiracy-to-steal-trade-secrets/",
-    "domain": "nypost.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-24T22:15:00Z",
-    "countries": [
-     "CN"
-    ],
-    "sectors": [
-     "tech"
-    ],
-    "severity": "baja"
-   },
-   {
-    "id": "22nd banks novinite package russia sanctions sports takes",
-    "type": "sancion",
-    "title": "EU 22nd Russia Sanctions Package Takes Aim at Banks , Oil and Sports - Novinite . com",
-    "url": "https://www.novinite.com/view_news.php?id=241758",
-    "domain": "novinite.com",
-    "lang": "en",
-    "sourceCountry": "Bulgaria",
-    "at": "2026-11-24T22:15:00Z",
-    "countries": [
-     "RU",
-     "EU"
-    ],
-    "sectors": [],
-    "severity": "alta"
-   },
-   {
-    "id": "about banks business china convicted deceiving huawei iran",
-    "type": "sancion",
-    "title": "China Huawei convicted of deceiving banks about business in Iran and stealing US trade secrets | Huawei",
-    "url": "https://www.theguardian.com/technology/2026/nov/24/huawei-china-convicted-deceiving-banks-stealing-us-trade-secrets",
-    "domain": "theguardian.com",
-    "lang": "en",
-    "sourceCountry": "United Kingdom",
-    "at": "2026-11-24T21:45:00Z",
-    "countries": [
-     "US",
-     "CN",
-     "IR"
-    ],
-    "sectors": [],
-    "severity": "media"
    }
   ],
   "partialErrors": [
-   "arancel/english: fetch failed",
-   "arancel/spanish: fetch failed",
+   "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/english: fetch failed",
-   "divisa/spanish: fetch failed",
-   "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
+   "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
 }
