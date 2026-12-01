@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T17:30:25.100Z",
+ "updatedAt": "2026-12-01T19:32:04.282Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
@@ -68,8 +68,23 @@
     "severity": "media"
    },
    {
+    "id": "asean chapter china free promise root takes trade",
+    "type": "regulacion",
+    "title": "A promise takes root : A new chapter of China - ASEAN free trade - Academia",
+    "url": "http://www.thejakartapost.com/opinion/2026/12/01/a-promise-takes-root-a-new-chapter-of-china-asean-free-trade",
+    "domain": "thejakartapost.com",
+    "lang": "en",
+    "sourceCountry": "Indonesia",
+    "at": "2026-12-01T04:30:00Z",
+    "countries": [
+     "CN"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
     "id": "exports from higher leather marine risk tariffs textile",
-    "type": "arancel",
+    "type": "regulacion",
     "title": "Textile , leather , marine exports at risk from higher US tariffs without trade deal : US - India forum advisor",
     "url": "http://www.vietnamtribune.com/news/279476264/textile-leather-marine-exports-at-risk-from-higher-us-tariffs-without-trade-deal-us-india-forum-advisor",
     "domain": "vietnamtribune.com",
@@ -84,13 +99,13 @@
     "severity": "media"
    },
    {
-    "id": "amid battle calm chretien harper tariff trump urge",
-    "type": "arancel",
-    "title": "Harper , Chrétien urge calm on Trump amid tariff battle",
-    "url": "https://www.niagarafallsreview.ca/politics/federal/harper-chr-tien-urge-calm-in-face-of-trump-at-leadership-event/article_6b60819d-d598-5696-a13c-343a74a550ba.html",
-    "domain": "niagarafallsreview.ca",
+    "id": "calls capacity case excess misguided singapore tariff wrong",
+    "type": "regulacion",
+    "title": "Singapore PM calls US excess - capacity tariff case misguided and wrong",
+    "url": "https://ianslive.in/singapore-pm-calls-us-excess-capacity-tariff-case-misguided-and-wrong--20261201074203",
+    "domain": "ianslive.in",
     "lang": "en",
-    "sourceCountry": "Canada",
+    "sourceCountry": "India",
     "at": "2026-12-01T04:30:00Z",
     "countries": [
      "US"
@@ -99,13 +114,13 @@
     "severity": "baja"
    },
    {
-    "id": "calls capacity case excess misguided singapore tariff wrong",
+    "id": "amid battle calm chretien harper tariff trump urge",
     "type": "arancel",
-    "title": "Singapore PM calls US excess - capacity tariff case misguided and wrong",
-    "url": "https://ianslive.in/singapore-pm-calls-us-excess-capacity-tariff-case-misguided-and-wrong--20261201074203",
-    "domain": "ianslive.in",
+    "title": "Harper , Chrétien urge calm on Trump amid tariff battle",
+    "url": "https://www.niagarafallsreview.ca/politics/federal/harper-chr-tien-urge-calm-in-face-of-trump-at-leadership-event/article_6b60819d-d598-5696-a13c-343a74a550ba.html",
+    "domain": "niagarafallsreview.ca",
     "lang": "en",
-    "sourceCountry": "India",
+    "sourceCountry": "Canada",
     "at": "2026-12-01T04:30:00Z",
     "countries": [
      "US"
@@ -129,14 +144,14 @@
     "severity": "baja"
    },
    {
-    "id": "asean chapter china free promise root takes trade",
+    "id": "agreement asean china free headlines trade upgraded xinhua",
     "type": "regulacion",
-    "title": "A promise takes root : A new chapter of China - ASEAN free trade - Academia",
-    "url": "http://www.thejakartapost.com/opinion/2026/12/01/a-promise-takes-root-a-new-chapter-of-china-asean-free-trade",
-    "domain": "thejakartapost.com",
+    "title": "Xinhua Headlines : How an upgraded China - ASEAN free trade agreement will deepen regional integration - Xinhua",
+    "url": "https://english.news.cn/20261130/90571fb1bb8f4494938ddc27776749e2/c.html",
+    "domain": "english.news.cn",
     "lang": "en",
-    "sourceCountry": "Indonesia",
-    "at": "2026-12-01T04:30:00Z",
+    "sourceCountry": "",
+    "at": "2026-12-01T03:30:00Z",
     "countries": [
      "CN"
     ],
@@ -191,21 +206,6 @@
     "severity": "baja"
    },
    {
-    "id": "agreement asean china free headlines trade upgraded xinhua",
-    "type": "arancel",
-    "title": "Xinhua Headlines : How an upgraded China - ASEAN free trade agreement will deepen regional integration - Xinhua",
-    "url": "https://english.news.cn/20261130/90571fb1bb8f4494938ddc27776749e2/c.html",
-    "domain": "english.news.cn",
-    "lang": "en",
-    "sourceCountry": "",
-    "at": "2026-12-01T03:30:00Z",
-    "countries": [
-     "CN"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
     "id": "capacity discuss excess govt industry targeting tariffs",
     "type": "arancel",
     "title": "Govt , industry discuss US tariffs targeting excess capacity",
@@ -255,7 +255,7 @@
    },
    {
     "id": "conflict deal exporters pass trade worries",
-    "type": "arancel",
+    "type": "regulacion",
     "title": "EU trade deal set to pass as conflict worries exporters",
     "url": "https://www.redlandcitybulletin.com.au/story/9400960/eu-trade-deal-set-to-pass-as-conflict-worries-exporters/",
     "domain": "redlandcitybulletin.com.au",
@@ -287,7 +287,7 @@
    },
    {
     "id": "after back deal decade greens labor talks trade",
-    "type": "arancel",
+    "type": "regulacion",
     "title": "Greens to back Labor EU trade deal after a decade of talks with trading bloc | Australian Greens",
     "url": "https://www.theguardian.com/australia-news/2026/dec/01/greens-support-labor-eu-trade-deal",
     "domain": "theguardian.com",
@@ -4575,14 +4575,16 @@
    }
   ],
   "partialErrors": [
-   "arancel/english: fetch failed",
-   "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "sancion/english: fetch failed",
    "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "divisa/english: fetch failed",
+   "divisa/spanish: fetch failed",
+   "geo/english: fetch failed",
    "geo/spanish: fetch failed"
   ]
  }
