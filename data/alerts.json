@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T23:27:57.742Z",
+ "updatedAt": "2026-12-02T01:20:47.943Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
@@ -22,21 +22,6 @@
     "severity": "baja"
    },
    {
-    "id": "chinos coches europa frenazo hibridos importacion llegada restringe",
-    "type": "arancel",
-    "title": "Frenazo de Europa a la importación de coches híbridos chinos : así restringe su llegada desde hoy mismo",
-    "url": "https://www.marca.com/coches-y-motos/coches/2026/12/01/frenazo-europa-importacion-coches-hibridos-chinos-asi-restringe-llegada-hoy.html",
-    "domain": "marca.com",
-    "lang": "es",
-    "sourceCountry": "Spain",
-    "at": "2026-12-01T11:30:00Z",
-    "countries": [
-     "CN"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
     "id": "chip exports extends kospi lift streak strong winning",
     "type": "divisa",
     "title": "KOSPI extends 4 - day winning streak as strong chip exports lift investor sentiment",
@@ -49,6 +34,21 @@
     "sectors": [
      "tech"
     ],
+    "severity": "baja"
+   },
+   {
+    "id": "chinos coches europa frenazo hibridos importacion llegada restringe",
+    "type": "arancel",
+    "title": "Frenazo de Europa a la importación de coches híbridos chinos : así restringe su llegada desde hoy mismo",
+    "url": "https://www.marca.com/coches-y-motos/coches/2026/12/01/frenazo-europa-importacion-coches-hibridos-chinos-asi-restringe-llegada-hoy.html",
+    "domain": "marca.com",
+    "lang": "es",
+    "sourceCountry": "Spain",
+    "at": "2026-12-01T11:30:00Z",
+    "countries": [
+     "CN"
+    ],
+    "sectors": [],
     "severity": "baja"
    },
    {
@@ -4360,99 +4360,18 @@
      "tech"
     ],
     "severity": "baja"
-   },
-   {
-    "id": "amid blockades economic iranian lawmaker over sanctions says",
-    "type": "geo",
-    "title": "Iranian lawmaker says era of sanctions and blockades is over amid US economic curbs",
-    "url": "https://news.webindia123.com/news/Articles/World/20261125/4524130.html",
-    "domain": "news.webindia123.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-25T01:15:00Z",
-    "countries": [
-     "US",
-     "IR"
-    ],
-    "sectors": [],
-    "severity": "alta"
-   },
-   {
-    "id": "china conspiracy found fraud guilty huawei secrets trade",
-    "type": "sancion",
-    "title": "China Huawei found guilty of trade secrets conspiracy , fraud in US trial | Business and Economy News",
-    "url": "https://www.aljazeera.com/economy/2026/11/24/chinese-tech-giant-huawei-found-guilty-of-conspiracy-to-steal-trade-secrets",
-    "domain": "aljazeera.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-25T01:15:00Z",
-    "countries": [
-     "US",
-     "CN"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "after camp korea relations reviews sanctions switzerland youth",
-    "type": "sancion",
-    "title": "N Korea reviews Switzerland relations after sanctions on youth camp linked to Russia - Ukraine war",
-    "url": "https://www.dailyexcelsior.com/n-korea-reviews-switzerland-relations-after-sanctions-on-youth-camp-linked-to-russia-ukraine-war/",
-    "domain": "dailyexcelsior.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-25T00:45:00Z",
-    "countries": [
-     "CH",
-     "RU"
-    ],
-    "sectors": [],
-    "severity": "alta"
-   },
-   {
-    "id": "amid cents dollar global hits tech year zealand",
-    "type": "divisa",
-    "title": "New Zealand dollar hits 17 - year low of 54 . 07 US cents amid global tech sector correction",
-    "url": "https://english.pravda.ru/news/world/174204-new-zealand-dollar-17-year-low/",
-    "domain": "english.pravda.ru",
-    "lang": "en",
-    "sourceCountry": "Russia",
-    "at": "2026-11-25T00:30:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [
-     "tech"
-    ],
-    "severity": "baja"
-   },
-   {
-    "id": "aspiradora carne china exportaciones genera millones record unica",
-    "type": "divisa",
-    "title": "Exportaciones récord : la carne ya genera más de U$S 500 millones por mes y China ya no es la única aspiradora",
-    "url": "https://www.infocampo.com.ar/exportaciones-record-la-carne-ya-genera-mas-de-us-500-millones-por-mes-y-china-ya-no-es-la-unica-aspiradora/",
-    "domain": "infocampo.com.ar",
-    "lang": "es",
-    "sourceCountry": "Argentina",
-    "at": "2026-11-24T23:30:00Z",
-    "countries": [
-     "CN"
-    ],
-    "sectors": [
-     "alim"
-    ],
-    "severity": "baja"
    }
   ],
   "partialErrors": [
-   "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "arancel/english: fetch failed",
    "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "sancion/english: fetch failed",
    "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
+   "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "geo/spanish: fetch failed"
   ]
  }
 }
