@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T11:57:29.844Z",
+ "updatedAt": "2026-12-02T14:17:46.749Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
@@ -7,13 +7,45 @@
  "data": {
   "items": [
    {
-    "id": "miss much over point save singaporeans tariffs",
-    "type": "regulacion",
-    "title": "Do Singaporeans save too much ? US tariffs over CPF miss the point",
-    "url": "https://www.businesstimes.com.sg/opinion-features/do-singaporeans-save-too-much-us-tariff-hike-over-cpf-misses-point",
-    "domain": "businesstimes.com.sg",
+    "id": "china chip defends huang lawmakers nvidia permitted sales",
+    "type": "sancion",
+    "title": "NVIDIA Huang Defends Permitted China Chip Sales as Lawmakers Scrutinize Export Controls",
+    "url": "https://econotimes.com/NVIDIA-s-Huang-Defends-Permitted-China-Chip-Sales-as-Lawmakers-Scrutinize-Export-Controls-1782448",
+    "domain": "econotimes.com",
     "lang": "en",
-    "sourceCountry": "Singapore",
+    "sourceCountry": "United States",
+    "at": "2026-12-02T06:30:00Z",
+    "countries": [
+     "CN"
+    ],
+    "sectors": [
+     "tech"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "china exports high licenses performance require robot",
+    "type": "sancion",
+    "title": "China to require licenses for high - performance robot exports",
+    "url": "http://www.theusnews.com/news/279475267/china-to-require-licenses-for-high-performance-robot-exports",
+    "domain": "theusnews.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-02T06:30:00Z",
+    "countries": [
+     "CN"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "commerce exports howard lutnick nvidia secy testify will",
+    "type": "sancion",
+    "title": "US Commerce Secy Howard Lutnick will testify on NVIDIA exports after GOP backlash : Report",
+    "url": "http://www.hongkongherald.com/news/279478786/us-commerce-secy-howard-lutnick-will-testify-on-nvidia-exports-after-gop-backlash-report",
+    "domain": "hongkongherald.com",
+    "lang": "en",
+    "sourceCountry": "China",
     "at": "2026-12-02T06:30:00Z",
     "countries": [
      "US"
@@ -22,20 +54,19 @@
     "severity": "baja"
    },
    {
-    "id": "against bond china dollar slips widens yield yuan",
-    "type": "divisa",
-    "title": "Yuan slips against dollar as US - China bond yield gap widens , hits 4 - year high against currency basket",
-    "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/yuan-slips-against-dollar-as-us-china-bond-yield-gap-widens-hits-4-year-high-against-currency-basket/articleshow/136360965.cms",
-    "domain": "economictimes.indiatimes.com",
+    "id": "bridge busy chinese importance north shows trade traffic",
+    "type": "sancion",
+    "title": "Busy bridge traffic shows importance of Chinese trade to North Korea",
+    "url": "https://www.asiaone.com:443/asia/busy-bridge-traffic-shows-importance-chinese-trade-north-korea",
+    "domain": "asiaone.com",
     "lang": "en",
-    "sourceCountry": "India",
+    "sourceCountry": "Singapore",
     "at": "2026-12-02T06:30:00Z",
     "countries": [
-     "US",
      "CN"
     ],
     "sectors": [],
-    "severity": "media"
+    "severity": "baja"
    },
    {
     "id": "anymore hails jobs says stealing tariffs trump wont",
@@ -68,6 +99,37 @@
     "severity": "baja"
    },
    {
+    "id": "miss much over point save singaporeans tariffs",
+    "type": "regulacion",
+    "title": "Do Singaporeans save too much ? US tariffs over CPF miss the point",
+    "url": "https://www.businesstimes.com.sg/opinion-features/do-singaporeans-save-too-much-us-tariff-hike-over-cpf-misses-point",
+    "domain": "businesstimes.com.sg",
+    "lang": "en",
+    "sourceCountry": "Singapore",
+    "at": "2026-12-02T06:30:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "against bond china dollar slips widens yield yuan",
+    "type": "divisa",
+    "title": "Yuan slips against dollar as US - China bond yield gap widens , hits 4 - year high against currency basket",
+    "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/yuan-slips-against-dollar-as-us-china-bond-yield-gap-widens-hits-4-year-high-against-currency-basket/articleshow/136360965.cms",
+    "domain": "economictimes.indiatimes.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-12-02T06:30:00Z",
+    "countries": [
+     "US",
+     "CN"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
     "id": "against american fight needs singapore tariffs voices",
     "type": "arancel",
     "title": "Singapore needs American voices in its fight against US tariffs",
@@ -80,23 +142,6 @@
      "US"
     ],
     "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "china chip defends huang lawmakers nvidia permitted sales",
-    "type": "arancel",
-    "title": "NVIDIA Huang Defends Permitted China Chip Sales as Lawmakers Scrutinize Export Controls",
-    "url": "https://econotimes.com/NVIDIA-s-Huang-Defends-Permitted-China-Chip-Sales-as-Lawmakers-Scrutinize-Export-Controls-1782448",
-    "domain": "econotimes.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-12-02T06:30:00Z",
-    "countries": [
-     "CN"
-    ],
-    "sectors": [
-     "tech"
-    ],
     "severity": "baja"
    },
    {
@@ -163,6 +208,39 @@
     "severity": "baja"
    },
    {
+    "id": "backing banking committee hearing lutnick senate slams spygate",
+    "type": "sancion",
+    "title": "US Senate Banking Committee slams Lutnick for backing out of Spygate hearing , summons top export official",
+    "url": "http://www.bignewsnetwork.com/news/279478661/us-senate-banking-committee-slams-lutnick-for-backing-out-of-spygate-hearing-summons-top-export-official",
+    "domain": "bignewsnetwork.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-02T04:30:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "amid breach canada disrupted export licensing military portal",
+    "type": "sancion",
+    "title": "CANADA BREACH : Military Export Licensing Portal Disrupted Amid AI - Assisted Cyberattacks On Government Networks",
+    "url": "https://www.theyeshivaworld.com/news/general/2630938/canada-breach-military-export-licensing-portal-disrupted-amid-ai-assisted-cyberattacks-on-government-networks.html",
+    "domain": "theyeshivaworld.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-02T04:00:00Z",
+    "countries": [
+     "CA"
+    ],
+    "sectors": [
+     "transporte",
+     "tech"
+    ],
+    "severity": "baja"
+   },
+   {
     "id": "canada deal eyes globe mail summit tariff window",
     "type": "arancel",
     "title": "Canada eyes G20 summit as window for US tariff deal , Globe and Mail says",
@@ -182,7 +260,7 @@
    },
    {
     "id": "agreements analysis development inclusion india sustainable trade",
-    "type": "regulacion",
+    "type": "sancion",
     "title": "Inclusion And Sustainable Development In India New Trade Agreements - Analysis",
     "url": "https://www.eurasiareview.com/02122026-inclusion-and-sustainable-development-in-indias-new-trade-agreements-analysis/",
     "domain": "eurasiareview.com",
@@ -193,6 +271,38 @@
      "IN"
     ],
     "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "azerbaijan longtime removes sanctions trump",
+    "type": "sancion",
+    "title": "Trump Removes Longtime Sanctions on Azerbaijan",
+    "url": "https://article.wn.com/view/2026/12/02/Trump_Removes_Longtime_Sanctions_on_Azerbaijan_r/",
+    "domain": "article.wn.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-02T03:30:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "caribbean coast drug guard presence puerto ramps rico",
+    "type": "sancion",
+    "title": "US Coast Guard ramps up presence in Puerto Rico as Caribbean drug operations face scrutiny",
+    "url": "https://www.wral.com/news/ap/80e34-us-coast-guard-ramps-up-presence-in-puerto-rico-as-drug-operations-in-the-caribbean-face-scrutiny/",
+    "domain": "wral.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-02T03:30:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [
+     "transporte"
+    ],
     "severity": "baja"
    },
    {
@@ -242,38 +352,6 @@
     "severity": "baja"
    },
    {
-    "id": "caribbean coast drug guard presence puerto ramps rico",
-    "type": "sancion",
-    "title": "US Coast Guard ramps up presence in Puerto Rico as Caribbean drug operations face scrutiny",
-    "url": "https://www.wral.com/news/ap/80e34-us-coast-guard-ramps-up-presence-in-puerto-rico-as-drug-operations-in-the-caribbean-face-scrutiny/",
-    "domain": "wral.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-12-02T03:30:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [
-     "transporte"
-    ],
-    "severity": "baja"
-   },
-   {
-    "id": "azerbaijan longtime removes sanctions trump",
-    "type": "sancion",
-    "title": "Trump Removes Longtime Sanctions on Azerbaijan",
-    "url": "https://article.wn.com/view/2026/12/02/Trump_Removes_Longtime_Sanctions_on_Azerbaijan_r/",
-    "domain": "article.wn.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-12-02T03:30:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
     "id": "agreement canada comes force free indonesia into trade",
     "type": "regulacion",
     "title": "Canada - Indonesia free trade agreement comes into force",
@@ -287,22 +365,6 @@
     ],
     "sectors": [],
     "severity": "baja"
-   },
-   {
-    "id": "advanced continue deal delhi india negotiations stage trade",
-    "type": "regulacion",
-    "title": "India - US trade deal at advanced stage as negotiations continue in New Delhi",
-    "url": "https://asianews.network/india-us-trade-deal-at-advanced-stage-as-negotiations-continue-in-new-delhi/",
-    "domain": "asianews.network",
-    "lang": "en",
-    "sourceCountry": "China",
-    "at": "2026-12-02T02:30:00Z",
-    "countries": [
-     "US",
-     "IN"
-    ],
-    "sectors": [],
-    "severity": "media"
    },
    {
     "id": "chinese europe experts hastening import production quotas seen",
@@ -320,6 +382,22 @@
     "sectors": [
      "industria"
     ],
+    "severity": "media"
+   },
+   {
+    "id": "advanced continue deal delhi india negotiations stage trade",
+    "type": "regulacion",
+    "title": "India - US trade deal at advanced stage as negotiations continue in New Delhi",
+    "url": "https://asianews.network/india-us-trade-deal-at-advanced-stage-as-negotiations-continue-in-new-delhi/",
+    "domain": "asianews.network",
+    "lang": "en",
+    "sourceCountry": "China",
+    "at": "2026-12-02T02:30:00Z",
+    "countries": [
+     "US",
+     "IN"
+    ],
+    "sectors": [],
     "severity": "media"
    },
    {
@@ -4301,47 +4379,16 @@
     ],
     "sectors": [],
     "severity": "media"
-   },
-   {
-    "id": "argentina carne exportaciones gana millones nuevos supera vacuna",
-    "type": "divisa",
-    "title": "La carne vacuna argentina supera los USD 4 . 160 millones en exportaciones y gana nuevos mercados",
-    "url": "https://www.ellitoral.com/campolitoral/carnevacuna-estadosunidos-israel-divisas-exportaciones-indec-bolsadecomercioderosario-china_0_B7pgnFnhUG.html",
-    "domain": "ellitoral.com",
-    "lang": "es",
-    "sourceCountry": "Argentina",
-    "at": "2026-11-25T14:15:00Z",
-    "countries": [
-     "AR"
-    ],
-    "sectors": [
-     "alim"
-    ],
-    "severity": "baja"
-   },
-   {
-    "id": "closes korea north office over pyongyang sanctions swiss",
-    "type": "sancion",
-    "title": "North Korea closes Swiss office in Pyongyang over sanctions on children camp",
-    "url": "https://www.morungexpress.com/north-korea-closes-swiss-office-in-pyongyang-over-sanctions-on-childrens-camp",
-    "domain": "morungexpress.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-25T14:15:00Z",
-    "countries": [
-     "CH"
-    ],
-    "sectors": [],
-    "severity": "media"
    }
   ],
   "partialErrors": [
-   "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "arancel/english: fetch failed",
    "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "regulacion/english: fetch failed",
+   "regulacion/spanish: fetch failed",
+   "divisa/english: fetch failed",
+   "divisa/spanish: fetch failed",
    "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
