@@ -1,11 +1,42 @@
 {
- "updatedAt": "2026-12-02T16:49:33.369Z",
+ "updatedAt": "2026-12-02T19:08:00.958Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
  "refresh": "Cada 15–30 minutos",
  "data": {
   "items": [
+   {
+    "id": "miss much over point save singaporeans tariffs",
+    "type": "regulacion",
+    "title": "Do Singaporeans save too much ? US tariffs over CPF miss the point",
+    "url": "https://www.businesstimes.com.sg/opinion-features/do-singaporeans-save-too-much-us-tariff-hike-over-cpf-misses-point",
+    "domain": "businesstimes.com.sg",
+    "lang": "en",
+    "sourceCountry": "Singapore",
+    "at": "2026-12-02T06:30:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "against bond china dollar slips widens yield yuan",
+    "type": "divisa",
+    "title": "Yuan slips against dollar as US - China bond yield gap widens , hits 4 - year high against currency basket",
+    "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/yuan-slips-against-dollar-as-us-china-bond-yield-gap-widens-hits-4-year-high-against-currency-basket/articleshow/136360965.cms",
+    "domain": "economictimes.indiatimes.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-12-02T06:30:00Z",
+    "countries": [
+     "US",
+     "CN"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
    {
     "id": "china chip defends huang lawmakers nvidia permitted sales",
     "type": "sancion",
@@ -69,21 +100,6 @@
     "severity": "baja"
    },
    {
-    "id": "miss much over point save singaporeans tariffs",
-    "type": "regulacion",
-    "title": "Do Singaporeans save too much ? US tariffs over CPF miss the point",
-    "url": "https://www.businesstimes.com.sg/opinion-features/do-singaporeans-save-too-much-us-tariff-hike-over-cpf-misses-point",
-    "domain": "businesstimes.com.sg",
-    "lang": "en",
-    "sourceCountry": "Singapore",
-    "at": "2026-12-02T06:30:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
     "id": "anymore hails jobs says stealing tariffs trump wont",
     "type": "geo",
     "title": "Wont be stealing our jobs anymore : Trump hails tariffs , says US factories booming",
@@ -112,22 +128,6 @@
     ],
     "sectors": [],
     "severity": "baja"
-   },
-   {
-    "id": "against bond china dollar slips widens yield yuan",
-    "type": "divisa",
-    "title": "Yuan slips against dollar as US - China bond yield gap widens , hits 4 - year high against currency basket",
-    "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/yuan-slips-against-dollar-as-us-china-bond-yield-gap-widens-hits-4-year-high-against-currency-basket/articleshow/136360965.cms",
-    "domain": "economictimes.indiatimes.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-12-02T06:30:00Z",
-    "countries": [
-     "US",
-     "CN"
-    ],
-    "sectors": [],
-    "severity": "media"
    },
    {
     "id": "against american fight needs singapore tariffs voices",
@@ -260,7 +260,7 @@
    },
    {
     "id": "agreements analysis development inclusion india sustainable trade",
-    "type": "sancion",
+    "type": "regulacion",
     "title": "Inclusion And Sustainable Development In India New Trade Agreements - Analysis",
     "url": "https://www.eurasiareview.com/02122026-inclusion-and-sustainable-development-in-indias-new-trade-agreements-analysis/",
     "domain": "eurasiareview.com",
@@ -272,6 +272,22 @@
     ],
     "sectors": [],
     "severity": "baja"
+   },
+   {
+    "id": "brazil canada english independent pact seek shafaqna trade",
+    "type": "regulacion",
+    "title": "Brazil and Canada seek independent trade pact - Shafaqna English | International Shia News & Fatwas",
+    "url": "https://en.shafaqna.com/496345/brazil-and-canada-seek-independent-trade-pact/",
+    "domain": "en.shafaqna.com",
+    "lang": "en",
+    "sourceCountry": "Saudi Arabia",
+    "at": "2026-12-02T03:30:00Z",
+    "countries": [
+     "BR",
+     "CA"
+    ],
+    "sectors": [],
+    "severity": "media"
    },
    {
     "id": "azerbaijan longtime removes sanctions trump",
@@ -304,22 +320,6 @@
      "transporte"
     ],
     "severity": "baja"
-   },
-   {
-    "id": "brazil canada english independent pact seek shafaqna trade",
-    "type": "regulacion",
-    "title": "Brazil and Canada seek independent trade pact - Shafaqna English | International Shia News & Fatwas",
-    "url": "https://en.shafaqna.com/496345/brazil-and-canada-seek-independent-trade-pact/",
-    "domain": "en.shafaqna.com",
-    "lang": "en",
-    "sourceCountry": "Saudi Arabia",
-    "at": "2026-12-02T03:30:00Z",
-    "countries": [
-     "BR",
-     "CA"
-    ],
-    "sectors": [],
-    "severity": "media"
    },
    {
     "id": "challenges china draws face legal response scrutiny tariffs",
@@ -478,6 +478,22 @@
     "severity": "baja"
    },
    {
+    "id": "deal growth india likely potential significant soon trade",
+    "type": "regulacion",
+    "title": "India - US trade deal likely soon , significant growth potential for Indian exporters in US market : Trident Group Founder and Rajya Sabha MP Rajinder Gupta",
+    "url": "http://www.southeastasiapost.com/news/279477299/india-us-trade-deal-likely-soon-significant-growth-potential-for-indian-exporters-in-us-market-trident-group-founder-and-rajya-sabha-mp-rajinder-gupta",
+    "domain": "southeastasiapost.com",
+    "lang": "en",
+    "sourceCountry": "Pakistan",
+    "at": "2026-12-01T21:30:00Z",
+    "countries": [
+     "US",
+     "IN"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
     "id": "aumento carga costos importacion importadores rechazan transporte vehiculos",
     "type": "arancel",
     "title": "Rechazan importadores aumento a costos de importación de vehículos de carga y transporte",
@@ -539,22 +555,6 @@
      "industria"
     ],
     "severity": "baja"
-   },
-   {
-    "id": "deal growth india likely potential significant soon trade",
-    "type": "regulacion",
-    "title": "India - US trade deal likely soon , significant growth potential for Indian exporters in US market : Trident Group Founder and Rajya Sabha MP Rajinder Gupta",
-    "url": "http://www.southeastasiapost.com/news/279477299/india-us-trade-deal-likely-soon-significant-growth-potential-for-indian-exporters-in-us-market-trident-group-founder-and-rajya-sabha-mp-rajinder-gupta",
-    "domain": "southeastasiapost.com",
-    "lang": "en",
-    "sourceCountry": "Pakistan",
-    "at": "2026-12-01T21:30:00Z",
-    "countries": [
-     "US",
-     "IN"
-    ],
-    "sectors": [],
-    "severity": "media"
    },
    {
     "id": "chip exports extends kospi lift streak strong winning",
@@ -4382,12 +4382,12 @@
    }
   ],
   "partialErrors": [
-   "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "sancion/spanish: fetch failed",
+   "arancel/english: fetch failed",
+   "arancel/spanish: fetch failed",
+   "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "logistica/english: fetch failed",
-   "logistica/spanish: fetch failed",
    "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
