@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T01:20:47.943Z",
+ "updatedAt": "2026-12-02T04:00:27.901Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
@@ -7,18 +7,175 @@
  "data": {
   "items": [
    {
-    "id": "2027 cargo demand fall growth rates slow xeneta",
-    "type": "logistica",
-    "title": "Air Cargo Demand Growth To Slow in 2027 as Rates Fall by 5 – 10 %, Xeneta Warns of Capacity Growth",
-    "url": "https://www.ibtimes.co.uk/air-cargo-rates-forecast-fall-2027-1835904",
-    "domain": "ibtimes.co.uk",
+    "id": "caribbean coast drug guard presence puerto ramps rico",
+    "type": "sancion",
+    "title": "US Coast Guard ramps up presence in Puerto Rico as Caribbean drug operations face scrutiny",
+    "url": "https://www.wral.com/news/ap/80e34-us-coast-guard-ramps-up-presence-in-puerto-rico-as-drug-operations-in-the-caribbean-face-scrutiny/",
+    "domain": "wral.com",
     "lang": "en",
-    "sourceCountry": "United Kingdom",
-    "at": "2026-12-01T11:30:00Z",
+    "sourceCountry": "United States",
+    "at": "2026-12-02T03:30:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [
+     "transporte"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "agreements analysis development inclusion india sustainable trade",
+    "type": "sancion",
+    "title": "Inclusion And Sustainable Development In India New Trade Agreements - Analysis",
+    "url": "https://www.eurasiareview.com/02122026-inclusion-and-sustainable-development-in-indias-new-trade-agreements-analysis/",
+    "domain": "eurasiareview.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-02T03:30:00Z",
+    "countries": [
+     "IN"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "azerbaijan longtime removes sanctions trump",
+    "type": "sancion",
+    "title": "Trump Removes Longtime Sanctions on Azerbaijan",
+    "url": "https://article.wn.com/view/2026/12/02/Trump_Removes_Longtime_Sanctions_on_Azerbaijan_r/",
+    "domain": "article.wn.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-02T03:30:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "affected anand breach data documents export organizations people",
+    "type": "sancion",
+    "title": "Export data breach affected 4 , 600 people , organizations and 125 , 000 documents : Anand",
+    "url": "https://lethbridgeherald.com/news/national-news/2026/12/01/export-data-breach-affected-4600-people-organizations-and-125000-documents-anand/",
+    "domain": "lethbridgeherald.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-02T02:30:00Z",
+    "countries": [],
+    "sectors": [
+     "tech"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "coast drug guard operations presence puerto ramps rico",
+    "type": "sancion",
+    "title": "US Coast Guard ramps up presence in Puerto Rico as drug operations in the Caribbean face scrutiny",
+    "url": "https://abcnews.com/International/wireStory/us-coast-guard-ramps-presence-puerto-rico-drug-138578402",
+    "domain": "abcnews.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-01T22:30:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [
+     "transporte"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "bunker could december downwards hellenic mabux market trend",
+    "type": "sancion",
+    "title": "MABUX : Bunker Market Could Trend Downwards in December | Hellenic Shipping News Worldwide",
+    "url": "https://www.hellenicshippingnews.com/mabux-bunker-market-could-trend-downwards-in-december/",
+    "domain": "hellenicshippingnews.com",
+    "lang": "en",
+    "sourceCountry": "China",
+    "at": "2026-12-01T22:30:00Z",
     "countries": [],
     "sectors": [
      "transporte"
     ],
+    "severity": "baja"
+   },
+   {
+    "id": "aumento carga costos importacion importadores rechazan transporte vehiculos",
+    "type": "arancel",
+    "title": "Rechazan importadores aumento a costos de importación de vehículos de carga y transporte",
+    "url": "https://horacero.com.mx/reynosa/costos-de-importacion",
+    "domain": "horacero.com.mx",
+    "lang": "es",
+    "sourceCountry": "Mexico",
+    "at": "2026-12-01T21:30:00Z",
+    "countries": [],
+    "sectors": [
+     "transporte"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "computadoras crecio exportacion mexicana",
+    "type": "arancel",
+    "title": "Exportación mexicana de computadoras creció 207 %",
+    "url": "https://www.tiempo.com.mx/economia/exportacion-mexicana-partes-computadora-crecer-207-porciento-meses/",
+    "domain": "tiempo.com.mx",
+    "lang": "es",
+    "sourceCountry": "Mexico",
+    "at": "2026-12-01T21:30:00Z",
+    "countries": [
+     "MX"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "acuerdo aranceles comercial entre estados nuevos unidos vilo",
+    "type": "arancel",
+    "title": "El acuerdo comercial entre la UE y Estados Unidos , en vilo por los nuevos aranceles al acero",
+    "url": "https://es.euronews.com/2026/12/01/acuerdo-comercial-ue-eeuu-en-vilo-por-aranceles-al-acero-de-hasta-el-50",
+    "domain": "es.euronews.com",
+    "lang": "es",
+    "sourceCountry": "United States",
+    "at": "2026-12-01T21:30:00Z",
+    "countries": [
+     "US",
+     "EU"
+    ],
+    "sectors": [
+     "industria"
+    ],
+    "severity": "media"
+   },
+   {
+    "id": "abrir acusa cnog cupos economia importaciones industriales negocian",
+    "type": "arancel",
+    "title": "CNOG acusa que industriales negocian con Economía abrir más cupos de importaciones - Entre Líneas",
+    "url": "https://entrelineas.com.mx/cnog-acusa-que-industriales-negocian-con-economia-abrir-mas-cupos-de-importaciones/",
+    "domain": "entrelineas.com.mx",
+    "lang": "es",
+    "sourceCountry": "Mexico",
+    "at": "2026-12-01T21:30:00Z",
+    "countries": [],
+    "sectors": [
+     "industria"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "chinos coches europa frenazo hibridos importacion llegada restringe",
+    "type": "arancel",
+    "title": "Frenazo de Europa a la importación de coches híbridos chinos : así restringe su llegada desde hoy mismo",
+    "url": "https://www.marca.com/coches-y-motos/coches/2026/12/01/frenazo-europa-importacion-coches-hibridos-chinos-asi-restringe-llegada-hoy.html",
+    "domain": "marca.com",
+    "lang": "es",
+    "sourceCountry": "Spain",
+    "at": "2026-12-01T11:30:00Z",
+    "countries": [
+     "CN"
+    ],
+    "sectors": [],
     "severity": "baja"
    },
    {
@@ -37,18 +194,18 @@
     "severity": "baja"
    },
    {
-    "id": "chinos coches europa frenazo hibridos importacion llegada restringe",
-    "type": "arancel",
-    "title": "Frenazo de Europa a la importación de coches híbridos chinos : así restringe su llegada desde hoy mismo",
-    "url": "https://www.marca.com/coches-y-motos/coches/2026/12/01/frenazo-europa-importacion-coches-hibridos-chinos-asi-restringe-llegada-hoy.html",
-    "domain": "marca.com",
-    "lang": "es",
-    "sourceCountry": "Spain",
+    "id": "2027 cargo demand fall growth rates slow xeneta",
+    "type": "logistica",
+    "title": "Air Cargo Demand Growth To Slow in 2027 as Rates Fall by 5 – 10 %, Xeneta Warns of Capacity Growth",
+    "url": "https://www.ibtimes.co.uk/air-cargo-rates-forecast-fall-2027-1835904",
+    "domain": "ibtimes.co.uk",
+    "lang": "en",
+    "sourceCountry": "United Kingdom",
     "at": "2026-12-01T11:30:00Z",
-    "countries": [
-     "CN"
+    "countries": [],
+    "sectors": [
+     "transporte"
     ],
-    "sectors": [],
     "severity": "baja"
    },
    {
@@ -4174,200 +4331,13 @@
     ],
     "sectors": [],
     "severity": "alta"
-   },
-   {
-    "id": "case convicted huawei secrets stealing trade what what",
-    "type": "sancion",
-    "title": "Huawei convicted of stealing trade secrets : What the case , and what does it mean for US - China ties ? Explained",
-    "url": "https://www.livemint.com/news/us-news/huawei-convicted-of-stealing-us-trade-secrets-what-s-the-case-and-what-does-it-mean-for-us-china-ties-explained-11795572905540.html",
-    "domain": "livemint.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-25T03:45:00Z",
-    "countries": [
-     "US",
-     "CN"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "houthis kingdom news sanctions targets united with world",
-    "type": "sancion",
-    "title": "World News : united kingdom targets Houthis with new sanctions",
-    "url": "https://www.gdnonline.com:443/Details/1413891",
-    "domain": "gdnonline.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-25T03:45:00Z",
-    "countries": [
-     "GB"
-    ],
-    "sectors": [],
-    "severity": "alta"
-   },
-   {
-    "id": "conspiracy convicted groundbreaking huawei jury secrets steal trade",
-    "type": "sancion",
-    "title": "Huawei Convicted of Conspiracy to Steal Trade Secrets in Groundbreaking US Jury Decision , ETTelecom",
-    "url": "https://telecom.economictimes.indiatimes.com/news/telecom-equipment/chinese-tech-giant-huawei-is-guilty-of-conspiracy-to-steal-trade-secrets-us-jury-finds/136145662",
-    "domain": "telecom.economictimes.indiatimes.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-25T03:45:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "approves cabinet cooperation customs kingdom lanka united",
-    "type": "regulacion",
-    "title": "Cabinet approves united kingdom - Sri Lanka Customs cooperation MoU",
-    "url": "https://www.ft.lk/business/Cabinet-approves-UK-Sri-Lanka-Customs-cooperation-MoU/34-800537",
-    "domain": "ft.lk",
-    "lang": "en",
-    "sourceCountry": "Sri Lanka",
-    "at": "2026-11-25T03:45:00Z",
-    "countries": [
-     "GB"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "2027 ajuste brasil cuentas para presidente publicas sanciona",
-    "type": "sancion",
-    "title": "Presidente de Brasil sanciona ley para ajuste de las cuentas públicas en 2027",
-    "url": "http://spanish.xinhuanet.com/20261125/f1d6996830a740b1bfccfb72900ea4e7/c.html",
-    "domain": "spanish.xinhuanet.com",
-    "lang": "es",
-    "sourceCountry": "China",
-    "at": "2026-11-25T03:15:00Z",
-    "countries": [
-     "BR"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "administration against china european offensive prepares tariff trump",
-    "type": "geo",
-    "title": "Trump Administration Prepares New Tariff Offensive Against China and European Union",
-    "url": "https://slguardian.org/trump-administration-prepares-new-tariff-offensive-against-china-and-european-union/",
-    "domain": "slguardian.org",
-    "lang": "en",
-    "sourceCountry": "Sri Lanka",
-    "at": "2026-11-25T03:15:00Z",
-    "countries": [
-     "US",
-     "CN",
-     "EU"
-    ],
-    "sectors": [],
-    "severity": "alta"
-   },
-   {
-    "id": "continues hormuz iran ramps sanctions ships strait targeting",
-    "type": "geo",
-    "title": "Iran Continues Targeting Ships in Strait of Hormuz as US Ramps Up Sanctions",
-    "url": "https://news.antiwar.com/2026/11/24/iran-continues-targeting-ships-in-strait-of-hormuz-as-us-ramps-up-sanctions/",
-    "domain": "news.antiwar.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-25T02:45:00Z",
-    "countries": [
-     "US",
-     "IR"
-    ],
-    "sectors": [],
-    "severity": "alta"
-   },
-   {
-    "id": "altos ataques cargos cuatro huties londres reanudacion sanciona",
-    "type": "sancion",
-    "title": "Londres sanciona a los hutíes y a cuatro de sus altos cargos por reanudación de ataques en Yemen y Arabia Saudí",
-    "url": "https://www.diariosigloxxi.com/texto-ep/mostrar/20261125005034/londres-sanciona-huties-cuatro-altos-cargos-reanudacion-ataques-yemen-arabia-saudi",
-    "domain": "diariosigloxxi.com",
-    "lang": "es",
-    "sourceCountry": "Spain",
-    "at": "2026-11-25T02:15:00Z",
-    "countries": [
-     "SA"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "bruselas coca cola comercio entre investiga paises restringir",
-    "type": "sancion",
-    "title": "Bruselas investiga a Coca - Cola por restringir comercio entre países de UE",
-    "url": "https://www.mundiario.com/economia/bruselas-investiga-coca-cola-restringir-comercio-entre-paises-ue/20261125002619454754.html",
-    "domain": "mundiario.com",
-    "lang": "es",
-    "sourceCountry": "Spain",
-    "at": "2026-11-25T02:15:00Z",
-    "countries": [
-     "EU"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "china conspiring convicts court fraud huawei steal trade",
-    "type": "sancion",
-    "title": "US court convicts China Huawei for fraud , conspiring to steal trade secrets , in sprawling trial over Iran business",
-    "url": "https://cyprusnews.eu/cnn-kosmos/us-court-convicts-chinas-huawei-for-fraud-conspiring-to-steal-trade-secrets-in-sprawling-trial-over-iran-business/",
-    "domain": "cyprusnews.eu",
-    "lang": "en",
-    "sourceCountry": "Greece",
-    "at": "2026-11-25T02:15:00Z",
-    "countries": [
-     "US",
-     "CN",
-     "IR"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "conspiracy finds guilty huawei jury secrets steal trade",
-    "type": "sancion",
-    "title": "Huawei is guilty of conspiracy to steal trade secrets , US jury finds",
-    "url": "https://www.dailynews.com/2026/11/24/huawei-guilty-conspiracy-trial/",
-    "domain": "dailynews.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-25T01:45:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "conspiracy giant guilty huawei secrets steal tech trade",
-    "type": "sancion",
-    "title": "Tech giant Huawei is guilty of conspiracy to steal trade secrets , – NBC Chicago",
-    "url": "https://www.nbcchicago.com/news/national-international/huawei-guilty-conspiracy-steal-trade-secrets-us-jury-finds/4020994/",
-    "domain": "nbcchicago.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-25T01:45:00Z",
-    "countries": [],
-    "sectors": [
-     "tech"
-    ],
-    "severity": "baja"
    }
   ],
   "partialErrors": [
-   "arancel/english: fetch failed",
-   "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "sancion/english: fetch failed",
-   "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "regulacion/english: fetch failed",
    "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
