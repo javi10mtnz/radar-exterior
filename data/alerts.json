@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T21:13:21.754Z",
+ "updatedAt": "2026-12-02T23:32:35.417Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
@@ -7,8 +7,23 @@
  "data": {
   "items": [
    {
+    "id": "against american fight needs singapore tariffs voices",
+    "type": "arancel",
+    "title": "Singapore needs American voices in its fight against US tariffs",
+    "url": "https://www.businesstimes.com.sg/opinion-features/singapore-needs-american-voices-its-fight-against-us-tariffs",
+    "domain": "businesstimes.com.sg",
+    "lang": "en",
+    "sourceCountry": "Singapore",
+    "at": "2026-12-02T06:30:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
     "id": "china chip defends huang lawmakers nvidia permitted sales",
-    "type": "sancion",
+    "type": "arancel",
     "title": "NVIDIA Huang Defends Permitted China Chip Sales as Lawmakers Scrutinize Export Controls",
     "url": "https://econotimes.com/NVIDIA-s-Huang-Defends-Permitted-China-Chip-Sales-as-Lawmakers-Scrutinize-Export-Controls-1782448",
     "domain": "econotimes.com",
@@ -20,6 +35,99 @@
     ],
     "sectors": [
      "tech"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "argentina export farming korea push smart south takes",
+    "type": "arancel",
+    "title": "South Korea takes smart farming export push to Argentina",
+    "url": "https://www.koreaherald.com/article/10956848",
+    "domain": "koreaherald.com",
+    "lang": "en",
+    "sourceCountry": "South Korea",
+    "at": "2026-12-02T06:30:00Z",
+    "countries": [
+     "AR",
+     "KR"
+    ],
+    "sectors": [
+     "alim"
+    ],
+    "severity": "media"
+   },
+   {
+    "id": "miss much over point save singaporeans tariffs",
+    "type": "arancel",
+    "title": "Do Singaporeans save too much ? US tariffs over CPF miss the point",
+    "url": "https://www.businesstimes.com.sg/opinion-features/do-singaporeans-save-too-much-us-tariff-hike-over-cpf-misses-point",
+    "domain": "businesstimes.com.sg",
+    "lang": "en",
+    "sourceCountry": "Singapore",
+    "at": "2026-12-02T06:30:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "anymore hails jobs says stealing tariffs trump wont",
+    "type": "arancel",
+    "title": "Wont be stealing our jobs anymore : Trump hails tariffs , says US factories booming",
+    "url": "https://timesofindia.indiatimes.com/business/international-business/wont-be-stealing-our-jobs-anymore-trump-hails-tariffs-says-us-factories-booming/articleshow/136360007.cms",
+    "domain": "timesofindia.indiatimes.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-12-02T06:30:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "clashed cuts dialogue industrialists over pakistan tariff with",
+    "type": "arancel",
+    "title": "IMF and Pakistan industrialists clashed over tariff cuts at the PBC dialogue , with a hint super tax could go in the next budget",
+    "url": "https://dailycapital.pk/news/imf-industry-tariff-clash-super-tax-pbc-dialogue/",
+    "domain": "dailycapital.pk",
+    "lang": "en",
+    "sourceCountry": "Pakistan",
+    "at": "2026-12-02T06:30:00Z",
+    "countries": [],
+    "sectors": [
+     "industria"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "commerce downplays from group head latest threat trade",
+    "type": "arancel",
+    "title": "Commerce group head downplays threat of trade war from latest Trump tariffs",
+    "url": "https://www.asiaone.com:443/world/commerce-group-head-downplays-threat-trade-war-latest-trump-tariffs",
+    "domain": "asiaone.com",
+    "lang": "en",
+    "sourceCountry": "Singapore",
+    "at": "2026-12-02T06:30:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "fill imports left philippine pork",
+    "type": "arancel",
+    "title": "Philippine pork imports fill gap left by ASF",
+    "url": "https://www.thepigsite.com/news/2026/12/philippine-pork-imports-fill-gap-left-by-asf",
+    "domain": "thepigsite.com",
+    "lang": "en",
+    "sourceCountry": "United Kingdom",
+    "at": "2026-12-02T06:30:00Z",
+    "countries": [],
+    "sectors": [
+     "alim"
     ],
     "severity": "baja"
    },
@@ -69,51 +177,6 @@
     "severity": "baja"
    },
    {
-    "id": "anymore hails jobs says stealing tariffs trump wont",
-    "type": "geo",
-    "title": "Wont be stealing our jobs anymore : Trump hails tariffs , says US factories booming",
-    "url": "https://timesofindia.indiatimes.com/business/international-business/wont-be-stealing-our-jobs-anymore-trump-hails-tariffs-says-us-factories-booming/articleshow/136360007.cms",
-    "domain": "timesofindia.indiatimes.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-12-02T06:30:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "commerce downplays from group head latest threat trade",
-    "type": "geo",
-    "title": "Commerce group head downplays threat of trade war from latest Trump tariffs",
-    "url": "https://www.asiaone.com:443/world/commerce-group-head-downplays-threat-trade-war-latest-trump-tariffs",
-    "domain": "asiaone.com",
-    "lang": "en",
-    "sourceCountry": "Singapore",
-    "at": "2026-12-02T06:30:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "miss much over point save singaporeans tariffs",
-    "type": "regulacion",
-    "title": "Do Singaporeans save too much ? US tariffs over CPF miss the point",
-    "url": "https://www.businesstimes.com.sg/opinion-features/do-singaporeans-save-too-much-us-tariff-hike-over-cpf-misses-point",
-    "domain": "businesstimes.com.sg",
-    "lang": "en",
-    "sourceCountry": "Singapore",
-    "at": "2026-12-02T06:30:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
     "id": "against bond china dollar slips widens yield yuan",
     "type": "divisa",
     "title": "Yuan slips against dollar as US - China bond yield gap widens , hits 4 - year high against currency basket",
@@ -128,69 +191,6 @@
     ],
     "sectors": [],
     "severity": "media"
-   },
-   {
-    "id": "against american fight needs singapore tariffs voices",
-    "type": "arancel",
-    "title": "Singapore needs American voices in its fight against US tariffs",
-    "url": "https://www.businesstimes.com.sg/opinion-features/singapore-needs-american-voices-its-fight-against-us-tariffs",
-    "domain": "businesstimes.com.sg",
-    "lang": "en",
-    "sourceCountry": "Singapore",
-    "at": "2026-12-02T06:30:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "argentina export farming korea push smart south takes",
-    "type": "arancel",
-    "title": "South Korea takes smart farming export push to Argentina",
-    "url": "https://www.koreaherald.com/article/10956848",
-    "domain": "koreaherald.com",
-    "lang": "en",
-    "sourceCountry": "South Korea",
-    "at": "2026-12-02T06:30:00Z",
-    "countries": [
-     "AR",
-     "KR"
-    ],
-    "sectors": [
-     "alim"
-    ],
-    "severity": "media"
-   },
-   {
-    "id": "clashed cuts dialogue industrialists over pakistan tariff with",
-    "type": "arancel",
-    "title": "IMF and Pakistan industrialists clashed over tariff cuts at the PBC dialogue , with a hint super tax could go in the next budget",
-    "url": "https://dailycapital.pk/news/imf-industry-tariff-clash-super-tax-pbc-dialogue/",
-    "domain": "dailycapital.pk",
-    "lang": "en",
-    "sourceCountry": "Pakistan",
-    "at": "2026-12-02T06:30:00Z",
-    "countries": [],
-    "sectors": [
-     "industria"
-    ],
-    "severity": "baja"
-   },
-   {
-    "id": "fill imports left philippine pork",
-    "type": "arancel",
-    "title": "Philippine pork imports fill gap left by ASF",
-    "url": "https://www.thepigsite.com/news/2026/12/philippine-pork-imports-fill-gap-left-by-asf",
-    "domain": "thepigsite.com",
-    "lang": "en",
-    "sourceCountry": "United Kingdom",
-    "at": "2026-12-02T06:30:00Z",
-    "countries": [],
-    "sectors": [
-     "alim"
-    ],
-    "severity": "baja"
    },
    {
     "id": "backing banking committee hearing lutnick senate slams spygate",
@@ -223,24 +223,6 @@
     "severity": "baja"
    },
    {
-    "id": "amid breach canada disrupted export licensing military portal",
-    "type": "sancion",
-    "title": "CANADA BREACH : Military Export Licensing Portal Disrupted Amid AI - Assisted Cyberattacks On Government Networks",
-    "url": "https://www.theyeshivaworld.com/news/general/2630938/canada-breach-military-export-licensing-portal-disrupted-amid-ai-assisted-cyberattacks-on-government-networks.html",
-    "domain": "theyeshivaworld.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-12-02T04:00:00Z",
-    "countries": [
-     "CA"
-    ],
-    "sectors": [
-     "transporte",
-     "tech"
-    ],
-    "severity": "baja"
-   },
-   {
     "id": "canada deal eyes globe mail summit tariff window",
     "type": "arancel",
     "title": "Canada eyes G20 summit as window for US tariff deal , Globe and Mail says",
@@ -259,8 +241,26 @@
     "severity": "media"
    },
    {
-    "id": "agreements analysis development inclusion india sustainable trade",
+    "id": "amid breach canada disrupted export licensing military portal",
     "type": "sancion",
+    "title": "CANADA BREACH : Military Export Licensing Portal Disrupted Amid AI - Assisted Cyberattacks On Government Networks",
+    "url": "https://www.theyeshivaworld.com/news/general/2630938/canada-breach-military-export-licensing-portal-disrupted-amid-ai-assisted-cyberattacks-on-government-networks.html",
+    "domain": "theyeshivaworld.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-02T04:00:00Z",
+    "countries": [
+     "CA"
+    ],
+    "sectors": [
+     "transporte",
+     "tech"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "agreements analysis development inclusion india sustainable trade",
+    "type": "arancel",
     "title": "Inclusion And Sustainable Development In India New Trade Agreements - Analysis",
     "url": "https://www.eurasiareview.com/02122026-inclusion-and-sustainable-development-in-indias-new-trade-agreements-analysis/",
     "domain": "eurasiareview.com",
@@ -271,6 +271,36 @@
      "IN"
     ],
     "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "challenges china draws face legal response scrutiny tariffs",
+    "type": "arancel",
+    "title": "New U . S . Tariffs Face Legal Challenges as China Response Draws Scrutiny",
+    "url": "https://econotimes.com/New-U-S-Tariffs-Face-Legal-Challenges-as-China-Response-Draws-Scrutiny-1782411",
+    "domain": "econotimes.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-02T03:30:00Z",
+    "countries": [
+     "CN"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "apply beginning checks farmers relief tariff thursday",
+    "type": "arancel",
+    "title": "Farmers : Apply for tariff relief checks beginning Thursday",
+    "url": "https://www.wcax.com/2026/12/01/farmers-apply-tariff-relief-checks-beginning-thursday/",
+    "domain": "wcax.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-02T03:30:00Z",
+    "countries": [],
+    "sectors": [
+     "alim"
+    ],
     "severity": "baja"
    },
    {
@@ -322,38 +352,8 @@
     "severity": "media"
    },
    {
-    "id": "challenges china draws face legal response scrutiny tariffs",
-    "type": "arancel",
-    "title": "New U . S . Tariffs Face Legal Challenges as China Response Draws Scrutiny",
-    "url": "https://econotimes.com/New-U-S-Tariffs-Face-Legal-Challenges-as-China-Response-Draws-Scrutiny-1782411",
-    "domain": "econotimes.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-12-02T03:30:00Z",
-    "countries": [
-     "CN"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "apply beginning checks farmers relief tariff thursday",
-    "type": "arancel",
-    "title": "Farmers : Apply for tariff relief checks beginning Thursday",
-    "url": "https://www.wcax.com/2026/12/01/farmers-apply-tariff-relief-checks-beginning-thursday/",
-    "domain": "wcax.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-12-02T03:30:00Z",
-    "countries": [],
-    "sectors": [
-     "alim"
-    ],
-    "severity": "baja"
-   },
-   {
     "id": "agreement canada comes force free indonesia into trade",
-    "type": "regulacion",
+    "type": "arancel",
     "title": "Canada - Indonesia free trade agreement comes into force",
     "url": "https://www.cjme.com/2026/12/01/canada-indonesia-free-trade-agreement-comes-into-force/",
     "domain": "cjme.com",
@@ -365,6 +365,22 @@
     ],
     "sectors": [],
     "severity": "baja"
+   },
+   {
+    "id": "advanced continue deal delhi india negotiations stage trade",
+    "type": "regulacion",
+    "title": "India - US trade deal at advanced stage as negotiations continue in New Delhi",
+    "url": "https://asianews.network/india-us-trade-deal-at-advanced-stage-as-negotiations-continue-in-new-delhi/",
+    "domain": "asianews.network",
+    "lang": "en",
+    "sourceCountry": "China",
+    "at": "2026-12-02T02:30:00Z",
+    "countries": [
+     "US",
+     "IN"
+    ],
+    "sectors": [],
+    "severity": "media"
    },
    {
     "id": "chinese europe experts hastening import production quotas seen",
@@ -382,22 +398,6 @@
     "sectors": [
      "industria"
     ],
-    "severity": "media"
-   },
-   {
-    "id": "advanced continue deal delhi india negotiations stage trade",
-    "type": "regulacion",
-    "title": "India - US trade deal at advanced stage as negotiations continue in New Delhi",
-    "url": "https://asianews.network/india-us-trade-deal-at-advanced-stage-as-negotiations-continue-in-new-delhi/",
-    "domain": "asianews.network",
-    "lang": "en",
-    "sourceCountry": "China",
-    "at": "2026-12-02T02:30:00Z",
-    "countries": [
-     "US",
-     "IN"
-    ],
-    "sectors": [],
     "severity": "media"
    },
    {
@@ -3081,21 +3081,6 @@
     "severity": "baja"
    },
    {
-    "id": "close deal finalizing india minister says trade",
-    "type": "arancel",
-    "title": "India and U . S . close to finalizing trade deal , minister says",
-    "url": "https://www.bnnbloomberg.ca/tariffs/2026/11/27/india-us-trade-deal-is-nearing-completion-minister-says/",
-    "domain": "bnnbloomberg.ca",
-    "lang": "en",
-    "sourceCountry": "Canada",
-    "at": "2026-11-27T22:45:00Z",
-    "countries": [
-     "IN"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
     "id": "disabled gulf headed iranian military oman ports ship",
     "type": "geo",
     "title": "US military disabled ship in the Gulf of Oman headed to Iranian ports",
@@ -4382,14 +4367,12 @@
    }
   ],
   "partialErrors": [
-   "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "logistica/spanish: fetch failed",
-   "regulacion/english: fetch failed",
+   "arancel/spanish: fetch failed",
+   "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "regulacion/spanish: fetch failed",
    "divisa/english: fetch failed",
-   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
+   "divisa/spanish: fetch failed"
   ]
  }
 }
