@@ -1,11 +1,151 @@
 {
- "updatedAt": "2026-12-02T23:32:35.417Z",
+ "updatedAt": "2026-12-03T01:38:11.161Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
  "refresh": "Cada 15–30 minutos",
  "data": {
   "items": [
+   {
+    "id": "bulgaria entry fighters foreign minister open russian says",
+    "type": "sancion",
+    "title": "Bulgaria Open to EU Entry Ban on Russian Fighters , Foreign Minister Says - Novinite . com",
+    "url": "https://www.novinite.com/view_news.php?id=241892",
+    "domain": "novinite.com",
+    "lang": "en",
+    "sourceCountry": "Bulgaria",
+    "at": "2026-12-03T00:30:00Z",
+    "countries": [
+     "RU",
+     "EU"
+    ],
+    "sectors": [],
+    "severity": "alta"
+   },
+   {
+    "id": "against join media moldova outlets prepares russian sanctions",
+    "type": "sancion",
+    "title": "Moldova prepares to join EU sanctions against Russian media outlets",
+    "url": "https://en.apa.az/europe/moldova-prepares-to-join-eu-sanctions-against-russian-media-outlets-539912",
+    "domain": "en.apa.az",
+    "lang": "en",
+    "sourceCountry": "Azerbaijan",
+    "at": "2026-12-03T00:30:00Z",
+    "countries": [
+     "RU",
+     "EU"
+    ],
+    "sectors": [],
+    "severity": "alta"
+   },
+   {
+    "id": "continue israel jewish kingdom legacy rotten sanctions united",
+    "type": "sancion",
+    "title": "United Kingdom Israel sanctions continue a rotten legacy | The Jewish Star",
+    "url": "http://www.thejewishstar.com/stories/united-kingdom-israel-sanctions-continue-a-rotten-legacy,27218",
+    "domain": "thejewishstar.com",
+    "lang": "en",
+    "sourceCountry": "Israel",
+    "at": "2026-12-03T00:30:00Z",
+    "countries": [
+     "GB"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "china chip defends huang lawmakers nvidia permitted sales",
+    "type": "sancion",
+    "title": "NVIDIA Huang Defends Permitted China Chip Sales as Lawmakers Scrutinize Export Controls",
+    "url": "https://econotimes.com/NVIDIA-s-Huang-Defends-Permitted-China-Chip-Sales-as-Lawmakers-Scrutinize-Export-Controls-1782448",
+    "domain": "econotimes.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-02T06:30:00Z",
+    "countries": [
+     "CN"
+    ],
+    "sectors": [
+     "tech"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "china exports high licenses performance require robot",
+    "type": "sancion",
+    "title": "China to require licenses for high - performance robot exports",
+    "url": "http://www.theusnews.com/news/279475267/china-to-require-licenses-for-high-performance-robot-exports",
+    "domain": "theusnews.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-02T06:30:00Z",
+    "countries": [
+     "CN"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "commerce exports howard lutnick nvidia secy testify will",
+    "type": "sancion",
+    "title": "US Commerce Secy Howard Lutnick will testify on NVIDIA exports after GOP backlash : Report",
+    "url": "http://www.hongkongherald.com/news/279478786/us-commerce-secy-howard-lutnick-will-testify-on-nvidia-exports-after-gop-backlash-report",
+    "domain": "hongkongherald.com",
+    "lang": "en",
+    "sourceCountry": "China",
+    "at": "2026-12-02T06:30:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "bridge busy chinese importance north shows trade traffic",
+    "type": "sancion",
+    "title": "Busy bridge traffic shows importance of Chinese trade to North Korea",
+    "url": "https://www.asiaone.com:443/asia/busy-bridge-traffic-shows-importance-chinese-trade-north-korea",
+    "domain": "asiaone.com",
+    "lang": "en",
+    "sourceCountry": "Singapore",
+    "at": "2026-12-02T06:30:00Z",
+    "countries": [
+     "CN"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "miss much over point save singaporeans tariffs",
+    "type": "regulacion",
+    "title": "Do Singaporeans save too much ? US tariffs over CPF miss the point",
+    "url": "https://www.businesstimes.com.sg/opinion-features/do-singaporeans-save-too-much-us-tariff-hike-over-cpf-misses-point",
+    "domain": "businesstimes.com.sg",
+    "lang": "en",
+    "sourceCountry": "Singapore",
+    "at": "2026-12-02T06:30:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "against bond china dollar slips widens yield yuan",
+    "type": "divisa",
+    "title": "Yuan slips against dollar as US - China bond yield gap widens , hits 4 - year high against currency basket",
+    "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/yuan-slips-against-dollar-as-us-china-bond-yield-gap-widens-hits-4-year-high-against-currency-basket/articleshow/136360965.cms",
+    "domain": "economictimes.indiatimes.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-12-02T06:30:00Z",
+    "countries": [
+     "US",
+     "CN"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
    {
     "id": "against american fight needs singapore tariffs voices",
     "type": "arancel",
@@ -19,23 +159,6 @@
      "US"
     ],
     "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "china chip defends huang lawmakers nvidia permitted sales",
-    "type": "arancel",
-    "title": "NVIDIA Huang Defends Permitted China Chip Sales as Lawmakers Scrutinize Export Controls",
-    "url": "https://econotimes.com/NVIDIA-s-Huang-Defends-Permitted-China-Chip-Sales-as-Lawmakers-Scrutinize-Export-Controls-1782448",
-    "domain": "econotimes.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-12-02T06:30:00Z",
-    "countries": [
-     "CN"
-    ],
-    "sectors": [
-     "tech"
-    ],
     "severity": "baja"
    },
    {
@@ -55,21 +178,6 @@
      "alim"
     ],
     "severity": "media"
-   },
-   {
-    "id": "miss much over point save singaporeans tariffs",
-    "type": "arancel",
-    "title": "Do Singaporeans save too much ? US tariffs over CPF miss the point",
-    "url": "https://www.businesstimes.com.sg/opinion-features/do-singaporeans-save-too-much-us-tariff-hike-over-cpf-misses-point",
-    "domain": "businesstimes.com.sg",
-    "lang": "en",
-    "sourceCountry": "Singapore",
-    "at": "2026-12-02T06:30:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "baja"
    },
    {
     "id": "anymore hails jobs says stealing tariffs trump wont",
@@ -130,67 +238,6 @@
      "alim"
     ],
     "severity": "baja"
-   },
-   {
-    "id": "china exports high licenses performance require robot",
-    "type": "sancion",
-    "title": "China to require licenses for high - performance robot exports",
-    "url": "http://www.theusnews.com/news/279475267/china-to-require-licenses-for-high-performance-robot-exports",
-    "domain": "theusnews.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-12-02T06:30:00Z",
-    "countries": [
-     "CN"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "commerce exports howard lutnick nvidia secy testify will",
-    "type": "sancion",
-    "title": "US Commerce Secy Howard Lutnick will testify on NVIDIA exports after GOP backlash : Report",
-    "url": "http://www.hongkongherald.com/news/279478786/us-commerce-secy-howard-lutnick-will-testify-on-nvidia-exports-after-gop-backlash-report",
-    "domain": "hongkongherald.com",
-    "lang": "en",
-    "sourceCountry": "China",
-    "at": "2026-12-02T06:30:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "bridge busy chinese importance north shows trade traffic",
-    "type": "sancion",
-    "title": "Busy bridge traffic shows importance of Chinese trade to North Korea",
-    "url": "https://www.asiaone.com:443/asia/busy-bridge-traffic-shows-importance-chinese-trade-north-korea",
-    "domain": "asiaone.com",
-    "lang": "en",
-    "sourceCountry": "Singapore",
-    "at": "2026-12-02T06:30:00Z",
-    "countries": [
-     "CN"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "against bond china dollar slips widens yield yuan",
-    "type": "divisa",
-    "title": "Yuan slips against dollar as US - China bond yield gap widens , hits 4 - year high against currency basket",
-    "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/yuan-slips-against-dollar-as-us-china-bond-yield-gap-widens-hits-4-year-high-against-currency-basket/articleshow/136360965.cms",
-    "domain": "economictimes.indiatimes.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-12-02T06:30:00Z",
-    "countries": [
-     "US",
-     "CN"
-    ],
-    "sectors": [],
-    "severity": "media"
    },
    {
     "id": "backing banking committee hearing lutnick senate slams spygate",
@@ -260,7 +307,7 @@
    },
    {
     "id": "agreements analysis development inclusion india sustainable trade",
-    "type": "arancel",
+    "type": "regulacion",
     "title": "Inclusion And Sustainable Development In India New Trade Agreements - Analysis",
     "url": "https://www.eurasiareview.com/02122026-inclusion-and-sustainable-development-in-indias-new-trade-agreements-analysis/",
     "domain": "eurasiareview.com",
@@ -272,6 +319,22 @@
     ],
     "sectors": [],
     "severity": "baja"
+   },
+   {
+    "id": "brazil canada english independent pact seek shafaqna trade",
+    "type": "regulacion",
+    "title": "Brazil and Canada seek independent trade pact - Shafaqna English | International Shia News & Fatwas",
+    "url": "https://en.shafaqna.com/496345/brazil-and-canada-seek-independent-trade-pact/",
+    "domain": "en.shafaqna.com",
+    "lang": "en",
+    "sourceCountry": "Saudi Arabia",
+    "at": "2026-12-02T03:30:00Z",
+    "countries": [
+     "BR",
+     "CA"
+    ],
+    "sectors": [],
+    "severity": "media"
    },
    {
     "id": "challenges china draws face legal response scrutiny tariffs",
@@ -336,24 +399,8 @@
     "severity": "baja"
    },
    {
-    "id": "brazil canada english independent pact seek shafaqna trade",
-    "type": "regulacion",
-    "title": "Brazil and Canada seek independent trade pact - Shafaqna English | International Shia News & Fatwas",
-    "url": "https://en.shafaqna.com/496345/brazil-and-canada-seek-independent-trade-pact/",
-    "domain": "en.shafaqna.com",
-    "lang": "en",
-    "sourceCountry": "Saudi Arabia",
-    "at": "2026-12-02T03:30:00Z",
-    "countries": [
-     "BR",
-     "CA"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
     "id": "agreement canada comes force free indonesia into trade",
-    "type": "arancel",
+    "type": "regulacion",
     "title": "Canada - Indonesia free trade agreement comes into force",
     "url": "https://www.cjme.com/2026/12/01/canada-indonesia-free-trade-agreement-comes-into-force/",
     "domain": "cjme.com",
@@ -4346,33 +4393,15 @@
     ],
     "sectors": [],
     "severity": "baja"
-   },
-   {
-    "id": "brazil china hike others over plans subsidized tariffs",
-    "type": "geo",
-    "title": "US plans to hike tariffs on China , EU , Brazil and others over subsidized production",
-    "url": "https://www.texarkanagazette.com/news/2026/nov/25/us-plans-to-hike-tariffs-on-china-eu-brazil-and/",
-    "domain": "texarkanagazette.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-26T01:15:00Z",
-    "countries": [
-     "US",
-     "CN",
-     "BR",
-     "EU"
-    ],
-    "sectors": [],
-    "severity": "media"
    }
   ],
   "partialErrors": [
+   "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "arancel/spanish: fetch failed",
-   "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "regulacion/spanish: fetch failed",
-   "divisa/english: fetch failed",
-   "divisa/spanish: fetch failed"
+   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
 }
