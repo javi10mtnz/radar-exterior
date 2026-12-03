@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T01:38:11.161Z",
+ "updatedAt": "2026-12-03T04:17:13.630Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
@@ -240,21 +240,6 @@
     "severity": "baja"
    },
    {
-    "id": "backing banking committee hearing lutnick senate slams spygate",
-    "type": "sancion",
-    "title": "US Senate Banking Committee slams Lutnick for backing out of Spygate hearing , summons top export official",
-    "url": "http://www.bignewsnetwork.com/news/279478661/us-senate-banking-committee-slams-lutnick-for-backing-out-of-spygate-hearing-summons-top-export-official",
-    "domain": "bignewsnetwork.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-12-02T04:30:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
     "id": "chinas cuota ganando lomos marcas mercado navarra siguen",
     "type": "arancel",
     "title": "Las marcas chinas siguen ganando cuota de mercado en Navarra a lomos de los vehículos eléctricos",
@@ -265,6 +250,21 @@
     "at": "2026-12-02T04:30:00Z",
     "countries": [
      "CN"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "backing banking committee hearing lutnick senate slams spygate",
+    "type": "sancion",
+    "title": "US Senate Banking Committee slams Lutnick for backing out of Spygate hearing , summons top export official",
+    "url": "http://www.bignewsnetwork.com/news/279478661/us-senate-banking-committee-slams-lutnick-for-backing-out-of-spygate-hearing-summons-top-export-official",
+    "domain": "bignewsnetwork.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-02T04:30:00Z",
+    "countries": [
+     "US"
     ],
     "sectors": [],
     "severity": "baja"
@@ -4154,253 +4154,19 @@
     ],
     "sectors": [],
     "severity": "media"
-   },
-   {
-    "id": "brazil china factories hike others over subsidized tariffs",
-    "type": "geo",
-    "title": "US to hike tariffs on China , EU , Brazil and others over subsidized factories",
-    "url": "https://www.koaa.com/politics/economy/us-to-hike-tariffs-on-china-eu-brazil-and-others-over-subsidized-factories",
-    "domain": "koaa.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-26T04:15:00Z",
-    "countries": [
-     "US",
-     "CN",
-     "BR",
-     "EU"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "convicted federal finds giant guilty huawei jury tech",
-    "type": "sancion",
-    "title": "Huawei Convicted : Federal Jury Finds Tech Giant Guilty on Sanctions , Fraud , Theft Charges",
-    "url": "https://wcbm.com/national-headline/huawei-convicted-federal-jury-finds-tech-giant-guilty-on-sanctions-fraud-theft-charges/",
-    "domain": "wcbm.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-26T04:15:00Z",
-    "countries": [],
-    "sectors": [
-     "tech"
-    ],
-    "severity": "media"
-   },
-   {
-    "id": "arab china news others over tariffs unfair unveils",
-    "type": "geo",
-    "title": "Arab News | US unveils tariffs on EU , China and others over unfair trade",
-    "url": "https://www.arabnews.com/world/us-unveils-tariffs-on-eu-china-and-others-over-unfair-trade-3014077",
-    "domain": "arabnews.com",
-    "lang": "en",
-    "sourceCountry": "Saudi Arabia",
-    "at": "2026-11-26T03:30:00Z",
-    "countries": [
-     "US",
-     "CN",
-     "EU"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "china companies island mission part promote take trade",
-    "type": "geo",
-    "title": "P . E . I . companies take part in China trade mission to promote Island seafood",
-    "url": "https://www.cbc.ca/news/canada/prince-edward-island/pei-island-companies-china-seafood-expo-market-9.7436497",
-    "domain": "cbc.ca",
-    "lang": "en",
-    "sourceCountry": "Canada",
-    "at": "2026-11-26T03:30:00Z",
-    "countries": [
-     "CN"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "details latest push tariff trump what",
-    "type": "geo",
-    "title": "Trump latest tariff push : What are the details ?",
-    "url": "https://www.marketplace.org/story/2026/11/25/trumps-latest-tariff-push-what-are-the-details",
-    "domain": "marketplace.org",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-26T03:30:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "agreed capacity excess goods korean proposes tariffs within",
-    "type": "regulacion",
-    "title": "US proposes excess capacity tariffs on Korean goods within agreed 15 % ceiling",
-    "url": "https://www.koreatimes.co.kr/foreignaffairs/20261126/us-proposes-excess-capacity-tariffs-on-korean-goods-within-agreed-15-ceiling",
-    "domain": "koreatimes.co.kr",
-    "lang": "en",
-    "sourceCountry": "South Korea",
-    "at": "2026-11-26T03:15:00Z",
-    "countries": [
-     "US",
-     "KR"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "capacity economy excess industrial over tariffs trump unveils",
-    "type": "regulacion",
-    "title": "Trump unveils new tariffs over excess industrial capacity - Economy",
-    "url": "http://www.thejakartapost.com/business/2026/11/26/trump-unveils-new-tariffs-over-excess-industrial-capacity",
-    "domain": "thejakartapost.com",
-    "lang": "en",
-    "sourceCountry": "Indonesia",
-    "at": "2026-11-26T03:15:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [
-     "industria"
-    ],
-    "severity": "media"
-   },
-   {
-    "id": "amid capacity claims excess india rejects tariffs threat",
-    "type": "regulacion",
-    "title": "India Rejects US Excess Capacity Claims Amid Threat of 25 % Tariffs",
-    "url": "https://www.deccanchronicle.com/nation/world/india-rejects-us-excess-capacity-claims-amid-threat-of-25-tariffs-2008061",
-    "domain": "deccanchronicle.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-26T03:15:00Z",
-    "countries": [
-     "US",
-     "IN"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "against back capacity excess india pushes sector structural",
-    "type": "regulacion",
-    "title": "No structural excess capacity in any sector : India pushes back against US tariff allegations",
-    "url": "https://www.businesstoday.in/latest/economy/story/no-structural-excess-capacity-in-any-sector-india-pushes-back-against-us-tariff-allegations-569560-2026-11-26",
-    "domain": "businesstoday.in",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-26T03:00:00Z",
-    "countries": [
-     "US",
-     "IN"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "exempts exposed indian leaves phones proposal tariff textiles",
-    "type": "geo",
-    "title": "US tariff proposal exempts Indian phones , leaves textiles exposed",
-    "url": "https://www.siasat.com/us-tariff-proposal-exempts-indian-phones-leaves-textiles-exposed-3586967/",
-    "domain": "siasat.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-26T02:45:00Z",
-    "countries": [
-     "US",
-     "IN"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "affairs boss demonstrate expert foreign still trump wants",
-    "type": "regulacion",
-    "title": "Trump wants to demonstrate he is still the boss : Foreign affairs expert Sushant Sareen on proposed US tariffs",
-    "url": "http://www.kenyastar.com/news/279454633/trump-wants-to-demonstrate-he-is-still-the-boss-foreign-affairs-expert-sushant-sareen-on-proposed-us-tariffs",
-    "domain": "kenyastar.com",
-    "lang": "en",
-    "sourceCountry": "Kenya",
-    "at": "2026-11-26T02:30:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "clarifies deal india reached tariff trade ustr",
-    "type": "regulacion",
-    "title": "US to cap India tariff at 17 % if trade deal is reached , USTR clarifies",
-    "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/us-to-cap-india-tariff-at-17-if-trade-deal-is-reached-ustr-clarifies/articleshow/136175474.cms",
-    "domain": "economictimes.indiatimes.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-26T02:15:00Z",
-    "countries": [
-     "US",
-     "IN"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "china europe gets india second tariff trump with",
-    "type": "regulacion",
-    "title": "Trump tariff war gets a second act , with India , China and Europe in the firing line",
-    "url": "https://economictimes.indiatimes.com/news/international/world-news/us-proposes-tariffs-on-14-trade-partners-over-excess-industrial-capacity-china-eu-others-in-radar/articleshow/136175571.cms",
-    "domain": "economictimes.indiatimes.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-26T02:15:00Z",
-    "countries": [
-     "US",
-     "CN",
-     "IN"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "ramps trade trump world",
-    "type": "geo",
-    "title": "Trump ramps up his trade war on the world",
-    "url": "https://www.theage.com.au/business/the-economy/trump-strikes-again-even-as-america-feels-the-pain-20261126-p61hen.html",
-    "domain": "theage.com.au",
-    "lang": "en",
-    "sourceCountry": "Australia",
-    "at": "2026-11-26T02:15:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "brazil expresses indignation over proposed tariffs xinhua",
-    "type": "regulacion",
-    "title": "Brazil expresses indignation over proposed new U . S . tariffs - Xinhua",
-    "url": "https://english.news.cn/20261126/af0267a94fa442c5a210d3cf0f5dec49/c.html",
-    "domain": "english.news.cn",
-    "lang": "en",
-    "sourceCountry": "",
-    "at": "2026-11-26T02:15:00Z",
-    "countries": [
-     "BR"
-    ],
-    "sectors": [],
-    "severity": "baja"
    }
   ],
   "partialErrors": [
-   "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "arancel/spanish: fetch failed",
+   "arancel/english: fetch failed",
+   "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "divisa/english: fetch failed",
+   "divisa/spanish: fetch failed",
+   "geo/english: fetch failed",
    "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
