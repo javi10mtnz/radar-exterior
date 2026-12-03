@@ -1,11 +1,26 @@
 {
- "updatedAt": "2026-12-03T21:13:35.484Z",
+ "updatedAt": "2026-12-03T22:54:57.593Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
  "refresh": "Cada 15–30 minutos",
  "data": {
   "items": [
+   {
+    "id": "administration businesses challenge fresh refunds seek tariff trump",
+    "type": "arancel",
+    "title": "US businesses seek $31B in tariff refunds in fresh challenge to Trump administration : Report",
+    "url": "https://aa.com.tr/en/americas/us-businesses-seek-31b-in-tariff-refunds-in-fresh-challenge-to-trump-administration-report/4147277",
+    "domain": "aa.com.tr",
+    "lang": "en",
+    "sourceCountry": "Turkey",
+    "at": "2026-12-03T21:30:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
    {
     "id": "bulgaria entry fighters foreign minister open russian says",
     "type": "sancion",
@@ -3545,136 +3560,15 @@
     ],
     "sectors": [],
     "severity": "baja"
-   },
-   {
-    "id": "builds china gulf hold loadings steady supply vlcc",
-    "type": "geo",
-    "title": "VLCC Supply Builds as Gulf – China Loadings Hold Steady | Hellenic Shipping News Worldwide",
-    "url": "https://www.hellenicshippingnews.com/vlcc-supply-builds-as-gulf-china-loadings-hold-steady/",
-    "domain": "hellenicshippingnews.com",
-    "lang": "en",
-    "sourceCountry": "China",
-    "at": "2026-11-26T22:45:00Z",
-    "countries": [
-     "CN"
-    ],
-    "sectors": [
-     "transporte"
-    ],
-    "severity": "baja"
-   },
-   {
-    "id": "2026 amid disruptions global maritime shipping stall trade",
-    "type": "logistica",
-    "title": "Global maritime trade set to stall in 2026 amid shipping disruptions and trade uncertainty",
-    "url": "https://www.hellenicshippingnews.com/global-maritime-trade-set-to-stall-in-2026-amid-shipping-disruptions-and-trade-uncertainty/",
-    "domain": "hellenicshippingnews.com",
-    "lang": "en",
-    "sourceCountry": "China",
-    "at": "2026-11-26T22:45:00Z",
-    "countries": [],
-    "sectors": [
-     "transporte"
-    ],
-    "severity": "baja"
-   },
-   {
-    "id": "2026 despite hellenic jinhui profit revenue shipping surges",
-    "type": "logistica",
-    "title": "Jinhui Shipping Q3 2026 : Profit Surges Despite Revenue Dip | Hellenic Shipping News Worldwide",
-    "url": "https://www.hellenicshippingnews.com/jinhui-shipping-q3-2026-profit-surges-despite-revenue-dip/",
-    "domain": "hellenicshippingnews.com",
-    "lang": "en",
-    "sourceCountry": "China",
-    "at": "2026-11-26T22:45:00Z",
-    "countries": [],
-    "sectors": [
-     "transporte"
-    ],
-    "severity": "baja"
-   },
-   {
-    "id": "changing connections global growing shipping trade vulnerabilities where",
-    "type": "logistica",
-    "title": "Global shipping changing map : Where trade connections are growing and vulnerabilities are deepening",
-    "url": "https://www.hellenicshippingnews.com/global-shippings-changing-map-where-trade-connections-are-growing-and-vulnerabilities-are-deepening/",
-    "domain": "hellenicshippingnews.com",
-    "lang": "en",
-    "sourceCountry": "China",
-    "at": "2026-11-26T22:45:00Z",
-    "countries": [],
-    "sectors": [
-     "transporte"
-    ],
-    "severity": "baja"
-   },
-   {
-    "id": "capital chino comercios consumidor ocho otros sanciona",
-    "type": "sancion",
-    "title": "Pro Consumidor sanciona otros ocho comercios de capital chino",
-    "url": "https://almomento.net/pro-consumidor-sanciona-otros-ocho-comercios-de-capital-chino/",
-    "domain": "almomento.net",
-    "lang": "es",
-    "sourceCountry": "United States",
-    "at": "2026-11-26T22:15:00Z",
-    "countries": [
-     "CN"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "ahead canadian cobalt congo export journal jumps mining",
-    "type": "regulacion",
-    "title": "Cobalt jumps 33 % ahead of Congo export ban - Canadian Mining Journal",
-    "url": "https://www.canadianminingjournal.com/news/cobalt-jumps-33-ahead-of-congo-export-ban/",
-    "domain": "canadianminingjournal.com",
-    "lang": "en",
-    "sourceCountry": "Canada",
-    "at": "2026-11-26T22:15:00Z",
-    "countries": [
-     "CA"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "back partners push push revives tariff trading washington",
-    "type": "regulacion",
-    "title": "Washington Revives Tariff Push as Trading Partners Push Back and Markets Wobble",
-    "url": "https://www.mumbrella.asia/2026/11/washington-revives-tariff-push-as.html",
-    "domain": "mumbrella.asia",
-    "lang": "en",
-    "sourceCountry": "Singapore",
-    "at": "2026-11-26T22:15:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "alliance explore global maersk north reported shipping south",
-    "type": "logistica",
-    "title": "Maersk , ONE Reported to Explore Global North - South Shipping Alliance",
-    "url": "https://wwd.com/sourcing-journal/logistics/maersk-one-north-south-shipping-vessel-sharing-alliance-ocean-carriers-1239466190/",
-    "domain": "wwd.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-26T22:15:00Z",
-    "countries": [],
-    "sectors": [
-     "transporte"
-    ],
-    "severity": "baja"
    }
   ],
   "partialErrors": [
    "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "logistica/spanish: fetch failed",
-   "regulacion/english: fetch failed",
+   "sancion/spanish: fetch failed",
+   "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "regulacion/spanish: fetch failed",
    "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
