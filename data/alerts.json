@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T12:31:02.022Z",
+ "updatedAt": "2026-12-03T17:09:25.728Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
@@ -3683,95 +3683,18 @@
     ],
     "sectors": [],
     "severity": "alta"
-   },
-   {
-    "id": "china china economic foreign headwinds roundtable trade weathers",
-    "type": "regulacion",
-    "title": "( China Economic Roundtable ) China foreign trade weathers headwinds via market diversification , product upgrading - Xinhua",
-    "url": "https://english.news.cn/20261126/3e6dde0da20c4980990de462b4f4ea07/c.html",
-    "domain": "english.news.cn",
-    "lang": "en",
-    "sourceCountry": "",
-    "at": "2026-11-26T12:45:00Z",
-    "countries": [
-     "CN"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "administration from goods major proposes tariffs trading trump",
-    "type": "regulacion",
-    "title": "Trump administration proposes new tariffs on goods from major U . S . trading partners",
-    "url": "https://www.ksmu.org/2026-11-26/trump-administration-proposes-new-tariffs-on-goods-from-major-u-s-trading-partners",
-    "domain": "ksmu.org",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-26T12:45:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "china china digital economic expand exports roundtable service",
-    "type": "regulacion",
-    "title": "( China Economic Roundtable ) China service exports expand as digital offerings gain ground - Xinhua",
-    "url": "https://english.news.cn/20261126/8de087c68e9d423ab147d8d937f90e20/c.html",
-    "domain": "english.news.cn",
-    "lang": "en",
-    "sourceCountry": "",
-    "at": "2026-11-26T12:45:00Z",
-    "countries": [
-     "CN"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "alibaba export imposes megaspeed over restrictions security unit",
-    "type": "sancion",
-    "title": "US Imposes Export Restrictions on Megaspeed and Alibaba Unit Over Security Concerns",
-    "url": "https://www.sentinelassam.com/more-news/international/us-imposes-export-restrictions-on-megaspeed-and-alibaba-unit-over-security-concerns",
-    "domain": "sentinelassam.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-26T12:45:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "accusations china disputed japan near over ships trade",
-    "type": "geo",
-    "title": "Japan , China trade accusations over ships near disputed islands",
-    "url": "https://www.freemalaysiatoday.com/category/world/2026/11/26/japan-china-trade-accusations-over-ships-near-disputed-islands",
-    "domain": "freemalaysiatoday.com",
-    "lang": "en",
-    "sourceCountry": "Malaysia",
-    "at": "2026-11-26T12:45:00Z",
-    "countries": [
-     "CN",
-     "JP"
-    ],
-    "sectors": [],
-    "severity": "media"
    }
   ],
   "partialErrors": [
-   "arancel/spanish: fetch failed",
-   "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "arancel/english: fetch failed",
+   "sancion/english: fetch failed",
    "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "logistica/english: fetch failed",
    "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "regulacion/english: fetch failed",
    "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/english: fetch failed",
-   "geo/spanish: fetch failed"
+   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
 }
