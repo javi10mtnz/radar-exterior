@@ -1,11 +1,26 @@
 {
- "updatedAt": "2026-12-04T18:37:36.496Z",
+ "updatedAt": "2026-12-04T19:50:56.448Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
  "refresh": "Cada 15–30 minutos",
  "data": {
   "items": [
+   {
+    "id": "absorb bessent manufacturers says share substantial tariffs through",
+    "type": "arancel",
+    "title": "Bessent Says Manufacturers Can Absorb a Substantial Share of Tariffs Through Lower Margins",
+    "url": "https://econotimes.com/Bessent-Says-Manufacturers-Can-Absorb-a-Substantial-Share-of-Tariffs-Through-Lower-Margins-1783201",
+    "domain": "econotimes.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-04T06:30:00Z",
+    "countries": [],
+    "sectors": [
+     "industria"
+    ],
+    "severity": "baja"
+   },
    {
     "id": "blockade courts from iran neighbors relief sanctions seeks",
     "type": "sancion",
@@ -24,7 +39,7 @@
    },
    {
     "id": "bilateral closer deal last mexico refuge trade",
-    "type": "regulacion",
+    "type": "arancel",
     "title": "U . S - Mexico Bilateral Trade Deal Closer - The Last Refuge",
     "url": "https://theconservativetreehouse.com/blog/2026/12/03/u-s-mexico-bilateral-trade-deal-closer/comment-page-1/",
     "domain": "theconservativetreehouse.com",
@@ -39,7 +54,7 @@
    },
    {
     "id": "carney free mark says tariff trade with wont",
-    "type": "regulacion",
+    "type": "arancel",
     "title": "Mark Carney says tariff - free trade with U . S . wont come back",
     "url": "https://www.niagarafallsreview.ca/politics/federal/mark-carney-says-tariff-free-trade-with-the-u-s-isn-t-coming-back-even-with-a-deal-in-sight/article_210bbbc2-2dad-5b4c-b9e6-3f1f51ea0fb3.html",
     "domain": "niagarafallsreview.ca",
@@ -133,6 +148,21 @@
     "severity": "media"
    },
    {
+    "id": "chinese deal lawmakers reach vehicle",
+    "type": "arancel",
+    "title": "Lawmakers reach deal on Chinese vehicle ban",
+    "url": "https://www.spokesman.com/stories/2026/dec/03/lawmakers-reach-deal-on-chinese-vehicle-ban/",
+    "domain": "spokesman.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-04T03:30:00Z",
+    "countries": [
+     "CN"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
     "id": "acuerdo alcanzar carney comercial fijar para plazos rechaza",
     "type": "regulacion",
     "title": "Carney rechaza fijar plazos para alcanzar un acuerdo comercial con EE . UU .",
@@ -148,8 +178,23 @@
     "severity": "baja"
    },
    {
+    "id": "carney ford goals goldberg scoring trade",
+    "type": "arancel",
+    "title": "JAY GOLDBERG : Ford , Carney scoring own goals in trade war",
+    "url": "https://torontosun.com/opinion/columnists/jay-goldberg-ford-and-carney-scoring-own-goals-as-trade-war-drags-on",
+    "domain": "torontosun.com",
+    "lang": "en",
+    "sourceCountry": "Canada",
+    "at": "2026-12-04T02:30:00Z",
+    "countries": [],
+    "sectors": [
+     "alim"
+    ],
+    "severity": "baja"
+   },
+   {
     "id": "avoids carney criticism poilievre talks trade washington",
-    "type": "regulacion",
+    "type": "arancel",
     "title": "Poilievre in Washington , talks trade and avoids Carney criticism",
     "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/03/weve-been-finding-a-lot-of-love-for-canada-poilievre-in-between-meeting-dc-lawmakers/",
     "domain": "bnnbloomberg.ca",
@@ -197,21 +242,6 @@
     "severity": "baja"
    },
    {
-    "id": "carney ford goals goldberg scoring trade",
-    "type": "arancel",
-    "title": "JAY GOLDBERG : Ford , Carney scoring own goals in trade war",
-    "url": "https://torontosun.com/opinion/columnists/jay-goldberg-ford-and-carney-scoring-own-goals-as-trade-war-drags-on",
-    "domain": "torontosun.com",
-    "lang": "en",
-    "sourceCountry": "Canada",
-    "at": "2026-12-04T02:30:00Z",
-    "countries": [],
-    "sectors": [
-     "alim"
-    ],
-    "severity": "baja"
-   },
-   {
     "id": "acordar canada comercial eeuu pacto para plazos rechaza",
     "type": "regulacion",
     "title": "Canadá rechaza plazos para acordar pacto comercial con EEUU",
@@ -228,8 +258,24 @@
     "severity": "media"
    },
    {
+    "id": "amid canada global mixed opportunities podcast pursues trade",
+    "type": "arancel",
+    "title": "PODCAST : Canada pursues global trade opportunities amid mixed signals from Washington",
+    "url": "https://www.gx94radio.com/2026/12/03/podcast-canada-pursues-global-trade-opportunities-amid-mixed-signals-from-washington/",
+    "domain": "gx94radio.com",
+    "lang": "en",
+    "sourceCountry": "Canada",
+    "at": "2026-12-03T22:30:00Z",
+    "countries": [
+     "US",
+     "CA"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
     "id": "changing deal finalized india multiple policies times trade",
-    "type": "regulacion",
+    "type": "arancel",
     "title": "India - US trade deal finalized multiple times but changing US policies delayed progress : Piyush Goyal",
     "url": "https://newsindiatimes.com/india-us-trade-deal-finalized-multiple-times-but-changing-us-policies-delayed-progress-piyush-goyal/",
     "domain": "newsindiatimes.com",
@@ -257,22 +303,6 @@
     ],
     "sectors": [],
     "severity": "baja"
-   },
-   {
-    "id": "amid canada global mixed opportunities podcast pursues trade",
-    "type": "arancel",
-    "title": "PODCAST : Canada pursues global trade opportunities amid mixed signals from Washington",
-    "url": "https://www.gx94radio.com/2026/12/03/podcast-canada-pursues-global-trade-opportunities-amid-mixed-signals-from-washington/",
-    "domain": "gx94radio.com",
-    "lang": "en",
-    "sourceCountry": "Canada",
-    "at": "2026-12-03T22:30:00Z",
-    "countries": [
-     "US",
-     "CA"
-    ],
-    "sectors": [],
-    "severity": "media"
    },
    {
     "id": "aranceles carne condiciones endurecer ganaderos importar para piden",
@@ -3210,53 +3240,6 @@
     "severity": "alta"
    },
    {
-    "id": "business chinese community proposed tariffs urges withdraw",
-    "type": "arancel",
-    "title": "Chinese business community urges US to withdraw proposed tariffs",
-    "url": "http://www.china.org.cn/2026-11/28/content_118792667.shtml",
-    "domain": "china.org.cn",
-    "lang": "en",
-    "sourceCountry": "China",
-    "at": "2026-11-28T04:30:00Z",
-    "countries": [
-     "US",
-     "CN"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "chapo descarta extradicion isidro negociacion posible sheinbaum vincular",
-    "type": "arancel",
-    "title": "Sheinbaum descarta vincular posible extradición de El Chapo Isidro con negociación arancelaria de México y EU",
-    "url": "https://www.termometroenlinea.com.mx/vernoticiasN.php?artid=135441&cat=254",
-    "domain": "termometroenlinea.com.mx",
-    "lang": "es",
-    "sourceCountry": "Mexico",
-    "at": "2026-11-28T02:30:00Z",
-    "countries": [
-     "MX",
-     "EU"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "2027 amplia autos decreto hasta importar mexico para",
-    "type": "arancel",
-    "title": "México amplía hasta 2027 el decreto para importar autos chocolate : requisitos y costos",
-    "url": "https://periodicocorreo.com.mx/nacional/2026/nov/27/mexico-amplia-hasta-2027-el-decreto-para-importar-autos-chocolate-requisitos-y-costos-172576.html",
-    "domain": "periodicocorreo.com.mx",
-    "lang": "es",
-    "sourceCountry": "Mexico",
-    "at": "2026-11-28T02:30:00Z",
-    "countries": [
-     "MX"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
     "id": "contribution hellenic membership news shillings shipping worldwide your",
     "type": "divisa",
     "title": "Your membership contribution is £5 and 5 shillings … | Hellenic Shipping News Worldwide",
@@ -3435,12 +3418,14 @@
    }
   ],
   "partialErrors": [
-   "arancel/english: fetch failed",
    "arancel/spanish: fetch failed",
    "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "sancion/spanish: fetch failed",
+   "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/spanish: fetch failed",
+   "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "divisa/english: fetch failed",
    "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
