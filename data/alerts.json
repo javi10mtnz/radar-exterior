@@ -1,11 +1,27 @@
 {
- "updatedAt": "2026-12-04T04:58:53.421Z",
+ "updatedAt": "2026-12-04T07:32:09.909Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
  "refresh": "Cada 15–30 minutos",
  "data": {
   "items": [
+   {
+    "id": "blockade courts from iran neighbors relief sanctions seeks",
+    "type": "sancion",
+    "title": "Iran courts its neighbors as it seeks relief from the US blockade and sanctions",
+    "url": "http://www.sitkasentinel.com/stories/iran-courts-its-neighbors-as-it-seeks-relief-from-the-us-blockade-and-sanctions,190751",
+    "domain": "sitkasentinel.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-04T06:30:00Z",
+    "countries": [
+     "US",
+     "IR"
+    ],
+    "sectors": [],
+    "severity": "alta"
+   },
    {
     "id": "acuerdo comercial confia eeuu lograr mexico pronto",
     "type": "regulacion",
@@ -3337,206 +3353,19 @@
     ],
     "sectors": [],
     "severity": "alta"
-   },
-   {
-    "id": "bangladesh china edge gets india over tariffs vietnam",
-    "type": "regulacion",
-    "title": "US tariffs : India gets an edge over China , Vietnam , Bangladesh but what must New Delhi do to secure it ?",
-    "url": "https://www.livemint.com/economy/us-tariffs-india-gets-an-edge-over-china-vietnam-bangladesh-but-what-must-new-delhi-do-to-secure-it-11795754423053.html",
-    "domain": "livemint.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-27T06:30:00Z",
-    "countries": [
-     "US",
-     "CN",
-     "IN"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "amid completion deal india nears proposed tariff trade",
-    "type": "regulacion",
-    "title": "India - US Trade Deal Nears Completion Amid Proposed 25 % Tariff , Says Piyush Goyal",
-    "url": "https://openthemagazine.com/india/india-us-trade-deal-close-to-culmination-says-goyal-as-washington-proposes-25-tariff",
-    "domain": "openthemagazine.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-27T06:30:00Z",
-    "countries": [
-     "US",
-     "IN"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "clouds export india msmes outlook seek tariff threat",
-    "type": "regulacion",
-    "title": "US tariff threat clouds India export outlook ; MSMEs seek relief amid uncertainty over orders",
-    "url": "https://economictimes.indiatimes.com/small-biz/trade/exports/insights/us-tariff-threat-clouds-indias-export-outlook-msmes-seek-relief-amid-uncertainty-over-orders/articleshow/136211144.cms",
-    "domain": "economictimes.indiatimes.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-27T06:30:00Z",
-    "countries": [
-     "US",
-     "IN"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "advance free goal korea seek south trade uzbekistan",
-    "type": "regulacion",
-    "title": "Uzbekistan , South Korea seek $5B trade goal , advance free trade talks",
-    "url": "https://www.trend.az/casia/uzbekistan/4251252.html",
-    "domain": "trend.az",
-    "lang": "en",
-    "sourceCountry": "Azerbaijan",
-    "at": "2026-11-27T06:30:00Z",
-    "countries": [
-     "KR"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "deal india india means proposal tariff trade what",
-    "type": "regulacion",
-    "title": "India - US trade deal : What the new US tariff proposal means for India",
-    "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-what-the-new-us-tariff-proposal-means-for-india/articleshow/136210536.cms",
-    "domain": "economictimes.indiatimes.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-27T06:30:00Z",
-    "countries": [
-     "US",
-     "IN"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "chief port santos takes tape warns years",
-    "type": "divisa",
-    "title": "Santos Port Chief Warns Red Tape Takes Years",
-    "url": "https://www.riotimesonline.com/santos-brasil-ceo-sepulveda-port-approvals-take-years/",
-    "domain": "riotimesonline.com",
-    "lang": "en",
-    "sourceCountry": "Brazil",
-    "at": "2026-11-27T06:30:00Z",
-    "countries": [],
-    "sectors": [
-     "transporte"
-    ],
-    "severity": "baja"
-   },
-   {
-    "id": "against chinese despite dollar edges lower stronger yuan",
-    "type": "geo",
-    "title": "Chinese yuan edges lower against dollar despite stronger PBOC midpoint",
-    "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/chinese-yuan-edges-lower-against-dollar-despite-stronger-pboc-midpoint/articleshow/136211110.cms",
-    "domain": "economictimes.indiatimes.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-27T06:30:00Z",
-    "countries": [
-     "CN"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "announces china faces fresh highest raft rate tariffs",
-    "type": "geo",
-    "title": "China faces highest rate as US announces fresh raft of tariffs",
-    "url": "http://www.kenyastar.com/news/279454307/china-faces-highest-rate-as-us-announces-fresh-raft-of-tariffs",
-    "domain": "kenyastar.com",
-    "lang": "en",
-    "sourceCountry": "Kenya",
-    "at": "2026-11-27T06:30:00Z",
-    "countries": [
-     "US",
-     "CN"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "canada guatemala keeps porras sanctions",
-    "type": "sancion",
-    "title": "Canada Keeps Sanctions on Guatemala Porras",
-    "url": "https://www.riotimesonline.com/guatemala-canada-keeps-porras-sanctions/",
-    "domain": "riotimesonline.com",
-    "lang": "en",
-    "sourceCountry": "Brazil",
-    "at": "2026-11-27T06:30:00Z",
-    "countries": [
-     "CA"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "chip decide market power sanctions splitting will wins",
-    "type": "sancion",
-    "title": "Sanctions are splitting the AI chip market in two , and power will decide who wins , by Shayne Heffernan",
-    "url": "https://www.livetradingnews.com/sanctions-are-splitting-the-ai-chip-market-in-two-and-power-will-decide-who-wins",
-    "domain": "livetradingnews.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-27T06:30:00Z",
-    "countries": [],
-    "sectors": [
-     "energia",
-     "tech"
-    ],
-    "severity": "media"
-   },
-   {
-    "id": "energy headlines jones middle prices rise traders weigh",
-    "type": "sancion",
-    "title": "Dow Jones Top Energy Headlines at 12 AM ET : Oil Prices Rise as Traders Weigh Middle East Supply Risks , OPEC+ Meeting | OPEC , ...",
-    "url": "https://www.morningstar.com/news/dow-jones/2026112751/dow-jones-top-energy-headlines-at-12-am-et-oil-prices-rise-as-traders-weigh-middle-east-supply-risks-opec-meeting-opec",
-    "domain": "morningstar.com",
-    "lang": "en",
-    "sourceCountry": "China",
-    "at": "2026-11-27T06:30:00Z",
-    "countries": [],
-    "sectors": [
-     "energia"
-    ],
-    "severity": "baja"
-   },
-   {
-    "id": "2027 cross despite export india march mark trillion",
-    "type": "regulacion",
-    "title": "India to cross $1 trillion export mark by March 2027 despite proposed 25 % US tariff : ASSOCHAM Secretary General",
-    "url": "https://timesofoman.com/article/179644-india-to-cross-1-trillion-export-mark-by-march-2027-despite-proposed-25-us-tariff-assocham-secretary-general",
-    "domain": "timesofoman.com",
-    "lang": "en",
-    "sourceCountry": "Oman",
-    "at": "2026-11-27T05:30:00Z",
-    "countries": [
-     "US",
-     "IN"
-    ],
-    "sectors": [],
-    "severity": "media"
    }
   ],
   "partialErrors": [
    "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
+   "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "divisa/english: fetch failed",
+   "divisa/spanish: fetch failed",
+   "geo/english: fetch failed",
+   "geo/spanish: fetch failed"
   ]
  }
 }
