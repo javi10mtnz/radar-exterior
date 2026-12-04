@@ -1,11 +1,106 @@
 {
- "updatedAt": "2026-12-04T01:24:22.154Z",
+ "updatedAt": "2026-12-04T03:27:31.802Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
  "refresh": "Cada 15–30 minutos",
  "data": {
   "items": [
+   {
+    "id": "carney ford goals goldberg scoring trade",
+    "type": "arancel",
+    "title": "JAY GOLDBERG : Ford , Carney scoring own goals in trade war",
+    "url": "https://torontosun.com/opinion/columnists/jay-goldberg-ford-and-carney-scoring-own-goals-as-trade-war-drags-on",
+    "domain": "torontosun.com",
+    "lang": "en",
+    "sourceCountry": "Canada",
+    "at": "2026-12-04T02:30:00Z",
+    "countries": [],
+    "sectors": [
+     "alim"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "avoids carney criticism poilievre talks trade washington",
+    "type": "arancel",
+    "title": "Poilievre in Washington , talks trade and avoids Carney criticism",
+    "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/03/weve-been-finding-a-lot-of-love-for-canada-poilievre-in-between-meeting-dc-lawmakers/",
+    "domain": "bnnbloomberg.ca",
+    "lang": "en",
+    "sourceCountry": "Canada",
+    "at": "2026-12-04T02:30:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [
+     "alim"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "acuerdo ajeno comercial entre provisional seria sheinbaum trump",
+    "type": "arancel",
+    "title": "Acuerdo comercial provisional entre Sheinbaum y Trump sería ajeno al T - MEC",
+    "url": "https://www.omnia.com.mx/noticia/451935/acuerdo-comercial-provisional-entre-sheinbaum-y-trump-seria-ajeno-al-t-mec",
+    "domain": "omnia.com.mx",
+    "lang": "es",
+    "sourceCountry": "Mexico",
+    "at": "2026-12-04T02:30:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "acordar canada comercial eeuu pacto para plazos rechaza",
+    "type": "arancel",
+    "title": "Canadá rechaza plazos para acordar pacto comercial con EEUU",
+    "url": "https://www.dw.com/es/carney-rechaza-fijar-plazos-para-alcanzar-acuerdo-comercial-con-eeuu/a-80137119",
+    "domain": "dw.com",
+    "lang": "es",
+    "sourceCountry": "Germany",
+    "at": "2026-12-04T01:30:00Z",
+    "countries": [
+     "US",
+     "CA"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "amid canada global mixed opportunities podcast pursues trade",
+    "type": "arancel",
+    "title": "PODCAST : Canada pursues global trade opportunities amid mixed signals from Washington",
+    "url": "https://www.gx94radio.com/2026/12/03/podcast-canada-pursues-global-trade-opportunities-amid-mixed-signals-from-washington/",
+    "domain": "gx94radio.com",
+    "lang": "en",
+    "sourceCountry": "Canada",
+    "at": "2026-12-03T22:30:00Z",
+    "countries": [
+     "US",
+     "CA"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "changing deal finalized india multiple policies times trade",
+    "type": "arancel",
+    "title": "India - US trade deal finalized multiple times but changing US policies delayed progress : Piyush Goyal",
+    "url": "https://newsindiatimes.com/india-us-trade-deal-finalized-multiple-times-but-changing-us-policies-delayed-progress-piyush-goyal/",
+    "domain": "newsindiatimes.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-03T22:30:00Z",
+    "countries": [
+     "US",
+     "IN"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
    {
     "id": "acuerdo bajar carros comercial coreanos ecuador podrian precio",
     "type": "arancel",
@@ -17,6 +112,21 @@
     "at": "2026-12-03T22:30:00Z",
     "countries": [
      "KR"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "administration businesses challenge fresh refunds seek tariff trump",
+    "type": "arancel",
+    "title": "US businesses seek $31B in tariff refunds in fresh challenge to Trump administration : Report",
+    "url": "https://aa.com.tr/en/americas/us-businesses-seek-31b-in-tariff-refunds-in-fresh-challenge-to-trump-administration-report/4147277",
+    "domain": "aa.com.tr",
+    "lang": "en",
+    "sourceCountry": "Turkey",
+    "at": "2026-12-03T21:30:00Z",
+    "countries": [
+     "US"
     ],
     "sectors": [],
     "severity": "baja"
@@ -34,21 +144,6 @@
     "sectors": [
      "alim"
     ],
-    "severity": "baja"
-   },
-   {
-    "id": "administration businesses challenge fresh refunds seek tariff trump",
-    "type": "arancel",
-    "title": "US businesses seek $31B in tariff refunds in fresh challenge to Trump administration : Report",
-    "url": "https://aa.com.tr/en/americas/us-businesses-seek-31b-in-tariff-refunds-in-fresh-challenge-to-trump-administration-report/4147277",
-    "domain": "aa.com.tr",
-    "lang": "en",
-    "sourceCountry": "Turkey",
-    "at": "2026-12-03T21:30:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
     "severity": "baja"
    },
    {
@@ -3004,21 +3099,6 @@
     "severity": "baja"
    },
    {
-    "id": "aranceles dividen donald paliza partido republicano tras trump",
-    "type": "arancel",
-    "title": "Los aranceles de Donald Trump dividen al Partido Republicano tras la paliza en las elecciones legislativas",
-    "url": "https://www.clarin.com/mundo/aranceles-donald-trump-dividen-partido-republicano-paliza-elecciones-legislativas_0_XQpHPiCAFP.html",
-    "domain": "clarin.com",
-    "lang": "es",
-    "sourceCountry": "Argentina",
-    "at": "2026-11-28T02:30:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
     "id": "contribution hellenic membership news shillings shipping worldwide your",
     "type": "divisa",
     "title": "Your membership contribution is £5 and 5 shillings … | Hellenic Shipping News Worldwide",
@@ -3049,38 +3129,6 @@
     "severity": "media"
    },
    {
-    "id": "aranceles china comunidad eeuu empresarial insta propuestos retirar",
-    "type": "arancel",
-    "title": "Comunidad empresarial china insta a EEUU a retirar aranceles propuestos",
-    "url": "http://spanish.peopledaily.com.cn/n3/2026/1128/c31620-20524122.html",
-    "domain": "spanish.peopledaily.com.cn",
-    "lang": "es",
-    "sourceCountry": "China",
-    "at": "2026-11-28T01:45:00Z",
-    "countries": [
-     "US",
-     "CN"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "business challenge china dominance international tariffs trade world",
-    "type": "arancel",
-    "title": "International Business : New US tariffs aim to challenge China dominance in world trade",
-    "url": "https://www.gdnonline.com:443/Details/1414178",
-    "domain": "gdnonline.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-28T01:45:00Z",
-    "countries": [
-     "US",
-     "CN"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
     "id": "chinese conspiracy giant guilty huawei steal tech trade",
     "type": "sancion",
     "title": "Chinese tech giant Huawei is guilty of conspiracy to steal trade secrets , U . S . jury finds",
@@ -3094,36 +3142,6 @@
     ],
     "sectors": [
      "tech"
-    ],
-    "severity": "baja"
-   },
-   {
-    "id": "acuerdo arancel colombia comercial exportaran firmara productos reciproco",
-    "type": "arancel",
-    "title": "Colombia firmará acuerdo comercial recíproco con EE . UU .: productos se exportarán con 0 % de arancel",
-    "url": "https://www.elcolombiano.com/negocios/colombia-acuerdo-comercial-estados-unidos-arancel-cero-exportaciones-2027-MG44173294",
-    "domain": "elcolombiano.com",
-    "lang": "es",
-    "sourceCountry": "Colombia",
-    "at": "2026-11-27T23:45:00Z",
-    "countries": [
-     "CO"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "announces coming farmers hochul relief tariff",
-    "type": "arancel",
-    "title": "Hochul announces $23M in tariff relief for farmers ; $2 . 2M coming to WNY",
-    "url": "https://www.lockportjournal.com/news/local_news/hochul-announces-23m-in-tariff-relief-for-farmers-2-2m-coming-to-wny/article_2b7bcca9-daf9-5b48-a930-6d9b06157181.html",
-    "domain": "lockportjournal.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-27T23:45:00Z",
-    "countries": [],
-    "sectors": [
-     "alim"
     ],
     "severity": "baja"
    },
@@ -3444,48 +3462,11 @@
     ],
     "sectors": [],
     "severity": "media"
-   },
-   {
-    "id": "exports india india remains same share times",
-    "type": "regulacion",
-    "title": "Share of US in India exports remains same - The Times of India",
-    "url": "https://timesofindia.indiatimes.com/business/india-business/share-of-us-in-indias-exports-remains-same/articleshow/136206628.cms",
-    "domain": "timesofindia.indiatimes.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-27T02:15:00Z",
-    "countries": [
-     "US",
-     "IN"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "against bill chip dutch export government lobbies",
-    "type": "geo",
-    "title": "Dutch Government Lobbies Against US Chip Export Bill",
-    "url": "https://www.theepochtimes.com/world/dutch-government-lobbies-against-us-chip-export-bill-6129583",
-    "domain": "theepochtimes.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-27T02:15:00Z",
-    "countries": [
-     "US",
-     "NL"
-    ],
-    "sectors": [
-     "tech"
-    ],
-    "severity": "media"
    }
   ],
   "partialErrors": [
-   "arancel/english: fetch failed",
-   "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "logistica/english: fetch failed",
-   "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
