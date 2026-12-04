@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T15:46:17.354Z",
+ "updatedAt": "2026-12-04T17:13:54.548Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
@@ -68,6 +68,22 @@
     "severity": "baja"
    },
    {
+    "id": "acuerdo comercial confia eeuu lograr mexico pronto",
+    "type": "arancel",
+    "title": "México confía en lograr pronto un acuerdo comercial con EEUU",
+    "url": "https://www.telemundohouston.com/noticias/mexico/mexico-optimista-acuerdo-comercial-eeuu/2593662/",
+    "domain": "telemundohouston.com",
+    "lang": "es",
+    "sourceCountry": "United States",
+    "at": "2026-12-04T04:30:00Z",
+    "countries": [
+     "US",
+     "MX"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
     "id": "avila comercio controles diario eliminaran noticias reino unido",
     "type": "regulacion",
     "title": "UE y Reino Unido eliminarán controles en el comercio | Noticias Diario de Ávila",
@@ -79,22 +95,6 @@
     "countries": [
      "GB",
      "EU"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "acuerdo comercial confia eeuu lograr mexico pronto",
-    "type": "regulacion",
-    "title": "México confía en lograr pronto un acuerdo comercial con EEUU",
-    "url": "https://www.telemundohouston.com/noticias/mexico/mexico-optimista-acuerdo-comercial-eeuu/2593662/",
-    "domain": "telemundohouston.com",
-    "lang": "es",
-    "sourceCountry": "United States",
-    "at": "2026-12-04T04:30:00Z",
-    "countries": [
-     "US",
-     "MX"
     ],
     "sectors": [],
     "severity": "media"
@@ -134,7 +134,7 @@
    },
    {
     "id": "acuerdo alcanzar carney comercial fijar para plazos rechaza",
-    "type": "regulacion",
+    "type": "arancel",
     "title": "Carney rechaza fijar plazos para alcanzar un acuerdo comercial con EE . UU .",
     "url": "https://lopezdoriga.com/internacional/carney-rechaza-fijar-plazos-para-alcanzar-un-acuerdo-comercial-con-ee-uu/",
     "domain": "lopezdoriga.com",
@@ -213,7 +213,7 @@
    },
    {
     "id": "acordar canada comercial eeuu pacto para plazos rechaza",
-    "type": "regulacion",
+    "type": "arancel",
     "title": "Canadá rechaza plazos para acordar pacto comercial con EEUU",
     "url": "https://www.dw.com/es/carney-rechaza-fijar-plazos-para-alcanzar-acuerdo-comercial-con-eeuu/a-80137119",
     "domain": "dw.com",
@@ -3436,16 +3436,15 @@
   ],
   "partialErrors": [
    "arancel/english: fetch failed",
-   "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "logistica/english: fetch failed",
+   "logistica/spanish: fetch failed",
+   "regulacion/english: fetch failed",
    "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/spanish: fetch failed",
+   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "geo/english: fetch failed",
-   "geo/spanish: fetch failed"
+   "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
 }
