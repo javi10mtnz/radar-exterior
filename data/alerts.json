@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T11:41:10.226Z",
+ "updatedAt": "2026-12-04T12:51:50.827Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
@@ -21,6 +21,53 @@
     ],
     "sectors": [],
     "severity": "alta"
+   },
+   {
+    "id": "bilateral closer deal last mexico refuge trade",
+    "type": "regulacion",
+    "title": "U . S - Mexico Bilateral Trade Deal Closer - The Last Refuge",
+    "url": "https://theconservativetreehouse.com/blog/2026/12/03/u-s-mexico-bilateral-trade-deal-closer/comment-page-1/",
+    "domain": "theconservativetreehouse.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-04T06:15:00Z",
+    "countries": [
+     "MX"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "carney free mark says tariff trade with wont",
+    "type": "regulacion",
+    "title": "Mark Carney says tariff - free trade with U . S . wont come back",
+    "url": "https://www.niagarafallsreview.ca/politics/federal/mark-carney-says-tariff-free-trade-with-the-u-s-isn-t-coming-back-even-with-a-deal-in-sight/article_210bbbc2-2dad-5b4c-b9e6-3f1f51ea0fb3.html",
+    "domain": "niagarafallsreview.ca",
+    "lang": "en",
+    "sourceCountry": "Canada",
+    "at": "2026-12-04T06:15:00Z",
+    "countries": [],
+    "sectors": [
+     "alim"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "current exports fiscal india piyush targets trillion year",
+    "type": "regulacion",
+    "title": "India targets $1 trillion in exports in current fiscal year : Piyush Goyal at Global Technology Summit",
+    "url": "https://www.thehindubusinessline.com/economy/india-targets-1-trillion-in-exports-in-current-fiscal-year-piyush-goyal-at-global-technology-summit/article71775700.ece",
+    "domain": "thehindubusinessline.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-12-04T04:30:00Z",
+    "countries": [
+     "IN"
+    ],
+    "sectors": [
+     "tech"
+    ],
+    "severity": "baja"
    },
    {
     "id": "acuerdo comercial confia eeuu lograr mexico pronto",
@@ -86,23 +133,8 @@
     "severity": "baja"
    },
    {
-    "id": "carney ford goals goldberg scoring trade",
-    "type": "arancel",
-    "title": "JAY GOLDBERG : Ford , Carney scoring own goals in trade war",
-    "url": "https://torontosun.com/opinion/columnists/jay-goldberg-ford-and-carney-scoring-own-goals-as-trade-war-drags-on",
-    "domain": "torontosun.com",
-    "lang": "en",
-    "sourceCountry": "Canada",
-    "at": "2026-12-04T02:30:00Z",
-    "countries": [],
-    "sectors": [
-     "alim"
-    ],
-    "severity": "baja"
-   },
-   {
     "id": "avoids carney criticism poilievre talks trade washington",
-    "type": "arancel",
+    "type": "regulacion",
     "title": "Poilievre in Washington , talks trade and avoids Carney criticism",
     "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/03/weve-been-finding-a-lot-of-love-for-canada-poilievre-in-between-meeting-dc-lawmakers/",
     "domain": "bnnbloomberg.ca",
@@ -112,6 +144,38 @@
     "countries": [
      "US"
     ],
+    "sectors": [
+     "alim"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "against exports eyes fy27 growth india targets trillion",
+    "type": "regulacion",
+    "title": "India targets $1 trillion exports in FY27 , eyes 16 % growth against 3 % global trade expansion : Piyush Goyal at Global Technology Summit",
+    "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-targets-1-trillion-exports-in-fy27-eyes-16-growth-against-3-global-trade-expansion-piyush-goyal-at-global-technology-summit/articleshow/136437084.cms",
+    "domain": "economictimes.indiatimes.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-12-04T02:30:00Z",
+    "countries": [
+     "IN"
+    ],
+    "sectors": [
+     "tech"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "carney ford goals goldberg scoring trade",
+    "type": "arancel",
+    "title": "JAY GOLDBERG : Ford , Carney scoring own goals in trade war",
+    "url": "https://torontosun.com/opinion/columnists/jay-goldberg-ford-and-carney-scoring-own-goals-as-trade-war-drags-on",
+    "domain": "torontosun.com",
+    "lang": "en",
+    "sourceCountry": "Canada",
+    "at": "2026-12-04T02:30:00Z",
+    "countries": [],
     "sectors": [
      "alim"
     ],
@@ -149,6 +213,22 @@
     "severity": "media"
    },
    {
+    "id": "changing deal finalized india multiple policies times trade",
+    "type": "regulacion",
+    "title": "India - US trade deal finalized multiple times but changing US policies delayed progress : Piyush Goyal",
+    "url": "https://newsindiatimes.com/india-us-trade-deal-finalized-multiple-times-but-changing-us-policies-delayed-progress-piyush-goyal/",
+    "domain": "newsindiatimes.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-03T22:30:00Z",
+    "countries": [
+     "US",
+     "IN"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
     "id": "amid canada global mixed opportunities podcast pursues trade",
     "type": "arancel",
     "title": "PODCAST : Canada pursues global trade opportunities amid mixed signals from Washington",
@@ -160,22 +240,6 @@
     "countries": [
      "US",
      "CA"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "changing deal finalized india multiple policies times trade",
-    "type": "arancel",
-    "title": "India - US trade deal finalized multiple times but changing US policies delayed progress : Piyush Goyal",
-    "url": "https://newsindiatimes.com/india-us-trade-deal-finalized-multiple-times-but-changing-us-policies-delayed-progress-piyush-goyal/",
-    "domain": "newsindiatimes.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-12-03T22:30:00Z",
-    "countries": [
-     "US",
-     "IN"
     ],
     "sectors": [],
     "severity": "media"
@@ -3358,14 +3422,13 @@
   "partialErrors": [
    "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "arancel/spanish: fetch failed",
-   "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "divisa/english: fetch failed",
+   "divisa/spanish: fetch failed",
    "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/spanish: fetch failed"
+   "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
 }
