@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T22:01:13.486Z",
+ "updatedAt": "2026-12-04T23:02:33.833Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
@@ -3285,98 +3285,16 @@
      "tech"
     ],
     "severity": "baja"
-   },
-   {
-    "id": "aranceles busca cerrar colombia gobierno negociacion",
-    "type": "regulacion",
-    "title": "Aranceles de EE . UU . a Colombia : la negociación que busca cerrar el Gobierno",
-    "url": "https://www.elespectador.com/economia/gobierno-espera-eliminar-en-cuatro-meses-el-arancel-para-productos-colombianos-en-ee-uu/",
-    "domain": "elespectador.com",
-    "lang": "es",
-    "sourceCountry": "Colombia",
-    "at": "2026-11-27T22:45:00Z",
-    "countries": [
-     "CO"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "amenaza arancelaria contra donald lanza mundo otra trump",
-    "type": "geo",
-    "title": "Lanza Donald Trump otra amenaza arancelaria contra el mundo - Almomento | Noticias , información nacional e internacional",
-    "url": "https://almomento.mx/lanza-donald-trump-otra-amenaza-arancelaria-contra-el-mundo/",
-    "domain": "almomento.mx",
-    "lang": "es",
-    "sourceCountry": "Mexico",
-    "at": "2026-11-27T22:45:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "action after against forced global labour urges uyghur",
-    "type": "sancion",
-    "title": "WUC urges global action against Uyghur forced labour after US trade investigation findings",
-    "url": "http://www.iranherald.com/news/279467971/wuc-urges-global-action-against-uyghur-forced-labour-after-us-trade-investigation-findings",
-    "domain": "iranherald.com",
-    "lang": "en",
-    "sourceCountry": "Iran",
-    "at": "2026-11-27T22:45:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "disabled gulf headed iranian military oman ports ship",
-    "type": "geo",
-    "title": "US military disabled ship in the Gulf of Oman headed to Iranian ports",
-    "url": "https://www.republicanherald.com/2026/11/27/us-military-says-it-disabled-another-ship-that-tried-to-breach-naval-blockade-on-iranian-ports/",
-    "domain": "republicanherald.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-27T22:15:00Z",
-    "countries": [
-     "US",
-     "IR"
-    ],
-    "sectors": [
-     "transporte"
-    ],
-    "severity": "media"
-   },
-   {
-    "id": "after another attempt disables gulf military oman ship",
-    "type": "geo",
-    "title": "US military disables another ship in Gulf of Oman after attempt to breach Iranian ports blockade",
-    "url": "https://www.independent.co.uk/news/world/americas/usa-military-gulf-of-oman-ship-iran-blockade-b3093017.html",
-    "domain": "independent.co.uk",
-    "lang": "en",
-    "sourceCountry": "United Kingdom",
-    "at": "2026-11-27T22:15:00Z",
-    "countries": [
-     "US",
-     "IR"
-    ],
-    "sectors": [
-     "transporte"
-    ],
-    "severity": "alta"
    }
   ],
   "partialErrors": [
-   "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "logistica/english: fetch failed",
+   "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "regulacion/spanish: fetch failed",
+   "divisa/english: fetch failed",
+   "divisa/spanish: fetch failed",
    "geo/english: fetch failed",
    "geo/spanish: fetch failed"
   ]
