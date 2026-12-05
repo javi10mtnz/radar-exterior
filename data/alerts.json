@@ -1,11 +1,44 @@
 {
- "updatedAt": "2026-12-05T12:01:10.085Z",
+ "updatedAt": "2026-12-05T13:09:30.429Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
  "refresh": "Cada 15–30 minutos",
  "data": {
   "items": [
+   {
+    "id": "back bring china really tariffs trade trump wont",
+    "type": "arancel",
+    "title": "Trump China trade war : Why tariffs really wont bring back American manufacturing",
+    "url": "https://www.vox.com/podcasts/512919/trump-tariffs-furniture-manufacturing-china-america",
+    "domain": "vox.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-05T12:30:00Z",
+    "countries": [
+     "US",
+     "CN"
+    ],
+    "sectors": [
+     "industria"
+    ],
+    "severity": "media"
+   },
+   {
+    "id": "acuerdo aranceles largo negocian periodico plazo zocalo",
+    "type": "arancel",
+    "title": "Negocian aranceles con EU , sin T - MEC ; acuerdo de largo plazo – Periódico Zócalo",
+    "url": "https://www.zocalo.com.mx/negocian-aranceles-con-eu-sin-t-mec-acuerdo-de-largo-plazo/",
+    "domain": "zocalo.com.mx",
+    "lang": "es",
+    "sourceCountry": "Mexico",
+    "at": "2026-12-05T12:30:00Z",
+    "countries": [
+     "EU"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
    {
     "id": "absorb bessent manufacturers says share substantial tariffs through",
     "type": "arancel",
@@ -2854,99 +2887,15 @@
     ],
     "sectors": [],
     "severity": "baja"
-   },
-   {
-    "id": "china first logistics revenue rises sector trillion yuan",
-    "type": "logistica",
-    "title": "China logistics sector revenue rises 4 . 2 % to 12 . 3 trillion yuan in first 10 months",
-    "url": "https://www.globaltimes.cn/page/202611/1375220.shtml",
-    "domain": "globaltimes.cn",
-    "lang": "en",
-    "sourceCountry": "China",
-    "at": "2026-11-28T12:45:00Z",
-    "countries": [
-     "CN"
-    ],
-    "sectors": [
-     "transporte"
-    ],
-    "severity": "baja"
-   },
-   {
-    "id": "advisor annual bill energy highlights import india trillion",
-    "type": "logistica",
-    "title": "India ₹6 - 7 Trillion Annual Energy Import Bill : PM Advisor Highlights Vulnerability",
-    "url": "https://www.rediff.com/business/report/indias-6-7-trillion-annual-energy-import-bill-pms-advisor-highlights-vulnerability/20261128.htm",
-    "domain": "rediff.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-28T12:45:00Z",
-    "countries": [
-     "IN"
-    ],
-    "sectors": [
-     "energia"
-    ],
-    "severity": "baja"
-   },
-   {
-    "id": "deepen denmark economic explore india ties trade ways",
-    "type": "regulacion",
-    "title": "India , Denmark explore ways to deepen trade and economic ties : Piyush Goyal",
-    "url": "https://www.prokerala.com/news/articles/a1842256.html",
-    "domain": "prokerala.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-28T12:45:00Z",
-    "countries": [
-     "IN"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "acuerdo comercial controversias rumbo solventadas",
-    "type": "arancel",
-    "title": "Controversias con EU solventadas rumbo a acuerdo comercial",
-    "url": "https://www.razon.com.mx:443/mexico/2026/11/28/controversias-con-eu-solventadas-rumbo-a-acuerdo-comercial/",
-    "domain": "razon.com.mx",
-    "lang": "es",
-    "sourceCountry": "Mexico",
-    "at": "2026-11-28T12:30:00Z",
-    "countries": [
-     "EU"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "amazon billions fedex from government issues refunds tariff",
-    "type": "arancel",
-    "title": "From Amazon to FedEx , US Government Issues Billions in Tariff Refunds to Businesses",
-    "url": "https://www.theepochtimes.com/business/from-amazon-to-fedex-us-government-issues-billions-in-tariff-refunds-to-businesses-6129982",
-    "domain": "theepochtimes.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-28T12:30:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "baja"
    }
   ],
   "partialErrors": [
-   "arancel/english: fetch failed",
-   "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/spanish: fetch failed",
-   "geo/english: fetch failed",
-   "geo/spanish: fetch failed"
+   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
 }
