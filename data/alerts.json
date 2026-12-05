@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T04:11:55.719Z",
+ "updatedAt": "2026-12-05T05:15:32.520Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
@@ -39,7 +39,7 @@
    },
    {
     "id": "bilateral closer deal last mexico refuge trade",
-    "type": "arancel",
+    "type": "regulacion",
     "title": "U . S - Mexico Bilateral Trade Deal Closer - The Last Refuge",
     "url": "https://theconservativetreehouse.com/blog/2026/12/03/u-s-mexico-bilateral-trade-deal-closer/comment-page-1/",
     "domain": "theconservativetreehouse.com",
@@ -54,7 +54,7 @@
    },
    {
     "id": "carney free mark says tariff trade with wont",
-    "type": "arancel",
+    "type": "regulacion",
     "title": "Mark Carney says tariff - free trade with U . S . wont come back",
     "url": "https://www.niagarafallsreview.ca/politics/federal/mark-carney-says-tariff-free-trade-with-the-u-s-isn-t-coming-back-even-with-a-deal-in-sight/article_210bbbc2-2dad-5b4c-b9e6-3f1f51ea0fb3.html",
     "domain": "niagarafallsreview.ca",
@@ -3171,67 +3171,19 @@
      "tech"
     ],
     "severity": "baja"
-   },
-   {
-    "id": "back china other partners plans tariff trading trump",
-    "type": "arancel",
-    "title": "China and other US trading partners hit back at Trump new tariff plans",
-    "url": "https://theweekender.com/business/44460/china-and-other-us-trading-partners-hit-back-at-trumps-new-tariff-plans",
-    "domain": "theweekender.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-28T05:15:00Z",
-    "countries": [
-     "US",
-     "CN"
-    ],
-    "sectors": [],
-    "severity": "alta"
-   },
-   {
-    "id": "bill control export netherlands opposes roundup semiconductor strongly",
-    "type": "sancion",
-    "title": "Roundup : The Netherlands strongly opposes U . S . semiconductor export control bill - Xinhua",
-    "url": "https://english.news.cn/20261128/8aad794fea4641368fb0dd8e71eb1ac5/c.html",
-    "domain": "english.news.cn",
-    "lang": "en",
-    "sourceCountry": "",
-    "at": "2026-11-28T05:15:00Z",
-    "countries": [
-     "NL"
-    ],
-    "sectors": [
-     "tech"
-    ],
-    "severity": "baja"
-   },
-   {
-    "id": "aircraft brazil embraer exports proposes sugar tariffs trump",
-    "type": "arancel",
-    "title": "Trump Proposes New 10 % Tariffs on Brazil Aircraft and Sugar Exports ; Embraer Shares Slide",
-    "url": "https://www.latintimes.com/us-proposes-tariff-brazilian-aircraft-embraer-601855",
-    "domain": "latintimes.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-28T04:45:00Z",
-    "countries": [
-     "US",
-     "BR"
-    ],
-    "sectors": [
-     "alim"
-    ],
-    "severity": "media"
    }
   ],
   "partialErrors": [
-   "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "sancion/english: fetch failed",
+   "logistica/english: fetch failed",
    "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "divisa/english: fetch failed",
-   "divisa/spanish: fetch failed",
-   "geo/english: fetch failed"
+   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "geo/spanish: fetch failed"
   ]
  }
 }
