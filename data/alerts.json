@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T10:02:55.108Z",
+ "updatedAt": "2026-12-05T11:02:57.760Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
@@ -2933,114 +2933,19 @@
     ],
     "sectors": [],
     "severity": "baja"
-   },
-   {
-    "id": "bills freight hormuz impact import maritime risks strait",
-    "type": "logistica",
-    "title": "Strait of Hormuz risks may impact oil import bills , maritime freight rates : Finance Ministry",
-    "url": "https://ianslive.in/strait-of-hormuz-risks-may-impact-oil-import-bills-maritime-freight-rates-finance-ministry--20261128150848",
-    "domain": "ianslive.in",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-28T10:45:00Z",
-    "countries": [],
-    "sectors": [
-     "transporte"
-    ],
-    "severity": "baja"
-   },
-   {
-    "id": "black bulgaria explore freight kyrgyzstan ports routes",
-    "type": "arancel",
-    "title": "Kyrgyzstan , Bulgaria explore new freight routes via Black Sea ports",
-    "url": "https://www.trend.az/casia/kyrgyzstan/4251795.html",
-    "domain": "trend.az",
-    "lang": "en",
-    "sourceCountry": "Azerbaijan",
-    "at": "2026-11-28T10:45:00Z",
-    "countries": [],
-    "sectors": [
-     "transporte"
-    ],
-    "severity": "baja"
-   },
-   {
-    "id": "before energy january price should tariff your",
-    "type": "arancel",
-    "title": "Should you fix your energy tariff before January price cap ?",
-    "url": "https://www.gazetteseries.co.uk/news/26768086.fix-energy-tariff-january-price-cap/",
-    "domain": "gazetteseries.co.uk",
-    "lang": "en",
-    "sourceCountry": "United Kingdom",
-    "at": "2026-11-28T10:45:00Z",
-    "countries": [],
-    "sectors": [
-     "energia"
-    ],
-    "severity": "baja"
-   },
-   {
-    "id": "amid black european high month prices shipping wheat",
-    "type": "sancion",
-    "title": "European wheat prices hit one - month high amid Black Sea shipping disruptions",
-    "url": "https://sana.sy/en/economic/2362458/",
-    "domain": "sana.sy",
-    "lang": "en",
-    "sourceCountry": "Syria",
-    "at": "2026-11-28T10:45:00Z",
-    "countries": [
-     "EU"
-    ],
-    "sectors": [
-     "alim",
-     "transporte"
-    ],
-    "severity": "baja"
-   },
-   {
-    "id": "access china duty free sought",
-    "type": "regulacion",
-    "title": "Duty - free access to China sought",
-    "url": "https://tribune.com.pk/story/2642706/duty-free-access-to-china-sought",
-    "domain": "tribune.com.pk",
-    "lang": "en",
-    "sourceCountry": "Pakistan",
-    "at": "2026-11-28T10:30:00Z",
-    "countries": [
-     "CN"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "china others proposes tariffs trump",
-    "type": "arancel",
-    "title": "Trump proposes new tariffs on China , EU , 12 others",
-    "url": "https://www.vanguardngr.com/2026/11/trump-proposes-new-tariffs-on-china-eu-12-others/",
-    "domain": "vanguardngr.com",
-    "lang": "en",
-    "sourceCountry": "Nigeria",
-    "at": "2026-11-28T10:15:00Z",
-    "countries": [
-     "US",
-     "CN",
-     "EU"
-    ],
-    "sectors": [],
-    "severity": "alta"
    }
   ],
   "partialErrors": [
    "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "sancion/spanish: fetch failed",
+   "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "regulacion/english: fetch failed",
    "regulacion/spanish: fetch failed",
    "divisa/english: fetch failed",
    "divisa/spanish: fetch failed",
-   "geo/english: fetch failed",
-   "geo/spanish: fetch failed"
+   "geo/english: fetch failed"
   ]
  }
 }
