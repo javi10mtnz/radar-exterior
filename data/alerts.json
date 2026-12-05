@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T17:31:02.770Z",
+ "updatedAt": "2026-12-05T18:28:09.307Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
@@ -2648,97 +2648,18 @@
      "transporte"
     ],
     "severity": "alta"
-   },
-   {
-    "id": "arab dollar falls iran million near news rial",
-    "type": "geo",
-    "title": "Arab News | Iran rial falls to near 3 million to US dollar as sanctions , blockade weigh",
-    "url": "https://www.arabnews.com/middle-east/iran-rial-falls-to-near-3-million-to-us-dollar-as-sanctions-blockade-weigh-3014407",
-    "domain": "arabnews.com",
-    "lang": "en",
-    "sourceCountry": "Saudi Arabia",
-    "at": "2026-11-28T17:45:00Z",
-    "countries": [
-     "US",
-     "IR"
-    ],
-    "sectors": [],
-    "severity": "alta"
-   },
-   {
-    "id": "blockade disables iranian merchant military ports ship trying",
-    "type": "geo",
-    "title": "US military disables merchant ship trying to run blockade of Iranian ports",
-    "url": "https://www.kztv10.com/us-news/iran-war/us-military-disables-merchant-ship-trying-to-run-blockade-of-iranian-ports",
-    "domain": "kztv10.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-28T17:45:00Z",
-    "countries": [
-     "US",
-     "IR"
-    ],
-    "sectors": [
-     "transporte"
-    ],
-    "severity": "alta"
-   },
-   {
-    "id": "blockade dollar falls iran million near rial sanctions",
-    "type": "sancion",
-    "title": "Iran Rial Falls to Near 3 Million to US Dollar as Sanctions , Blockade Weigh",
-    "url": "https://english.aawsat.com/world/5346669-iran-rial-falls-near-3-million-us-dollar-sanctions-blockade-weigh",
-    "domain": "english.aawsat.com",
-    "lang": "en",
-    "sourceCountry": "Syria",
-    "at": "2026-11-28T17:45:00Z",
-    "countries": [
-     "US",
-     "IR"
-    ],
-    "sectors": [],
-    "severity": "alta"
-   },
-   {
-    "id": "important investors issues pomerantz reminder skechers states united",
-    "type": "arancel",
-    "title": "Pomerantz LLP Issues Important Reminder to Investors in Skechers united states A ., ...",
-    "url": "https://www.pr-inside.com/pomerantz-llp-issues-important-reminder-to-investors-in-skechers-u-s-a-r5248432.htm",
-    "domain": "pr-inside.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-28T17:45:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "billionaires doubles down tariffs tech trump",
-    "type": "arancel",
-    "title": "Trump doubles down on tariffs and tech billionaires",
-    "url": "https://www.wokv.com/news/business/voters-delivered/3OKYANYGZY7LFIYR6WHVNOH6FQ/",
-    "domain": "wokv.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-28T17:45:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [
-     "tech"
-    ],
-    "severity": "baja"
    }
   ],
   "partialErrors": [
+   "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/english: fetch failed",
+   "divisa/spanish: fetch failed",
    "geo/spanish: fetch failed"
   ]
  }
