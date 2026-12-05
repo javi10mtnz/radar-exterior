@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T02:49:04.705Z",
+ "updatedAt": "2026-12-05T04:11:55.719Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
@@ -38,21 +38,6 @@
     "severity": "alta"
    },
    {
-    "id": "equilibrio llegar para pidio politica sentido uruguay voluntad",
-    "type": "regulacion",
-    "title": "Uruguay pidió voluntad política y sentido de equilibrio para llegar a una solución sobre las cuotas del acuerdo Mercosur - UE | la diaria",
-    "url": "https://ladiaria.com.uy/politica/articulo/2026/12/uruguay-pidio-voluntad-politica-y-sentido-de-equilibrio-para-llegar-a-una-solucion-sobre-las-cuotas-del-acuerdo-mercosur-ue/",
-    "domain": "ladiaria.com.uy",
-    "lang": "es",
-    "sourceCountry": "Uruguay",
-    "at": "2026-12-04T06:15:00Z",
-    "countries": [
-     "EU"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
     "id": "bilateral closer deal last mexico refuge trade",
     "type": "arancel",
     "title": "U . S - Mexico Bilateral Trade Deal Closer - The Last Refuge",
@@ -83,24 +68,23 @@
     "severity": "baja"
    },
    {
-    "id": "avila comercio controles diario eliminaran noticias reino unido",
+    "id": "equilibrio llegar para pidio politica sentido uruguay voluntad",
     "type": "regulacion",
-    "title": "UE y Reino Unido eliminarán controles en el comercio | Noticias Diario de Ávila",
-    "url": "https://www.diariodeavila.es/noticia/z82af6a1c-4c5a-4566-b5f04a73f589bfd8/202612/ue-y-reino-unido-eliminaran-controles-en-el-comercio",
-    "domain": "diariodeavila.es",
+    "title": "Uruguay pidió voluntad política y sentido de equilibrio para llegar a una solución sobre las cuotas del acuerdo Mercosur - UE | la diaria",
+    "url": "https://ladiaria.com.uy/politica/articulo/2026/12/uruguay-pidio-voluntad-politica-y-sentido-de-equilibrio-para-llegar-a-una-solucion-sobre-las-cuotas-del-acuerdo-mercosur-ue/",
+    "domain": "ladiaria.com.uy",
     "lang": "es",
-    "sourceCountry": "Spain",
-    "at": "2026-12-04T04:30:00Z",
+    "sourceCountry": "Uruguay",
+    "at": "2026-12-04T06:15:00Z",
     "countries": [
-     "GB",
      "EU"
     ],
     "sectors": [],
-    "severity": "media"
+    "severity": "baja"
    },
    {
     "id": "acuerdo comercial confia eeuu lograr mexico pronto",
-    "type": "regulacion",
+    "type": "arancel",
     "title": "México confía en lograr pronto un acuerdo comercial con EEUU",
     "url": "https://www.telemundohouston.com/noticias/mexico/mexico-optimista-acuerdo-comercial-eeuu/2593662/",
     "domain": "telemundohouston.com",
@@ -110,22 +94,6 @@
     "countries": [
      "US",
      "MX"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "comercio controles eliminaran noticias reino toledo tribuna unido",
-    "type": "regulacion",
-    "title": "UE y Reino Unido eliminarán controles en el comercio | Noticias La Tribuna de Toledo",
-    "url": "https://www.latribunadetoledo.es/noticia/z82af6a1c-4c5a-4566-b5f04a73f589bfd8/202612/ue-y-reino-unido-eliminaran-controles-en-el-comercio",
-    "domain": "latribunadetoledo.es",
-    "lang": "es",
-    "sourceCountry": "Spain",
-    "at": "2026-12-04T04:30:00Z",
-    "countries": [
-     "GB",
-     "EU"
     ],
     "sectors": [],
     "severity": "media"
@@ -146,6 +114,38 @@
      "tech"
     ],
     "severity": "baja"
+   },
+   {
+    "id": "avila comercio controles diario eliminaran noticias reino unido",
+    "type": "regulacion",
+    "title": "UE y Reino Unido eliminarán controles en el comercio | Noticias Diario de Ávila",
+    "url": "https://www.diariodeavila.es/noticia/z82af6a1c-4c5a-4566-b5f04a73f589bfd8/202612/ue-y-reino-unido-eliminaran-controles-en-el-comercio",
+    "domain": "diariodeavila.es",
+    "lang": "es",
+    "sourceCountry": "Spain",
+    "at": "2026-12-04T04:30:00Z",
+    "countries": [
+     "GB",
+     "EU"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "comercio controles eliminaran noticias reino toledo tribuna unido",
+    "type": "regulacion",
+    "title": "UE y Reino Unido eliminarán controles en el comercio | Noticias La Tribuna de Toledo",
+    "url": "https://www.latribunadetoledo.es/noticia/z82af6a1c-4c5a-4566-b5f04a73f589bfd8/202612/ue-y-reino-unido-eliminaran-controles-en-el-comercio",
+    "domain": "latribunadetoledo.es",
+    "lang": "es",
+    "sourceCountry": "Spain",
+    "at": "2026-12-04T04:30:00Z",
+    "countries": [
+     "GB",
+     "EU"
+    ],
+    "sectors": [],
+    "severity": "media"
    },
    {
     "id": "acuerdo alcanzar carney comercial fijar para plazos rechaza",
@@ -3222,35 +3222,16 @@
      "alim"
     ],
     "severity": "media"
-   },
-   {
-    "id": "face india nations proposes steepest tariffs trump vietnam",
-    "type": "arancel",
-    "title": "Trump Proposes New Tariffs on 14 Nations : Vietnam and India Face the Steepest Rates",
-    "url": "https://www.latintimes.com/trump-proposes-new-tariffs-14-nations-vietnam-india-face-steepest-rates-601879",
-    "domain": "latintimes.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-28T04:45:00Z",
-    "countries": [
-     "US",
-     "IN"
-    ],
-    "sectors": [],
-    "severity": "alta"
    }
   ],
   "partialErrors": [
-   "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "logistica/english: fetch failed",
-   "logistica/spanish: fetch failed",
-   "regulacion/english: fetch failed",
-   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
+   "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "divisa/english: fetch failed",
+   "divisa/spanish: fetch failed",
+   "geo/english: fetch failed"
   ]
  }
 }
