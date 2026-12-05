@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T01:30:42.827Z",
+ "updatedAt": "2026-12-05T02:49:04.705Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
@@ -38,6 +38,21 @@
     "severity": "alta"
    },
    {
+    "id": "equilibrio llegar para pidio politica sentido uruguay voluntad",
+    "type": "regulacion",
+    "title": "Uruguay pidió voluntad política y sentido de equilibrio para llegar a una solución sobre las cuotas del acuerdo Mercosur - UE | la diaria",
+    "url": "https://ladiaria.com.uy/politica/articulo/2026/12/uruguay-pidio-voluntad-politica-y-sentido-de-equilibrio-para-llegar-a-una-solucion-sobre-las-cuotas-del-acuerdo-mercosur-ue/",
+    "domain": "ladiaria.com.uy",
+    "lang": "es",
+    "sourceCountry": "Uruguay",
+    "at": "2026-12-04T06:15:00Z",
+    "countries": [
+     "EU"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
     "id": "bilateral closer deal last mexico refuge trade",
     "type": "arancel",
     "title": "U . S - Mexico Bilateral Trade Deal Closer - The Last Refuge",
@@ -64,38 +79,6 @@
     "countries": [],
     "sectors": [
      "alim"
-    ],
-    "severity": "baja"
-   },
-   {
-    "id": "equilibrio llegar para pidio politica sentido uruguay voluntad",
-    "type": "regulacion",
-    "title": "Uruguay pidió voluntad política y sentido de equilibrio para llegar a una solución sobre las cuotas del acuerdo Mercosur - UE | la diaria",
-    "url": "https://ladiaria.com.uy/politica/articulo/2026/12/uruguay-pidio-voluntad-politica-y-sentido-de-equilibrio-para-llegar-a-una-solucion-sobre-las-cuotas-del-acuerdo-mercosur-ue/",
-    "domain": "ladiaria.com.uy",
-    "lang": "es",
-    "sourceCountry": "Uruguay",
-    "at": "2026-12-04T06:15:00Z",
-    "countries": [
-     "EU"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "current exports fiscal india piyush targets trillion year",
-    "type": "regulacion",
-    "title": "India targets $1 trillion in exports in current fiscal year : Piyush Goyal at Global Technology Summit",
-    "url": "https://www.thehindubusinessline.com/economy/india-targets-1-trillion-in-exports-in-current-fiscal-year-piyush-goyal-at-global-technology-summit/article71775700.ece",
-    "domain": "thehindubusinessline.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-12-04T04:30:00Z",
-    "countries": [
-     "IN"
-    ],
-    "sectors": [
-     "tech"
     ],
     "severity": "baja"
    },
@@ -148,19 +131,21 @@
     "severity": "media"
    },
    {
-    "id": "chinese deal lawmakers reach vehicle",
-    "type": "arancel",
-    "title": "Lawmakers reach deal on Chinese vehicle ban",
-    "url": "https://www.spokesman.com/stories/2026/dec/03/lawmakers-reach-deal-on-chinese-vehicle-ban/",
-    "domain": "spokesman.com",
+    "id": "current exports fiscal india piyush targets trillion year",
+    "type": "regulacion",
+    "title": "India targets $1 trillion in exports in current fiscal year : Piyush Goyal at Global Technology Summit",
+    "url": "https://www.thehindubusinessline.com/economy/india-targets-1-trillion-in-exports-in-current-fiscal-year-piyush-goyal-at-global-technology-summit/article71775700.ece",
+    "domain": "thehindubusinessline.com",
     "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-12-04T03:30:00Z",
+    "sourceCountry": "India",
+    "at": "2026-12-04T04:30:00Z",
     "countries": [
-     "CN"
+     "IN"
     ],
-    "sectors": [],
-    "severity": "media"
+    "sectors": [
+     "tech"
+    ],
+    "severity": "baja"
    },
    {
     "id": "acuerdo alcanzar carney comercial fijar para plazos rechaza",
@@ -176,6 +161,21 @@
      "alim"
     ],
     "severity": "baja"
+   },
+   {
+    "id": "chinese deal lawmakers reach vehicle",
+    "type": "arancel",
+    "title": "Lawmakers reach deal on Chinese vehicle ban",
+    "url": "https://www.spokesman.com/stories/2026/dec/03/lawmakers-reach-deal-on-chinese-vehicle-ban/",
+    "domain": "spokesman.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-04T03:30:00Z",
+    "countries": [
+     "CN"
+    ],
+    "sectors": [],
+    "severity": "media"
    },
    {
     "id": "carney ford goals goldberg scoring trade",
@@ -3238,64 +3238,19 @@
     ],
     "sectors": [],
     "severity": "alta"
-   },
-   {
-    "id": "contribution hellenic membership news shillings shipping worldwide your",
-    "type": "divisa",
-    "title": "Your membership contribution is £5 and 5 shillings … | Hellenic Shipping News Worldwide",
-    "url": "https://www.hellenicshippingnews.com/your-membership-contribution-is-5-and-5-shillings/",
-    "domain": "hellenicshippingnews.com",
-    "lang": "en",
-    "sourceCountry": "China",
-    "at": "2026-11-28T02:30:00Z",
-    "countries": [],
-    "sectors": [
-     "transporte"
-    ],
-    "severity": "baja"
-   },
-   {
-    "id": "accused antisemitic attacks iran linked melbourne orchestrating sydney",
-    "type": "sancion",
-    "title": "Men accused of orchestrating Iran - linked antisemitic attacks in Sydney and Melbourne named and sanctioned",
-    "url": "https://www.aol.co.uk/articles/men-accused-orchestrating-iran-linked-015617000.html",
-    "domain": "aol.co.uk",
-    "lang": "en",
-    "sourceCountry": "United Kingdom",
-    "at": "2026-11-28T02:30:00Z",
-    "countries": [
-     "IR"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "chinese conspiracy giant guilty huawei steal tech trade",
-    "type": "sancion",
-    "title": "Chinese tech giant Huawei is guilty of conspiracy to steal trade secrets , U . S . jury finds",
-    "url": "https://www.niagarafallsreview.ca/thestar/business/us-jury-find-chinese-tech-giant-huawei-guilty-of-10-counts-including-conspiracy-to-steal-trade-secrets-and-bank-fraud/article_084d77b4-5d89-5b2d-ab70-42b75008100f.html",
-    "domain": "niagarafallsreview.ca",
-    "lang": "en",
-    "sourceCountry": "Canada",
-    "at": "2026-11-28T01:45:00Z",
-    "countries": [
-     "CN"
-    ],
-    "sectors": [
-     "tech"
-    ],
-    "severity": "baja"
    }
   ],
   "partialErrors": [
    "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "arancel/spanish: fetch failed",
+   "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "logistica/english: fetch failed",
+   "logistica/spanish: fetch failed",
+   "regulacion/english: fetch failed",
+   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/spanish: fetch failed"
+   "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
 }
