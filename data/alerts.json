@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T19:39:50.508Z",
+ "updatedAt": "2026-12-05T20:32:43.837Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
@@ -2492,92 +2492,19 @@
     ],
     "sectors": [],
     "severity": "media"
-   },
-   {
-    "id": "aranceles eeuu noticias rechazan socios ultimas",
-    "type": "arancel",
-    "title": "Socios de EEUU rechazan aranceles - Últimas Noticias",
-    "url": "https://ultimasnoticias.com.ve/mundo/socios-de-eeuu-rechazan-aranceles/",
-    "domain": "ultimasnoticias.com.ve",
-    "lang": "es",
-    "sourceCountry": "Venezuela",
-    "at": "2026-11-28T20:30:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "coercion economic limits policy trade washington",
-    "type": "regulacion",
-    "title": "Washington trade policy and the limits of economic coercion",
-    "url": "https://dailypioneer.com/opinion/washingtons-trade-policy-and-the-limits-of-economic-coercion",
-    "domain": "dailypioneer.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-28T20:30:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "iran iran strikes tanker trade",
-    "type": "geo",
-    "title": "Iran War Day 274 : U . S ., Iran Trade Tanker Strikes",
-    "url": "https://www.theamericanconservative.com/iran-war-day-274-u-s-iran-trade-tanker-strikes/",
-    "domain": "theamericanconservative.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-28T20:30:00Z",
-    "countries": [
-     "IR"
-    ],
-    "sectors": [
-     "transporte"
-    ],
-    "severity": "media"
-   },
-   {
-    "id": "costa llega mexico prohibicion relatora rica tras visita",
-    "type": "regulacion",
-    "title": "Relatora de la ONU llega a México tras prohibición de visita a Costa Rica",
-    "url": "https://www.eleconomista.com.mx/internacionales/relatora-onu-llega-mexico-prohibicion-visita-costa-rica-20261128-846317.html",
-    "domain": "eleconomista.com.mx",
-    "lang": "es",
-    "sourceCountry": "Mexico",
-    "at": "2026-11-28T19:45:00Z",
-    "countries": [
-     "MX"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "cinco empresas explotacion iniciamos procesos quirno sancionatorios siguen",
-    "type": "sancion",
-    "title": "Quirno : Iniciamos cinco procesos sancionatorios a empresas que siguen la explotación ilegal de petróleo en Malvinas",
-    "url": "https://www.perfil.com/politica/quirno-iniciamos-cinco-procesos-sancionatorios-ante-nuevas-empresas-que-siguen-con-mecanismos-ilegales-para-explotar-petroleo-en-malvinas-apWbw4O2Ybv3",
-    "domain": "perfil.com",
-    "lang": "es",
-    "sourceCountry": "Argentina",
-    "at": "2026-11-28T19:45:00Z",
-    "countries": [],
-    "sectors": [
-     "energia"
-    ],
-    "severity": "media"
    }
   ],
   "partialErrors": [
    "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "regulacion/spanish: fetch failed",
+   "divisa/english: fetch failed",
+   "divisa/spanish: fetch failed",
+   "geo/english: fetch failed",
    "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
