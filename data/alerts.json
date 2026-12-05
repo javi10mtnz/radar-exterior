@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T13:09:30.429Z",
+ "updatedAt": "2026-12-05T14:18:28.701Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
@@ -2857,45 +2857,17 @@
     ],
     "sectors": [],
     "severity": "media"
-   },
-   {
-    "id": "actividad baja comercio encarnacion enfrenta falta jornadas tiempo",
-    "type": "divisa",
-    "title": "El comercio en Encarnación enfrenta jornadas de baja actividad por el mal tiempo y la falta de compradores argentinos",
-    "url": "https://misionesonline.net/2026/11/28/comercio-en-encarnacion/",
-    "domain": "misionesonline.net",
-    "lang": "es",
-    "sourceCountry": "Argentina",
-    "at": "2026-11-28T14:15:00Z",
-    "countries": [
-     "AR"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "biggest economist labels loser president shreds trade trump",
-    "type": "arancel",
-    "title": "Economist labels Trump the biggest loser of any president as he shreds key trade policy",
-    "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-economy-loser-trade-tariffs-peter-schiff-b3093030.html",
-    "domain": "independent.co.uk",
-    "lang": "en",
-    "sourceCountry": "United Kingdom",
-    "at": "2026-11-28T14:15:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "baja"
    }
   ],
   "partialErrors": [
    "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "logistica/spanish: fetch failed",
+   "regulacion/english: fetch failed",
+   "regulacion/spanish: fetch failed",
    "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
+   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
 }
