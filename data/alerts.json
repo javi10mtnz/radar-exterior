@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T15:25:37.452Z",
+ "updatedAt": "2026-12-05T16:31:25.795Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
@@ -2761,100 +2761,17 @@
      "alim"
     ],
     "severity": "baja"
-   },
-   {
-    "id": "accelerate airlangga deal indonesia says tariffs trade",
-    "type": "regulacion",
-    "title": "US tariffs accelerate Indonesia - EU trade deal , Airlangga says",
-    "url": "https://en.antaranews.com/news/446119/us-tariffs-accelerate-indonesia-eu-trade-deal-airlangga-says",
-    "domain": "en.antaranews.com",
-    "lang": "en",
-    "sourceCountry": "Indonesia",
-    "at": "2026-11-28T15:45:00Z",
-    "countries": [
-     "US",
-     "EU"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "chemical combat exports myanmar pollution river thailand",
-    "type": "regulacion",
-    "title": "Thailand to Ban Chemical Exports to Myanmar to Combat River Pollution",
-    "url": "https://dailypioneer.com/world/thailand-to-ban-chemical-exports-to-myanmar-over-toxic-river-pollution",
-    "domain": "dailypioneer.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-28T15:30:00Z",
-    "countries": [],
-    "sectors": [
-     "industria"
-    ],
-    "severity": "media"
-   },
-   {
-    "id": "access expands global india targets trade trillion trillion",
-    "type": "regulacion",
-    "title": "India Expands Global Trade Access to $70 Trillion , Targets $85 Trillion in 18 Months - visionmp . com vision mp - Vision MP – MP Breaking News , Madhya Pradesh News , Live Updates",
-    "url": "https://visionmp.com/national/india-expands-global-trade/",
-    "domain": "visionmp.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-28T15:30:00Z",
-    "countries": [
-     "IN"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "against cooperating iran iraq naval trump warns with",
-    "type": "geo",
-    "title": "Iran warns Iraq against cooperating with Trump as US naval blockade hurts oil exports",
-    "url": "https://nypost.com/2026/11/28/world-news/iran-warns-iraq-against-cooperating-with-trump-as-us-naval-blockade-hurts-oil-exports/",
-    "domain": "nypost.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-28T15:30:00Z",
-    "countries": [
-     "US",
-     "IR"
-    ],
-    "sectors": [
-     "energia"
-    ],
-    "severity": "alta"
-   },
-   {
-    "id": "china chips controls export finds insidious nvidia workarounds",
-    "type": "sancion",
-    "title": "China finds insidious workarounds to export controls on Nvidia chips",
-    "url": "https://nypost.com/2026/11/28/opinion/china-finds-insidious-workarounds-to-export-controls-on-nvidia-chips/",
-    "domain": "nypost.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-28T15:30:00Z",
-    "countries": [
-     "CN"
-    ],
-    "sectors": [
-     "tech"
-    ],
-    "severity": "baja"
    }
   ],
   "partialErrors": [
    "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "sancion/spanish: fetch failed",
    "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/english: fetch failed",
-   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
+   "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "divisa/spanish: fetch failed",
+   "geo/english: fetch failed",
+   "geo/spanish: fetch failed"
   ]
  }
 }
