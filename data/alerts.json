@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T18:28:09.307Z",
+ "updatedAt": "2026-12-05T19:39:50.508Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
@@ -2569,98 +2569,16 @@
      "energia"
     ],
     "severity": "media"
-   },
-   {
-    "id": "challenge democrats giving opening republicans rethink tariffs trump",
-    "type": "regulacion",
-    "title": "Republicans rethink tariffs , giving Democrats an opening to challenge Trump",
-    "url": "https://www.eldoradonews.com/news/2026/nov/27/republicans-rethink-tariffs-giving-democrats-an/",
-    "domain": "eldoradonews.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-28T19:30:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "arbitral bound finality govt india plans time trade",
-    "type": "regulacion",
-    "title": "$136 . 5 - Bn India - EU Trade : Govt Plans Time - Bound Finality For Arbitral Awards",
-    "url": "https://www.deccanchronicle.com/nation/in-other-news/1365-bn-india-eu-trade-govt-plans-time-bound-finality-for-arbitral-awards-2008935",
-    "domain": "deccanchronicle.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-28T19:00:00Z",
-    "countries": [
-     "IN",
-     "EU"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "bilateral canada modi puts talks ties trade visit",
-    "type": "regulacion",
-    "title": "PM Modi Canada visit puts bilateral ties , trade talks in focus",
-    "url": "https://ianslive.in/pm-modis-canada-visit-puts-bilateral-ties-trade-talks-in-focus--20261128214202",
-    "domain": "ianslive.in",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-28T18:30:00Z",
-    "countries": [
-     "CA"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "colombia deja dolar semana volatil",
-    "type": "arancel",
-    "title": "Dólar en Colombia : la semana más volátil del año deja la TRM en $3 . 498 , 46",
-    "url": "https://www.portafolio.co/economia/dolar-en-colombia-la-semana-mas-volatil-del-ano-deja-la-trm-en-3-630-507302",
-    "domain": "portafolio.co",
-    "lang": "es",
-    "sourceCountry": "Colombia",
-    "at": "2026-11-28T18:30:00Z",
-    "countries": [
-     "CO"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "blockade iran port ship targets violating",
-    "type": "geo",
-    "title": "US targets ship for violating Iran port blockade",
-    "url": "https://economictimes.indiatimes.com/news/international/world-news/us-targets-ship-for-violating-iran-port-blockade/articleshow/136252649.cms",
-    "domain": "economictimes.indiatimes.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-28T18:30:00Z",
-    "countries": [
-     "US",
-     "IR"
-    ],
-    "sectors": [
-     "transporte"
-    ],
-    "severity": "alta"
    }
   ],
   "partialErrors": [
+   "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/spanish: fetch failed",
-   "geo/spanish: fetch failed"
+   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
 }
