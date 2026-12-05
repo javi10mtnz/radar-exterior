@@ -1,34 +1,34 @@
 {
  "fx": {
   "ok": true,
-  "updatedAt": "2026-12-05T08:54:44.312Z",
-  "ms": 518
+  "updatedAt": "2026-12-05T09:57:24.984Z",
+  "ms": 111
  },
  "chokepoints": {
   "ok": true,
-  "updatedAt": "2026-12-05T08:54:46.196Z",
-  "ms": 1883
+  "updatedAt": "2026-12-05T09:57:27.298Z",
+  "ms": 2312
  },
  "electricity": {
   "ok": true,
-  "updatedAt": "2026-12-05T08:54:47.934Z",
-  "ms": 1738
+  "updatedAt": "2026-12-05T09:57:29.095Z",
+  "ms": 1796
  },
  "alerts": {
   "ok": true,
-  "updatedAt": "2026-12-05T09:00:06.760Z",
-  "ms": 318826,
-  "warnings": 7
+  "updatedAt": "2026-12-05T10:02:55.108Z",
+  "ms": 326015,
+  "warnings": 10
  },
  "tenders": {
   "ok": true,
-  "updatedAt": "2026-12-05T09:00:17.246Z",
-  "ms": 10486
+  "updatedAt": "2026-12-05T10:03:05.112Z",
+  "ms": 10003
  },
  "commodities": {
   "ok": false,
   "skipped": true,
   "error": "SKIP: falta FRED_API_KEY (opcional)",
-  "failedAt": "2026-12-05T09:00:17.248Z"
+  "failedAt": "2026-12-05T10:03:05.114Z"
  }
 }
