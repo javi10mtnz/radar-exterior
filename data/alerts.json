@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T08:36:49.154Z",
+ "updatedAt": "2026-12-06T09:35:00.674Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
@@ -38,6 +38,21 @@
     "severity": "media"
    },
    {
+    "id": "acuerdo aranceles largo negocian periodico plazo zocalo",
+    "type": "arancel",
+    "title": "Negocian aranceles con EU , sin T - MEC ; acuerdo de largo plazo – Periódico Zócalo",
+    "url": "https://www.zocalo.com.mx/negocian-aranceles-con-eu-sin-t-mec-acuerdo-de-largo-plazo/",
+    "domain": "zocalo.com.mx",
+    "lang": "es",
+    "sourceCountry": "Mexico",
+    "at": "2026-12-05T12:30:00Z",
+    "countries": [
+     "EU"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
     "id": "back bring china really tariffs trade trump wont",
     "type": "arancel",
     "title": "Trump China trade war : Why tariffs really wont bring back American manufacturing",
@@ -54,21 +69,6 @@
      "industria"
     ],
     "severity": "media"
-   },
-   {
-    "id": "acuerdo aranceles largo negocian periodico plazo zocalo",
-    "type": "arancel",
-    "title": "Negocian aranceles con EU , sin T - MEC ; acuerdo de largo plazo – Periódico Zócalo",
-    "url": "https://www.zocalo.com.mx/negocian-aranceles-con-eu-sin-t-mec-acuerdo-de-largo-plazo/",
-    "domain": "zocalo.com.mx",
-    "lang": "es",
-    "sourceCountry": "Mexico",
-    "at": "2026-12-05T12:30:00Z",
-    "countries": [
-     "EU"
-    ],
-    "sectors": [],
-    "severity": "baja"
    },
    {
     "id": "absorb bessent manufacturers says share substantial tariffs through",
@@ -2226,53 +2226,17 @@
      "energia"
     ],
     "severity": "baja"
-   },
-   {
-    "id": "crashes currency dollar historic iranian million surges towards",
-    "type": "divisa",
-    "title": "Iranian Currency crashes to Historic Low as US Dollar surges towards 3 Million Rials",
-    "url": "https://en.dailypakistan.com.pk/29-Nov-2026/iranian-currency-crashes-to-historic-low-as-us-dollar-surges-towards-3-million-rials",
-    "domain": "en.dailypakistan.com.pk",
-    "lang": "en",
-    "sourceCountry": "Pakistan",
-    "at": "2026-11-29T09:30:00Z",
-    "countries": [
-     "US",
-     "IR"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "billion capital exports farm food newspaper",
-    "type": "arancel",
-    "title": "EU food , farm exports hit €1 billion | Capital Newspaper",
-    "url": "https://capitalethiopia.com/2026/11/29/eu-food-farm-exports-hit-e1-billion/",
-    "domain": "capitalethiopia.com",
-    "lang": "en",
-    "sourceCountry": "Ethiopia",
-    "at": "2026-11-29T09:30:00Z",
-    "countries": [
-     "EU"
-    ],
-    "sectors": [
-     "alim"
-    ],
-    "severity": "baja"
    }
   ],
   "partialErrors": [
-   "arancel/english: fetch failed",
-   "arancel/spanish: fetch failed",
-   "sancion/english: fetch failed",
-   "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "sancion/spanish: fetch failed",
+   "logistica/english: fetch failed",
+   "regulacion/english: fetch failed",
    "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/english: fetch failed",
+   "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
+   "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
 }
