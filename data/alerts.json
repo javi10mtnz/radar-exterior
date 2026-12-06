@@ -1,26 +1,11 @@
 {
- "updatedAt": "2026-12-06T11:32:42.914Z",
+ "updatedAt": "2026-12-06T12:33:14.961Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
  "refresh": "Cada 15–30 minutos",
  "data": {
   "items": [
-   {
-    "id": "admits foreign hurting iran minister sanctions standoff tehran",
-    "type": "sancion",
-    "title": "IRAN STANDOFF : Foreign Minister Admits U . S . Sanctions Are Hurting Tehran , Warns Renewed War Could Erupt At Any Moment",
-    "url": "https://www.theyeshivaworld.com/news/israel-news/2632604/iran-standoff-foreign-minister-admits-u-s-sanctions-are-hurting-tehran-warns-renewed-war-could-erupt-at-any-moment.html",
-    "domain": "theyeshivaworld.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-12-05T21:30:00Z",
-    "countries": [
-     "IR"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
    {
     "id": "amid defends invokes iran political reagan tariffs trump",
     "type": "arancel",
@@ -38,19 +23,19 @@
     "severity": "media"
    },
    {
-    "id": "acuerdo aranceles largo negocian periodico plazo zocalo",
-    "type": "arancel",
-    "title": "Negocian aranceles con EU , sin T - MEC ; acuerdo de largo plazo – Periódico Zócalo",
-    "url": "https://www.zocalo.com.mx/negocian-aranceles-con-eu-sin-t-mec-acuerdo-de-largo-plazo/",
-    "domain": "zocalo.com.mx",
-    "lang": "es",
-    "sourceCountry": "Mexico",
-    "at": "2026-12-05T12:30:00Z",
+    "id": "admits foreign hurting iran minister sanctions standoff tehran",
+    "type": "sancion",
+    "title": "IRAN STANDOFF : Foreign Minister Admits U . S . Sanctions Are Hurting Tehran , Warns Renewed War Could Erupt At Any Moment",
+    "url": "https://www.theyeshivaworld.com/news/israel-news/2632604/iran-standoff-foreign-minister-admits-u-s-sanctions-are-hurting-tehran-warns-renewed-war-could-erupt-at-any-moment.html",
+    "domain": "theyeshivaworld.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-05T21:30:00Z",
     "countries": [
-     "EU"
+     "IR"
     ],
     "sectors": [],
-    "severity": "baja"
+    "severity": "media"
    },
    {
     "id": "back bring china really tariffs trade trump wont",
@@ -69,6 +54,21 @@
      "industria"
     ],
     "severity": "media"
+   },
+   {
+    "id": "acuerdo aranceles largo negocian periodico plazo zocalo",
+    "type": "arancel",
+    "title": "Negocian aranceles con EU , sin T - MEC ; acuerdo de largo plazo – Periódico Zócalo",
+    "url": "https://www.zocalo.com.mx/negocian-aranceles-con-eu-sin-t-mec-acuerdo-de-largo-plazo/",
+    "domain": "zocalo.com.mx",
+    "lang": "es",
+    "sourceCountry": "Mexico",
+    "at": "2026-12-05T12:30:00Z",
+    "countries": [
+     "EU"
+    ],
+    "sectors": [],
+    "severity": "baja"
    },
    {
     "id": "absorb bessent manufacturers says share substantial tariffs through",
@@ -2096,80 +2096,17 @@
     ],
     "sectors": [],
     "severity": "baja"
-   },
-   {
-    "id": "despite exporters gtri hurt indian regulations regulations small",
-    "type": "regulacion",
-    "title": "EU regulations : Web of EU regulations to hurt small Indian exporters despite FTA : GTRI",
-    "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/web-of-eu-regulations-to-hurt-small-indian-exporters-despite-fta-gtri/articleshow/136265368.cms",
-    "domain": "economictimes.indiatimes.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-29T12:30:00Z",
-    "countries": [
-     "IN",
-     "EU"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "corridor east economic europe india india middle proposed",
-    "type": "regulacion",
-    "title": "India - Middle East - Europe Economic Corridor : Why the proposed India - West Asia - Europe trade route remains difficult to realise",
-    "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/why-the-proposed-india-west-asia-europe-trade-route-remains-difficult-to-realise/articleshow/136265824.cms",
-    "domain": "economictimes.indiatimes.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-29T12:30:00Z",
-    "countries": [
-     "IN"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "claim import india misleading parts rivals same says",
-    "type": "arancel",
-    "title": "India says VWs claim rivals import car parts the same way is misleading",
-    "url": "https://www.livemint.com/companies/india-says-vws-claim-rivals-import-car-parts-the-same-way-is-misleading-11795936865271.html",
-    "domain": "livemint.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-29T12:30:00Z",
-    "countries": [
-     "IN"
-    ],
-    "sectors": [
-     "industria"
-    ],
-    "severity": "baja"
-   },
-   {
-    "id": "abarata devaluacion doble efecto encarece exportaciones real turismo",
-    "type": "divisa",
-    "title": "Doble efecto : la devaluación del real encarece las exportaciones y abarata el turismo en Brasil",
-    "url": "http://www.eldia.com/politica-y-economia/doble-efecto-la-devaluacion-del-real-encarece-las-exportaciones-y-abarata-el-turismo-en-brasil-politica-y-economia_1795928575",
-    "domain": "eldia.com",
-    "lang": "es",
-    "sourceCountry": "Argentina",
-    "at": "2026-11-29T12:15:00Z",
-    "countries": [
-     "BR"
-    ],
-    "sectors": [],
-    "severity": "baja"
    }
   ],
   "partialErrors": [
-   "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "regulacion/english: fetch failed",
    "regulacion/spanish: fetch failed",
    "divisa/english: fetch failed",
    "divisa/spanish: fetch failed",
-   "geo/english: fetch failed",
+   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
