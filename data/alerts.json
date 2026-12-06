@@ -1,11 +1,42 @@
 {
- "updatedAt": "2026-12-06T15:56:17.462Z",
+ "updatedAt": "2026-12-06T16:56:14.750Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
  "refresh": "Cada 15–30 minutos",
  "data": {
   "items": [
+   {
+    "id": "donald economy failing president statistically stock tariffs trump",
+    "type": "arancel",
+    "title": "Statistically , President Donald Trump Tariffs Are Failing the U . S . Economy and Stock Market",
+    "url": "https://www.fool.com/investing/2026/12/06/statistically-president-donald-trump-tariffs-are-failing-the-us-economy-and-stock-market/",
+    "domain": "fool.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-06T16:00:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "armenia capitol draw hill iran scrutiny ties with",
+    "type": "sancion",
+    "title": "Armenia ties with Iran draw scrutiny on Capitol Hill amid US sanctions push",
+    "url": "http://www.jpost.com/middle-east/iran-news/article-917289",
+    "domain": "jpost.com",
+    "lang": "en",
+    "sourceCountry": "Israel",
+    "at": "2026-12-06T16:00:00Z",
+    "countries": [
+     "US",
+     "IR"
+    ],
+    "sectors": [],
+    "severity": "alta"
+   },
    {
     "id": "amid defends invokes iran political reagan tariffs trump",
     "type": "arancel",
@@ -1888,73 +1919,10 @@
     ],
     "sectors": [],
     "severity": "media"
-   },
-   {
-    "id": "2027 ampliar autos hasta importacion mexico tras usados",
-    "type": "arancel",
-    "title": "Tras ampliar importación de autos usados hasta 2027 , México conserva aranceles de 1 % y 10 % según antigüedad y destino",
-    "url": "https://www.elimparcial.com/mexico/2026/11/29/tras-ampliar-importacion-de-autos-usados-hasta-2027-mexico-conserva-aranceles-de-1-y-10-segun-antiguedad-y-destino/",
-    "domain": "elimparcial.com",
-    "lang": "es",
-    "sourceCountry": "Mexico",
-    "at": "2026-11-29T16:45:00Z",
-    "countries": [
-     "MX"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "central could from notes push taiwan tariff uncertainty",
-    "type": "geo",
-    "title": "Notes from Central Taiwan : US tariff uncertainty could push Taiwanese firms to diversify production",
-    "url": "https://www.taipeitimes.com/News/feat/archives/2026/11/30/2003868611",
-    "domain": "taipeitimes.com",
-    "lang": "en",
-    "sourceCountry": "Taiwan",
-    "at": "2026-11-29T16:45:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "eases export rules switzerland weaponry",
-    "type": "sancion",
-    "title": "Switzerland eases weaponry export rules",
-    "url": "https://www.wsbradio.com/news/business/swiss-voters-approve/UMJC2RWKK455NN3SGIJFELFT2U/",
-    "domain": "wsbradio.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-29T16:45:00Z",
-    "countries": [
-     "CH"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "blockade currency deepens historic hits iran panicking theyre",
-    "type": "divisa",
-    "title": "Theyre panicking : Iran currency hits historic low as US blockade deepens economi",
-    "url": "https://www.ynetnews.com/article/h1b1h9fjmx",
-    "domain": "ynetnews.com",
-    "lang": "en",
-    "sourceCountry": "Israel",
-    "at": "2026-11-29T16:30:00Z",
-    "countries": [
-     "US",
-     "IR"
-    ],
-    "sectors": [],
-    "severity": "alta"
    }
   ],
   "partialErrors": [
-   "arancel/spanish: fetch failed",
    "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
