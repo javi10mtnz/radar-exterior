@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T06:09:51.180Z",
+ "updatedAt": "2026-12-06T07:21:01.370Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
@@ -8,7 +8,7 @@
   "items": [
    {
     "id": "admits foreign hurting iran minister sanctions standoff tehran",
-    "type": "geo",
+    "type": "sancion",
     "title": "IRAN STANDOFF : Foreign Minister Admits U . S . Sanctions Are Hurting Tehran , Warns Renewed War Could Erupt At Any Moment",
     "url": "https://www.theyeshivaworld.com/news/israel-news/2632604/iran-standoff-foreign-minister-admits-u-s-sanctions-are-hurting-tehran-warns-renewed-war-could-erupt-at-any-moment.html",
     "domain": "theyeshivaworld.com",
@@ -2274,82 +2274,17 @@
     ],
     "sectors": [],
     "severity": "baja"
-   },
-   {
-    "id": "asia imports india recover russian slide supplies west",
-    "type": "logistica",
-    "title": "India Russian oil imports slide as West Asia supplies recover , refiners diversify crude sourcing",
-    "url": "https://www.thehindubusinessline.com/economy/indias-russian-oil-imports-slide-as-west-asia-supplies-recover-refiners-diversify-crude-sourcing/article71757023.ece",
-    "domain": "thehindubusinessline.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-29T07:15:00Z",
-    "countries": [
-     "IN",
-     "RU"
-    ],
-    "sectors": [
-     "energia"
-    ],
-    "severity": "media"
-   },
-   {
-    "id": "chief cuba lift sanctions urges",
-    "type": "sancion",
-    "title": "WHO Chief Urges US to Lift Sanctions on Cuba",
-    "url": "https://arynews.tv/who-chief-urges-us-lift-sanctions-cuba",
-    "domain": "arynews.tv",
-    "lang": "en",
-    "sourceCountry": "Pakistan",
-    "at": "2026-11-29T07:15:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "argentina companies five more near over production sanction",
-    "type": "sancion",
-    "title": "Argentina to sanction five more companies over oil production near Falkland Islands",
-    "url": "https://en.apa.az/america/argentina-to-sanction-five-more-companies-over-oil-production-near-falkland-islands-539166",
-    "domain": "en.apa.az",
-    "lang": "en",
-    "sourceCountry": "Azerbaijan",
-    "at": "2026-11-29T07:15:00Z",
-    "countries": [
-     "AR"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "amid arms debate easing export rules swiss vote",
-    "type": "sancion",
-    "title": "Swiss vote on easing arms export rules amid debate over neutrality",
-    "url": "https://www.aljazeera.com/news/2026/11/29/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality",
-    "domain": "aljazeera.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-29T07:15:00Z",
-    "countries": [
-     "CH"
-    ],
-    "sectors": [],
-    "severity": "baja"
    }
   ],
   "partialErrors": [
    "arancel/english: fetch failed",
    "arancel/spanish: fetch failed",
-   "sancion/english: fetch failed",
-   "logistica/english: fetch failed",
-   "logistica/spanish: fetch failed",
-   "regulacion/english: fetch failed",
+   "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
+   "geo/english: fetch failed",
+   "geo/spanish: fetch failed"
   ]
  }
 }
