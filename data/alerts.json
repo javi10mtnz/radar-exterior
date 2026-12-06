@@ -1,26 +1,11 @@
 {
- "updatedAt": "2026-12-06T00:26:58.043Z",
+ "updatedAt": "2026-12-06T01:59:03.376Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
  "refresh": "Cada 15–30 minutos",
  "data": {
   "items": [
-   {
-    "id": "admits foreign hurting iran minister sanctions standoff tehran",
-    "type": "geo",
-    "title": "IRAN STANDOFF : Foreign Minister Admits U . S . Sanctions Are Hurting Tehran , Warns Renewed War Could Erupt At Any Moment",
-    "url": "https://www.theyeshivaworld.com/news/israel-news/2632604/iran-standoff-foreign-minister-admits-u-s-sanctions-are-hurting-tehran-warns-renewed-war-could-erupt-at-any-moment.html",
-    "domain": "theyeshivaworld.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-12-05T21:30:00Z",
-    "countries": [
-     "IR"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
    {
     "id": "amid defends invokes iran political reagan tariffs trump",
     "type": "arancel",
@@ -32,6 +17,21 @@
     "at": "2026-12-05T21:30:00Z",
     "countries": [
      "US",
+     "IR"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "admits foreign hurting iran minister sanctions standoff tehran",
+    "type": "geo",
+    "title": "IRAN STANDOFF : Foreign Minister Admits U . S . Sanctions Are Hurting Tehran , Warns Renewed War Could Erupt At Any Moment",
+    "url": "https://www.theyeshivaworld.com/news/israel-news/2632604/iran-standoff-foreign-minister-admits-u-s-sanctions-are-hurting-tehran-warns-renewed-war-could-erupt-at-any-moment.html",
+    "domain": "theyeshivaworld.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-05T21:30:00Z",
+    "countries": [
      "IR"
     ],
     "sectors": [],
@@ -2431,79 +2431,15 @@
     ],
     "sectors": [],
     "severity": "baja"
-   },
-   {
-    "id": "acuerdo ampliar colombia diciembre estados firmara para unidos",
-    "type": "arancel",
-    "title": "Colombia firmará en diciembre un acuerdo con Estados Unidos para ampliar de 69 % a más de 80 % sus exportaciones libres de aranceles",
-    "url": "https://www.elimparcial.com/mundo/2026/11/28/colombia-firmara-en-diciembre-un-acuerdo-con-estados-unidos-para-ampliar-de-69-a-mas-de-80-sus-exportaciones-libres-de-aranceles/",
-    "domain": "elimparcial.com",
-    "lang": "es",
-    "sourceCountry": "Mexico",
-    "at": "2026-11-29T01:45:00Z",
-    "countries": [
-     "US",
-     "CO"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "challenge dems leaving open republicans rethink tariffs trump",
-    "type": "regulacion",
-    "title": "Republicans rethink tariffs , leaving Dems open to challenge Trump",
-    "url": "https://www.timesleader.com/business/1766711/republicans-rethink-tariffs-leaving-dems-open-to-challenge-trump",
-    "domain": "timesleader.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-11-29T01:45:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "beyond defense denmark handshakes india quietly their weld",
-    "type": "regulacion",
-    "title": "Beyond handshakes : India and Denmark quietly weld their defense and supply chains together",
-    "url": "https://english.pravda.ru/news/world/174821-india-denmark-strategic-defense-partnership/",
-    "domain": "english.pravda.ru",
-    "lang": "en",
-    "sourceCountry": "Russia",
-    "at": "2026-11-29T01:15:00Z",
-    "countries": [
-     "IN"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "bill brazil cant export financial gold hide rising",
-    "type": "divisa",
-    "title": "Brazil Export Gold Cant Hide the Rising Financial Bill : A Fragile Foundation Revealed",
-    "url": "https://english.pravda.ru/news/world/174773-brazil-fragile-export-gold/",
-    "domain": "english.pravda.ru",
-    "lang": "en",
-    "sourceCountry": "Russia",
-    "at": "2026-11-29T01:15:00Z",
-    "countries": [
-     "BR"
-    ],
-    "sectors": [],
-    "severity": "baja"
    }
   ],
   "partialErrors": [
-   "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "logistica/spanish: fetch failed",
+   "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
