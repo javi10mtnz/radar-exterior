@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T02:47:30.092Z",
+ "updatedAt": "2026-12-07T04:21:58.230Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
@@ -1528,63 +1528,19 @@
      "transporte"
     ],
     "severity": "media"
-   },
-   {
-    "id": "contracts european exporters high indian meeting secure value",
-    "type": "regulacion",
-    "title": "Indian exporters can secure high - value European contracts by meeting EU norms : GTRI",
-    "url": "https://aninews.in/news/business/indian-exporters-can-secure-high-value-european-contracts-by-meeting-eu-norms-gtri20261129190735/",
-    "domain": "aninews.in",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-30T04:15:00Z",
-    "countries": [
-     "IN",
-     "EU"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "china exchange market rates xinhua",
-    "type": "divisa",
-    "title": "Market exchange rates in China -- Nov . 30 - Xinhua",
-    "url": "https://english.news.cn/20261130/02cb5e2919f54756bc60e472766469fd/c.html",
-    "domain": "english.news.cn",
-    "lang": "en",
-    "sourceCountry": "",
-    "at": "2026-11-30T03:30:00Z",
-    "countries": [
-     "CN"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "amid donald fresh modi modi praises tariff trump",
-    "type": "regulacion",
-    "title": "Im a big Modi fan : Donald Trump praises PM Modi amid fresh tariff tensions between India , US",
-    "url": "https://economictimes.indiatimes.com/news/international/world-news/im-a-big-modi-fan-donald-trump-praises-pm-modi-calls-him-a-great-leader/articleshow/136278645.cms",
-    "domain": "economictimes.indiatimes.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-30T03:30:00Z",
-    "countries": [
-     "US",
-     "IN"
-    ],
-    "sectors": [],
-    "severity": "media"
    }
   ],
   "partialErrors": [
+   "arancel/english: fetch failed",
    "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "logistica/english: fetch failed",
    "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "regulacion/spanish: fetch failed",
-   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
+   "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "divisa/english: fetch failed",
+   "divisa/spanish: fetch failed",
+   "geo/english: fetch failed"
   ]
  }
 }
