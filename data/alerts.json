@@ -1,11 +1,28 @@
 {
- "updatedAt": "2026-12-07T13:28:28.916Z",
+ "updatedAt": "2026-12-07T14:53:21.564Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
  "refresh": "Cada 15–30 minutos",
  "data": {
   "items": [
+   {
+    "id": "china cotton exports india sheet terry towel weaken",
+    "type": "arancel",
+    "title": "India cotton sheet , terry towel exports to US weaken as China gains market share : Report",
+    "url": "http://www.calcuttanews.net/news/279488213/india-cotton-sheet-terry-towel-exports-to-us-weaken-as-china-gains-market-share-report",
+    "domain": "calcuttanews.net",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-12-07T11:45:00Z",
+    "countries": [
+     "US",
+     "CN",
+     "IN"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
    {
     "id": "companies duty fransiscus give legal nanga roka warn",
     "type": "sancion",
@@ -19,6 +36,21 @@
     "sectors": [
      "tech"
     ],
+    "severity": "baja"
+   },
+   {
+    "id": "donald economy failing president statistically stock tariffs trump",
+    "type": "arancel",
+    "title": "Statistically , President Donald Trump Tariffs Are Failing the U . S . Economy and Stock Market",
+    "url": "https://www.fool.com/investing/2026/12/06/statistically-president-donald-trump-tariffs-are-failing-the-us-economy-and-stock-market/",
+    "domain": "fool.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-06T16:00:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
     "severity": "baja"
    },
    {
@@ -36,21 +68,6 @@
     ],
     "sectors": [],
     "severity": "alta"
-   },
-   {
-    "id": "donald economy failing president statistically stock tariffs trump",
-    "type": "geo",
-    "title": "Statistically , President Donald Trump Tariffs Are Failing the U . S . Economy and Stock Market",
-    "url": "https://www.fool.com/investing/2026/12/06/statistically-president-donald-trump-tariffs-are-failing-the-us-economy-and-stock-market/",
-    "domain": "fool.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-12-06T16:00:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "baja"
    },
    {
     "id": "amid defends invokes iran political reagan tariffs trump",
@@ -1416,15 +1433,14 @@
    }
   ],
   "partialErrors": [
-   "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "regulacion/english: fetch failed",
-   "regulacion/spanish: fetch failed",
+   "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
+   "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
 }
