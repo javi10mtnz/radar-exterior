@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T04:21:58.230Z",
+ "updatedAt": "2026-12-07T05:55:46.111Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
@@ -8,7 +8,7 @@
   "items": [
    {
     "id": "donald economy failing president statistically stock tariffs trump",
-    "type": "arancel",
+    "type": "geo",
     "title": "Statistically , President Donald Trump Tariffs Are Failing the U . S . Economy and Stock Market",
     "url": "https://www.fool.com/investing/2026/12/06/statistically-president-donald-trump-tariffs-are-failing-the-us-economy-and-stock-market/",
     "domain": "fool.com",
@@ -1431,116 +1431,18 @@
      "transporte"
     ],
     "severity": "baja"
-   },
-   {
-    "id": "court criminal from holds international sanctions under washington",
-    "type": "sancion",
-    "title": "Under sanctions from Washington , the International Criminal Court holds its annual meeting – Winnipeg Free Press",
-    "url": "https://www.winnipegfreepress.com/world/2026/11/30/under-sanctions-from-washington-the-international-criminal-court-holds-its-annual-meeting",
-    "domain": "winnipegfreepress.com",
-    "lang": "en",
-    "sourceCountry": "Canada",
-    "at": "2026-11-30T05:45:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "cargo early prompt proposals route shipments tariff transpacific",
-    "type": "regulacion",
-    "title": "US tariff proposals may prompt early cargo shipments on Transpacific route : Report",
-    "url": "https://news.webindia123.com/news/Articles/Business/20261130/4526196.html",
-    "domain": "news.webindia123.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-30T05:15:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "against allegations faces forced indian labour over pushback",
-    "type": "geo",
-    "title": "US Faces Indian Pushback Over Forced Labour Allegations Against Shrimp Exporters",
-    "url": "https://www.siliconindia.com/news/general/us-faces-indian-pushback-over-forced-labour-allegations-against-shrimp-exporters-nid-243288-cid-1.html",
-    "domain": "siliconindia.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-30T05:15:00Z",
-    "countries": [
-     "US",
-     "IN"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "aluminium duty import indian recyclers scrap seek zero",
-    "type": "arancel",
-    "title": "Indian recyclers seek zero import duty on aluminium scrap amid EU export curbs",
-    "url": "https://economictimes.indiatimes.com/small-biz/sme-sector/indian-recyclers-seek-zero-import-duty-on-aluminium-scrap-amid-eu-export-curbs/articleshow/136281730.cms",
-    "domain": "economictimes.indiatimes.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-11-30T05:15:00Z",
-    "countries": [
-     "IN",
-     "EU"
-    ],
-    "sectors": [
-     "industria"
-    ],
-    "severity": "media"
-   },
-   {
-    "id": "acuerdo colombia comercial diario diciembre espera firmar",
-    "type": "arancel",
-    "title": "Colombia espera firmar en diciembre un acuerdo comercial con | DIARIO DEL SUR",
-    "url": "http://diariodelsur.com.co/noticias/colombia-espera-firmar-en-diciembre-un-acuerdo-comercial-con-estados-unidos",
-    "domain": "diariodelsur.com.co",
-    "lang": "es",
-    "sourceCountry": "Colombia",
-    "at": "2026-11-30T04:45:00Z",
-    "countries": [
-     "CO"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "claim facilities fresh houthis jeddah port saudi strikes",
-    "type": "logistica",
-    "title": "Houthis claim fresh strikes on Saudi port of Jeddah and gas facilities",
-    "url": "https://themunicheye.com/breaking-news/houthis-claim-fresh-strikes-on-saudi-port-of-jeddah-and-gas-facilities-1132",
-    "domain": "themunicheye.com",
-    "lang": "en",
-    "sourceCountry": "Germany",
-    "at": "2026-11-30T04:45:00Z",
-    "countries": [
-     "SA"
-    ],
-    "sectors": [
-     "energia",
-     "transporte"
-    ],
-    "severity": "media"
    }
   ],
   "partialErrors": [
    "arancel/english: fetch failed",
    "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "logistica/english: fetch failed",
-   "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/english: fetch failed",
-   "divisa/spanish: fetch failed",
-   "geo/english: fetch failed"
+   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "geo/spanish: fetch failed"
   ]
  }
 }
