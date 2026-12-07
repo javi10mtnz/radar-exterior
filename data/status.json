@@ -1,34 +1,37 @@
 {
  "fx": {
   "ok": true,
-  "updatedAt": "2026-12-07T10:50:21.057Z",
-  "ms": 532
+  "updatedAt": "2026-12-07T12:01:46.289Z",
+  "ms": 1112
  },
  "chokepoints": {
   "ok": true,
-  "updatedAt": "2026-12-07T10:50:22.992Z",
-  "ms": 1935
+  "updatedAt": "2026-12-07T12:01:48.080Z",
+  "ms": 1790
  },
  "electricity": {
   "ok": true,
-  "updatedAt": "2026-12-07T10:50:24.332Z",
-  "ms": 1340
+  "updatedAt": "2026-12-07T12:01:49.759Z",
+  "ms": 1679
  },
  "alerts": {
-  "ok": true,
+  "ok": false,
   "updatedAt": "2026-12-07T10:56:37.881Z",
   "ms": 373549,
-  "warnings": 11
+  "warnings": 11,
+  "skipped": false,
+  "error": "GDELT no respondió: arancel/english: fetch failed | arancel/spanish: fetch failed | sancion/english: fetch failed",
+  "failedAt": "2026-12-07T12:07:45.921Z"
  },
  "tenders": {
   "ok": true,
-  "updatedAt": "2026-12-07T10:56:48.180Z",
-  "ms": 10299
+  "updatedAt": "2026-12-07T12:07:55.078Z",
+  "ms": 9159
  },
  "commodities": {
   "ok": false,
   "skipped": true,
   "error": "SKIP: falta FRED_API_KEY (opcional)",
-  "failedAt": "2026-12-07T10:56:48.181Z"
+  "failedAt": "2026-12-07T12:07:55.080Z"
  }
 }
