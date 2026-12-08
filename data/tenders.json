@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T14:53:31.734Z",
+ "updatedAt": "2026-12-08T04:23:06.814Z",
  "file": "tenders.json",
  "source": "TED – Tenders Electronic Daily (Oficina de Publicaciones de la UE)",
  "sourceUrl": "https://ted.europa.eu/",
@@ -8,953 +8,809 @@
   "scanned": 1000,
   "items": [
    {
-    "id": "842950-2026",
-    "title": "Chequia – Quesos para untar – 26-011.3 Sýry tavené – pořízení a ochraňování",
+    "id": "846751-2026",
+    "title": "Rumanía – Medicamentos diversos – ACORD CADRU FURNIZARE MEDICAMENTE 36 LUNI",
+    "buyer": "Spitalul Clinic de Urgenta pentru Copii \"Sf.Maria\" Iasi",
+    "country": "ROU",
+    "countryName": "Rumanía",
+    "countryIso2": null,
+    "cpv": [
+     "33690000",
+     "33652100",
+     "33652100"
+    ],
+    "sectors": [
+     "alim"
+    ],
+    "published": "2026-12-07",
+    "deadline": "",
+    "value": 48716335.88,
+    "currency": "RON",
+    "url": "https://ted.europa.eu/es/notice/-/detail/846751-2026"
+   },
+   {
+    "id": "847540-2026",
+    "title": "Francia – Productos alimenticios diversos – ACQUISITION DE DENREES ALIMENTAIRES ISSUES DE L'AGRICULTURE CONVENTIONNELLE, BIOLOGIQUE, EN CIRCUITS COURTS ET DIRECT PRODUCTEURS",
+    "buyer": "SIVAAD",
+    "country": "FRA",
+    "countryName": "Francia",
+    "countryIso2": "FR",
+    "cpv": [
+     "15800000",
+     "15800000",
+     "15800000"
+    ],
+    "sectors": [
+     "alim"
+    ],
+    "published": "2026-12-07",
+    "deadline": "",
+    "value": 35000000,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847540-2026"
+   },
+   {
+    "id": "847504-2026",
+    "title": "Chequia – Jamón – 24-038.2 Vepřová dušená šunka – rezervace",
     "buyer": "Správa státních hmotných rezerv",
     "country": "CZE",
     "countryName": "Chequia",
     "countryIso2": null,
     "cpv": [
-     "15545000",
+     "15131410",
      "63100000",
-     "15545000"
+     "15131410"
     ],
     "sectors": [
      "alim",
      "transporte"
     ],
-    "published": "2026-12-04",
-    "deadline": "",
-    "value": 16416000,
+    "published": "2026-12-07",
+    "deadline": "2027-01-18",
+    "value": 16873200,
     "currency": "CZK",
-    "url": "https://ted.europa.eu/es/notice/-/detail/842950-2026"
+    "url": "https://ted.europa.eu/es/notice/-/detail/847504-2026"
    },
    {
-    "id": "842951-2026",
-    "title": "Finlandia – Frutas, legumbres y hortalizas y productos conexos – Elintarvikkeet: Perunat ja kasvikset",
-    "buyer": "Pohjois-Karjalan hankintatoimi",
+    "id": "847207-2026",
+    "title": "Rumanía – Antibacterianos para uso sistémico – Acord cadru furnizare medicamente 36 luni",
+    "buyer": "Spitalul Clinic de Urgenta pentru Copii \"Sf.Maria\" Iasi",
+    "country": "ROU",
+    "countryName": "Rumanía",
+    "countryIso2": null,
+    "cpv": [
+     "33651100",
+     "33622000",
+     "33690000"
+    ],
+    "sectors": [
+     "alim",
+     "industria"
+    ],
+    "published": "2026-12-07",
+    "deadline": "",
+    "value": 6915563.4,
+    "currency": "RON",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847207-2026"
+   },
+   {
+    "id": "847590-2026",
+    "title": "Francia – Trabajos de construcción para viviendas – Construction de 27 logements individuels et 6 logements collectifs",
+    "buyer": "LOGISSIA",
+    "country": "FRA",
+    "countryName": "Francia",
+    "countryIso2": "FR",
+    "cpv": [
+     "45211100",
+     "45211340",
+     "45211100"
+    ],
+    "sectors": [
+     "alim",
+     "industria"
+    ],
+    "published": "2026-12-07",
+    "deadline": "",
+    "value": 6400000,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847590-2026"
+   },
+   {
+    "id": "847496-2026",
+    "title": "Finlandia – Pescado – Tarjouspyyntö kirjolohi-istukkaiden hankinnasta vuosille 2027-2029 (2030-2031)",
+    "buyer": "Lapin elinvoimakeskus",
     "country": "FIN",
     "countryName": "Finlandia",
     "countryIso2": null,
     "cpv": [
-     "15300000",
-     "15300000",
+     "03311000",
+     "03311000",
+     "03311000"
+    ],
+    "sectors": [
+     "alim"
+    ],
+    "published": "2026-12-07",
+    "deadline": "2027-01-07",
+    "value": 680000,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847496-2026"
+   },
+   {
+    "id": "847740-2026",
+    "title": "Bulgaria – Alimentos, bebidas, tabaco y productos afines – Доставка на хранителни продукти за нуждите на Детски градини, Детска млечна кухня, Домашен социален патронаж и Ученически столове на територията на Община Царево по обособени позиции",
+    "buyer": "ОБЩИНА ЦАРЕВО",
+    "country": "BGR",
+    "countryName": "Bulgaria",
+    "countryIso2": null,
+    "cpv": [
+     "15000000",
+     "15100000",
+     "15500000"
+    ],
+    "sectors": [
+     "alim"
+    ],
+    "published": "2026-12-07",
+    "deadline": "2027-01-04",
+    "value": 560654.53,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847740-2026"
+   },
+   {
+    "id": "847661-2026",
+    "title": "Grecia – Productos químicos – Προμήθεια τακτικών χημικών για την λειτουργία της εγκατάστασης επεξεργασίας νερού Αποσελέμη και ταχυδιυλιστηρίου Δραμίων, για το έτος 2027",
+    "buyer": "ΟΡΓΑΝΙΣΜΟΣ ΑΝΑΠΤΥΞΗΣ ΚΡΗΤΗΣ ΑΕ",
+    "country": "GRC",
+    "countryName": "Grecia",
+    "countryIso2": null,
+    "cpv": [
+     "24000000",
+     "24958200",
+     "24313123"
+    ],
+    "sectors": [
+     "alim",
+     "industria"
+    ],
+    "published": "2026-12-07",
+    "deadline": "2027-01-11",
+    "value": 393800,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847661-2026"
+   },
+   {
+    "id": "846851-2026",
+    "title": "Croacia – Alimentos para el ganado – Hrana za životinje",
+    "buyer": "REPUBLIKA HRVATSKA MINISTARSTVO PRAVOSUĐA, UPRAVE I DIGITALNE TRANSFORMACIJE, UPRAVA ZA ZATVORSKI SUSTAV I PROBACIJU, KAZNIONICA U VALTURI",
+    "country": "HRV",
+    "countryName": "Croacia",
+    "countryIso2": null,
+    "cpv": [
+     "15700000",
+     "15700000",
+     "15700000"
+    ],
+    "sectors": [
+     "alim"
+    ],
+    "published": "2026-12-07",
+    "deadline": "2027-01-11",
+    "value": 350000,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/846851-2026"
+   },
+   {
+    "id": "847374-2026",
+    "title": "Países Bajos – Árboles – 2025-069 Raamovereenkomst voor levering van bomen en beplanting",
+    "buyer": "Gemeente Gorinchem",
+    "country": "NLD",
+    "countryName": "Países Bajos",
+    "countryIso2": "NL",
+    "cpv": [
+     "03452000",
+     "03452000"
+    ],
+    "sectors": [
+     "alim"
+    ],
+    "published": "2026-12-07",
+    "deadline": "",
+    "value": 60000,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847374-2026"
+   },
+   {
+    "id": "847480-2026",
+    "title": "Eslovenia – Alimentos, bebidas, tabaco y productos afines – Sukcesivna dobava konvencionalnih živil in živil iz shem kakovosti",
+    "buyer": "OSNOVNA ŠOLA PRIMOŽA TRUBARJA VELIKE LAŠČE",
+    "country": "SVN",
+    "countryName": "Eslovenia",
+    "countryIso2": null,
+    "cpv": [
+     "15000000",
+     "15000000",
+     "15000000"
+    ],
+    "sectors": [
+     "alim"
+    ],
+    "published": "2026-12-07",
+    "deadline": "2026-12-14",
+    "value": null,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847480-2026"
+   },
+   {
+    "id": "847261-2026",
+    "title": "Macedonia del Norte – Alimentos, bebidas, tabaco y productos afines – Procurement of food products for the needs of the State Student Dormitory \"Skopje\" – Skopje",
+    "buyer": "State Student Dormitory Skopje-Skopje",
+    "country": "MKD",
+    "countryName": "MKD",
+    "countryIso2": null,
+    "cpv": [
+     "15000000",
+     "15000000",
+     "15000000"
+    ],
+    "sectors": [
+     "alim"
+    ],
+    "published": "2026-12-07",
+    "deadline": "2027-01-04",
+    "value": null,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847261-2026"
+   },
+   {
+    "id": "847719-2026",
+    "title": "Francia – Productos químicos para tratamiento del agua – FOURNITURE DE PRODUITS DE TRAITEMENT D'EAU ET CONTRÔLES ASSOCIES ET FOURNITURE DE SEL ADOUCISSEUR",
+    "buyer": "Centre hospitalier du Mans",
+    "country": "FRA",
+    "countryName": "Francia",
+    "countryIso2": "FR",
+    "cpv": [
+     "24962000",
+     "24962000",
+     "24962000"
+    ],
+    "sectors": [
+     "alim",
+     "industria"
+    ],
+    "published": "2026-12-07",
+    "deadline": "2027-01-11",
+    "value": null,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847719-2026"
+   },
+   {
+    "id": "847145-2026",
+    "title": "España – Alimentos preparados para animales de granja y otros animales – Suministro de comida para caballos y perros GUB",
+    "buyer": "Ajuntament de Barcelona",
+    "country": "ESP",
+    "countryName": "España",
+    "countryIso2": null,
+    "cpv": [
+     "15710000",
+     "15710000"
+    ],
+    "sectors": [
+     "alim"
+    ],
+    "published": "2026-12-07",
+    "deadline": "2027-01-12",
+    "value": null,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847145-2026"
+   },
+   {
+    "id": "846818-2026",
+    "title": "Francia – Productos alimenticios diversos – Fourniture de produits alimentaires d'agriculture biologique destines aux établissement d'accueil du jeune enfant",
+    "buyer": "MAIRIE DE ST EGREVE",
+    "country": "FRA",
+    "countryName": "Francia",
+    "countryIso2": "FR",
+    "cpv": [
+     "15800000",
+     "15110000",
      "15300000"
     ],
     "sectors": [
      "alim"
     ],
-    "published": "2026-12-04",
-    "deadline": "2027-01-07",
-    "value": 7950000,
+    "published": "2026-12-07",
+    "deadline": "",
+    "value": null,
     "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/842951-2026"
+    "url": "https://ted.europa.eu/es/notice/-/detail/846818-2026"
    },
    {
-    "id": "843586-2026",
-    "title": "Polonia – Estructuras y materiales de construcción; productos auxiliares para la construcción (excepto aparatos eléctricos) – Dynamiczny Systemu Zakupów (DSZ) na dostawę materiałów budowlanych dla jednostek organizacyjnych Państwowego Gospodarstwa Wodnego Wody Polskie",
-    "buyer": "Państwowe Gospodarstwo Wodne Wody Polskie",
+    "id": "846882-2026",
+    "title": "Polonia – Equipamiento y artículos médicos, farmacéuticos y de higiene personal – Sukcesywna dostawa sprzętu jednorazowego użytku dla SP ZOZ w Siemiatyczach",
+    "buyer": "Samodzielny Publiczny Zakład Opieki Zdrowotnej w Siemiatyczach",
     "country": "POL",
     "countryName": "Polonia",
     "countryIso2": null,
     "cpv": [
-     "44000000",
-     "31000000",
-     "44190000"
+     "33000000",
+     "03000000",
+     "03000000"
     ],
     "sectors": [
-     "alim",
-     "energia",
-     "transporte",
-     "industria"
+     "alim"
     ],
-    "published": "2026-12-04",
+    "published": "2026-12-07",
     "deadline": "",
-    "value": 7374983.64,
-    "currency": "PLN",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843586-2026"
-   },
-   {
-    "id": "843729-2026",
-    "title": "Polonia – Estructuras y materiales de construcción; productos auxiliares para la construcción (excepto aparatos eléctricos) – Dynamiczny Systemu Zakupów (DSZ) na dostawę materiałów budowlanych dla jednostek organizacyjnych Państwowego Gospodarstwa Wodnego Wody Polskie",
-    "buyer": "Państwowe Gospodarstwo Wodne Wody Polskie",
-    "country": "POL",
-    "countryName": "Polonia",
-    "countryIso2": null,
-    "cpv": [
-     "44000000",
-     "31000000",
-     "44190000"
-    ],
-    "sectors": [
-     "alim",
-     "energia",
-     "transporte",
-     "industria"
-    ],
-    "published": "2026-12-04",
-    "deadline": "",
-    "value": 7374983.64,
-    "currency": "PLN",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843729-2026"
-   },
-   {
-    "id": "843167-2026",
-    "title": "Rumanía – Pasteles y productos de pastelería – Achizitie \"Produse de morarit, patiserie, cofetarie si apa minerala”",
-    "buyer": "Directia Generala de Asistenta Sociala si Protectia Copilului Sector 2",
-    "country": "ROU",
-    "countryName": "Rumanía",
-    "countryIso2": null,
-    "cpv": [
-     "15812000",
-     "15812000",
-     "15812000"
-    ],
-    "sectors": [
-     "alim"
-    ],
-    "published": "2026-12-04",
-    "deadline": "2027-01-08",
-    "value": 3758458.2,
-    "currency": "RON",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843167-2026"
-   },
-   {
-    "id": "843130-2026",
-    "title": "Rumanía – Alimentos, bebidas, tabaco y productos afines – Produse alimentare pentru cantina Universitatii \"Ovidius\" din Constanta",
-    "buyer": "UNIVERSITATEA OVIDIUS CONSTANTA",
-    "country": "ROU",
-    "countryName": "Rumanía",
-    "countryIso2": null,
-    "cpv": [
-     "15000000",
-     "15000000",
-     "15000000"
-    ],
-    "sectors": [
-     "alim"
-    ],
-    "published": "2026-12-04",
-    "deadline": "",
-    "value": 1841810,
-    "currency": "RON",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843130-2026"
-   },
-   {
-    "id": "843693-2026",
-    "title": "Croacia – Alimentos, bebidas, tabaco y productos afines – Hrana, piće i srodni proizvodi",
-    "buyer": "Specijalna bolnica Varaždinske Toplice",
-    "country": "HRV",
-    "countryName": "Croacia",
-    "countryIso2": null,
-    "cpv": [
-     "15000000",
-     "15000000",
-     "15000000"
-    ],
-    "sectors": [
-     "alim"
-    ],
-    "published": "2026-12-04",
-    "deadline": "2026-12-28",
-    "value": 1232000,
+    "value": null,
     "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843693-2026"
+    "url": "https://ted.europa.eu/es/notice/-/detail/846882-2026"
    },
    {
-    "id": "843315-2026",
-    "title": "Rumanía – Productos lácteos – achizitie produse lactate si oua",
-    "buyer": "COMPLEX DE SERVICII SOCIALE BANCA LOCALA DE ALIMENTE SECTOR 6",
-    "country": "ROU",
-    "countryName": "Rumanía",
-    "countryIso2": null,
-    "cpv": [
-     "15500000",
-     "15540000",
-     "15530000"
-    ],
-    "sectors": [
-     "alim"
-    ],
-    "published": "2026-12-04",
-    "deadline": "2027-01-07",
-    "value": 1031205,
-    "currency": "RON",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843315-2026"
-   },
-   {
-    "id": "843288-2026",
-    "title": "Croacia – Productos de origen animal, carne y productos cárnicos – Meso i mesni proizvodi za potrebe projekta Školska prehrana u 2027. i 2028. godini za učenike OŠ",
-    "buyer": "GRAD VELIKA GORICA",
-    "country": "HRV",
-    "countryName": "Croacia",
-    "countryIso2": null,
-    "cpv": [
-     "15100000",
-     "15100000"
-    ],
-    "sectors": [
-     "alim"
-    ],
-    "published": "2026-12-04",
-    "deadline": "2027-01-05",
-    "value": 1000000,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843288-2026"
-   },
-   {
-    "id": "843532-2026",
-    "title": "Italia – Productos alimenticios diversos – GARA EUROPEA A PROCEDURA TELEMATICA APERTA, AI SENSI DELL’ART. 71 DEL D.LGS. 36/2023, PER L’AFFIDAMENTO DELLA FORNITURA DI DERRATE ALIMENTARI PER LA DURATA DI 12 MESI DAL 01/09/2026 AL 31/08/2027",
-    "buyer": "Comunità Montana dei Laghi Bergamaschi",
-    "country": "ITA",
-    "countryName": "Italia",
-    "countryIso2": "IT",
-    "cpv": [
-     "15800000",
-     "15800000",
-     "15896000"
-    ],
-    "sectors": [
-     "alim"
-    ],
-    "published": "2026-12-04",
-    "deadline": "",
-    "value": 391912.8,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843532-2026"
-   },
-   {
-    "id": "842983-2026",
-    "title": "España – Productos de panadería – Suministro de pan, bollería (cesión de maquinaria), para los centros gestionados por GEBIDEXSA SAU",
-    "buyer": "Gerencia de GEBIDEXSA, S.A.U.",
-    "country": "ESP",
-    "countryName": "España",
-    "countryIso2": null,
-    "cpv": [
-     "15612500",
-     "15612500"
-    ],
-    "sectors": [
-     "alim"
-    ],
-    "published": "2026-12-04",
-    "deadline": "2027-01-07",
-    "value": 332367.84,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/842983-2026"
-   },
-   {
-    "id": "843389-2026",
-    "title": "Bulgaria – Alimentos, bebidas, tabaco y productos afines – „Доставка на хранителни продукти за нуждите Детска ясла гр. Елена, Домашен социален патронаж гр. Елена, „Център за настаняване от семеен тип за пълнолетни лица с умствена изостаналост“ /ЦНСТПЛУИ/ с. Илаков рът и „Център за настаняване от семеен тип за деца без увреждания“ гр. Елена, по обособена позицияа",
-    "buyer": "ОБЩИНА ЕЛЕНА",
-    "country": "BGR",
-    "countryName": "Bulgaria",
-    "countryIso2": null,
-    "cpv": [
-     "15000000",
-     "15600000",
-     "15100000"
-    ],
-    "sectors": [
-     "alim"
-    ],
-    "published": "2026-12-04",
-    "deadline": "2027-01-06",
-    "value": 107682.85,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843389-2026"
-   },
-   {
-    "id": "843377-2026",
-    "title": "Francia – Comidas para colegios – Fourniture, livraison et distribution au Collège Mariama Salim de SADA de plats uniques froids",
-    "buyer": "Collège Mariama Salim de SADA",
+    "id": "846936-2026",
+    "title": "Francia – Productos alimenticios diversos – ACHAT DE DENRÉES ALIMENTAIRES ET DE BOISSONS POUR LA COMMUNE DE SAINT-JOSEPH - ANNÉE 2026",
+    "buyer": "Commune de Saint-Joseph",
     "country": "FRA",
     "countryName": "Francia",
     "countryIso2": "FR",
     "cpv": [
-     "15894210",
-     "15894210"
-    ],
-    "sectors": [
-     "alim"
-    ],
-    "published": "2026-12-04",
-    "deadline": "2026-12-16",
-    "value": null,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843377-2026"
-   },
-   {
-    "id": "843090-2026",
-    "title": "Polonia – Productos alimenticios diversos – DOA.2610.7.2026. DOSTAWA ARTYKUŁÓW SPOŻYWCZYCH DO PLACÓWEK MOPS",
-    "buyer": "GMINA LEGNICA",
-    "country": "POL",
-    "countryName": "Polonia",
-    "countryIso2": null,
-    "cpv": [
      "15800000",
-     "15894300",
-     "15221000"
+     "15800000",
+     "15800000"
     ],
     "sectors": [
      "alim"
     ],
-    "published": "2026-12-04",
-    "deadline": "2026-12-21",
+    "published": "2026-12-07",
+    "deadline": "",
     "value": null,
     "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843090-2026"
+    "url": "https://ted.europa.eu/es/notice/-/detail/846936-2026"
    },
    {
-    "id": "843570-2026",
-    "title": "Polonia – Alimentos, bebidas, tabaco y productos afines – Sukcesywna dostawa artykułów spożywczych do SP ZOZ Sanatorium Uzdrowiskowego MSWiA w Sopocie.",
-    "buyer": "Samodzielny Publiczny Zakład Opieki Zdrowotnej Sanatorium Uzdrowiskowe Ministerstwa Spraw Wewnętrznych i Administracji w Sopocie",
-    "country": "POL",
-    "countryName": "Polonia",
-    "countryIso2": null,
-    "cpv": [
-     "15000000",
-     "15100000",
-     "03310000"
-    ],
-    "sectors": [
-     "alim"
-    ],
-    "published": "2026-12-04",
-    "deadline": "2027-01-04",
-    "value": null,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843570-2026"
-   },
-   {
-    "id": "843757-2026",
-    "title": "Hungría – Alimentos, bebidas, tabaco y productos afines – Kiétkező boltok árukészlet beszerzés 3 részben",
-    "buyer": "Bv. Holding Korlátolt Felelősségű Társaság",
+    "id": "847412-2026",
+    "title": "Hungría – Alimentos, bebidas, tabaco y productos afines – Élelmiszerek beszerzése - DBR - 9",
+    "buyer": "VÁROSI CSALÁDSEGÍTŐ ÉS GONDOZÁSI KÖZPONT",
     "country": "HUN",
     "countryName": "Hungría",
     "countryIso2": null,
     "cpv": [
      "15000000",
+     "15000000",
+     "15000000"
+    ],
+    "sectors": [
+     "alim"
+    ],
+    "published": "2026-12-07",
+    "deadline": "",
+    "value": null,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847412-2026"
+   },
+   {
+    "id": "847565-2026",
+    "title": "Hungría – Productos alimenticios diversos y alimentos secos – Élelmiszer és főzési alapanyag beszerzése II.",
+    "buyer": "Mélykút Város Önkormányzat Gazdasági - Műszaki Ellátó és Szolgáltató Szervezete",
+    "country": "HUN",
+    "countryName": "Hungría",
+    "countryIso2": null,
+    "cpv": [
      "15890000",
-     "15800000"
-    ],
-    "sectors": [
-     "alim",
-     "industria"
-    ],
-    "published": "2026-12-04",
-    "deadline": "2027-01-04",
-    "value": null,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843757-2026"
-   },
-   {
-    "id": "843025-2026",
-    "title": "Polonia – Frutas, legumbres y hortalizas y productos conexos – 100/2026 Dostawa żywności przeznaczonej na bieżące żywienie dla 14 WOG Poznań, 31 BLT Poznań oraz 33 BLTr Powidz",
-    "buyer": "1 REGIONALNA BAZA LOGISTYCZNA",
-    "country": "POL",
-    "countryName": "Polonia",
-    "countryIso2": null,
-    "cpv": [
-     "15300000",
-     "15330000",
-     "15600000"
+     "15893000",
+     "15893000"
     ],
     "sectors": [
      "alim"
     ],
-    "published": "2026-12-04",
-    "deadline": "2027-01-11",
-    "value": null,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843025-2026"
-   },
-   {
-    "id": "843417-2026",
-    "title": "Países Bajos – Madera – 1-L-0073260-26 Houten beschoeiingspalen en -schotten en wilgentenen beschoeiing en onderwaterbeschoeiing tbv GWW.",
-    "buyer": "Gemeente Rotterdam",
-    "country": "NLD",
-    "countryName": "Países Bajos",
-    "countryIso2": "NL",
-    "cpv": [
-     "03410000",
-     "03410000",
-     "03410000"
-    ],
-    "sectors": [
-     "alim"
-    ],
-    "published": "2026-12-04",
-    "deadline": "2027-01-25",
-    "value": null,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843417-2026"
-   },
-   {
-    "id": "843215-2026",
-    "title": "Eslovenia – Alimentos, bebidas, tabaco y productos afines – Sukcesivna dobava živil",
-    "buyer": "SPLOŠNA BOLNIŠNICA IZOLA OSPEDALE GENERALE ISOLA",
-    "country": "SVN",
-    "countryName": "Eslovenia",
-    "countryIso2": null,
-    "cpv": [
-     "15000000",
-     "15000000",
-     "15000000"
-    ],
-    "sectors": [
-     "alim"
-    ],
-    "published": "2026-12-04",
+    "published": "2026-12-07",
     "deadline": "",
     "value": null,
     "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843215-2026"
+    "url": "https://ted.europa.eu/es/notice/-/detail/847565-2026"
    },
    {
-    "id": "843472-2026",
-    "title": "Bélgica – Productos alimenticios diversos – L’APPROVISIONNEMENT EN PRODUITS D’ALIMENTATION GÉNÉRALE",
-    "buyer": "Centre Hospitalier Bois de l'Abbaye",
-    "country": "BEL",
-    "countryName": "Bélgica",
-    "countryIso2": null,
+    "id": "847613-2026",
+    "title": "Francia – Productos de horticultura y viveros – Achat de végétaux et fournitures diverses pour le service EPU",
+    "buyer": "MAIRIE D'ILLZACH",
+    "country": "FRA",
+    "countryName": "Francia",
+    "countryIso2": "FR",
     "cpv": [
-     "15800000",
-     "15800000",
-     "15800000"
+     "03120000",
+     "03120000",
+     "03120000"
     ],
     "sectors": [
      "alim"
     ],
-    "published": "2026-12-04",
+    "published": "2026-12-07",
     "deadline": "",
     "value": null,
     "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843472-2026"
+    "url": "https://ted.europa.eu/es/notice/-/detail/847613-2026"
    },
    {
-    "id": "843537-2026",
-    "title": "Eslovaquia – Alimentos, bebidas, tabaco y productos afines – Potraviny",
-    "buyer": "Ľubovnianska nemocnica, n.o.",
-    "country": "SVK",
-    "countryName": "Eslovaquia",
-    "countryIso2": null,
+    "id": "847658-2026",
+    "title": "Alemania – Plantas vivas, bulbos, raíces y esquejes – Kauf, die Lieferung, Aufstellung und Pflege von Grünpflanzen und zugehörigen Pflanzgefäßen",
+    "buyer": "Berlinovo Immobilien Gesellschaft mbH",
+    "country": "DEU",
+    "countryName": "Alemania",
+    "countryIso2": "DE",
     "cpv": [
-     "15000000",
-     "15000000"
+     "03121100",
+     "77310000",
+     "03121100"
     ],
     "sectors": [
      "alim"
     ],
-    "published": "2026-12-04",
+    "published": "2026-12-07",
     "deadline": "",
     "value": null,
     "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843537-2026"
+    "url": "https://ted.europa.eu/es/notice/-/detail/847658-2026"
    },
    {
-    "id": "843544-2026",
-    "title": "España – Productos alimenticios diversos – Suministro de Alimentos, Materias Primas y Productos Extras necesarios para el servicio de Alimentación del Hospital Alfredo Espinosa de Urduliz",
-    "buyer": "OSAKIDETZA - Servicio Vasco de Salud - Comarca Uribe",
-    "country": "ESP",
-    "countryName": "España",
+    "id": "847521-2026",
+    "title": "Rumanía – Material médico fungible – ACORD CADRU FURNIZARE MATERIALE SANITARE",
+    "buyer": "Spitalul Clinic de Urgenta pentru Copii \"Sf.Maria\" Iasi",
+    "country": "ROU",
+    "countryName": "Rumanía",
     "countryIso2": null,
     "cpv": [
-     "15800000",
-     "15800000"
-    ],
-    "sectors": [
-     "alim"
-    ],
-    "published": "2026-12-04",
-    "deadline": "",
-    "value": null,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843544-2026"
-   },
-   {
-    "id": "843637-2026",
-    "title": "Estonia – Productos alimenticios diversos – Toidukaubad 2027-2029",
-    "buyer": "Sihtasutus Eesti Vabaõhumuuseum",
-    "country": "EST",
-    "countryName": "Estonia",
-    "countryIso2": null,
-    "cpv": [
-     "15800000",
-     "15500000",
-     "03110000"
-    ],
-    "sectors": [
-     "alim"
-    ],
-    "published": "2026-12-04",
-    "deadline": "",
-    "value": null,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843637-2026"
-   },
-   {
-    "id": "843707-2026",
-    "title": "Polonia – Carne – Dostawa mięsa czerwonego, wędlin z mięsa czerwonego realizowana do 25 Wojskowego Oddziału Gospodarczego w Białymstoku",
-    "buyer": "25. Wojskowy Oddział Gospodarczy w Białymstoku.",
-    "country": "POL",
-    "countryName": "Polonia",
-    "countryIso2": null,
-    "cpv": [
-     "15110000",
-     "15110000"
-    ],
-    "sectors": [
-     "alim"
-    ],
-    "published": "2026-12-04",
-    "deadline": "",
-    "value": null,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843707-2026"
-   },
-   {
-    "id": "843883-2026",
-    "title": "Suecia – Equipo individual y de apoyo – Personlig skydds- och säkerhetsutrustning till Kriminalvården",
-    "buyer": "Kriminalvården",
-    "country": "SWE",
-    "countryName": "Suecia",
-    "countryIso2": null,
-    "cpv": [
-     "35800000",
-     "35800000",
-     "35800000"
+     "33140000",
+     "33141620",
+     "33141310"
     ],
     "sectors": [
      "energia"
     ],
-    "published": "2026-12-04",
-    "deadline": "2027-01-25",
-    "value": 50000000,
-    "currency": "SEK",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843883-2026"
-   },
-   {
-    "id": "843290-2026",
-    "title": "Polonia – Servicios de mantenimiento de alumbrado público de calles – Świadczenie usług oświetleniowych w zakresie rozszerzonym, na oświetleniu należącym do Tauron Nowe Technologie S.A.",
-    "buyer": "Gmina Wałbrzych - miasto na prawach powiatu",
-    "country": "POL",
-    "countryName": "Polonia",
-    "countryIso2": null,
-    "cpv": [
-     "50232100",
-     "50232110",
-     "65320000"
-    ],
-    "sectors": [
-     "energia"
-    ],
-    "published": "2026-12-04",
+    "published": "2026-12-07",
     "deadline": "",
-    "value": 15183437.28,
-    "currency": "PLN",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843290-2026"
+    "value": 30714338,
+    "currency": "RON",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847521-2026"
    },
    {
-    "id": "843135-2026",
-    "title": "Chequia – Gas natural – Nákup zemního plynu pro pobočky VZP ČR na komoditní burze na období leden až prosinec 2027 – maloodběr",
-    "buyer": "VŠEOBECNÁ ZDRAVOTNÍ POJIŠŤOVNA ČESKÉ REPUBLIKY",
-    "country": "CZE",
-    "countryName": "Chequia",
-    "countryIso2": null,
-    "cpv": [
-     "09123000",
-     "09123000"
-    ],
-    "sectors": [
-     "energia"
-    ],
-    "published": "2026-12-04",
-    "deadline": "",
-    "value": 9468750,
-    "currency": "CZK",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843135-2026"
-   },
-   {
-    "id": "843217-2026",
-    "title": "Noruega – Equipo y aparatos eléctricos – 2026/0041 Framework agreement electric materials",
-    "buyer": "Alver kommune",
+    "id": "846768-2026",
+    "title": "Noruega – Equipo audiovisual y de televisión – Inspisient system for DNS ́s modernisation project.",
+    "buyer": "AS Den Nationale Scene",
     "country": "NOR",
     "countryName": "Noruega",
     "countryIso2": null,
     "cpv": [
-     "31600000",
-     "31200000",
-     "31300000"
-    ],
-    "sectors": [
-     "energia"
-    ],
-    "published": "2026-12-04",
-    "deadline": "2026-12-11",
-    "value": 8000000,
-    "currency": "NOK",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843217-2026"
-   },
-   {
-    "id": "843859-2026",
-    "title": "Chequia – Gas natural – Nákup zemního plynu pro pobočky VZP ČR na komoditní burze na období leden až prosinec 2027 – velkoodběr.",
-    "buyer": "VŠEOBECNÁ ZDRAVOTNÍ POJIŠŤOVNA ČESKÉ REPUBLIKY",
-    "country": "CZE",
-    "countryName": "Chequia",
-    "countryIso2": null,
-    "cpv": [
-     "09123000",
-     "09123000"
-    ],
-    "sectors": [
-     "energia"
-    ],
-    "published": "2026-12-04",
-    "deadline": "",
-    "value": 3452115,
-    "currency": "CZK",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843859-2026"
-   },
-   {
-    "id": "842984-2026",
-    "title": "Bulgaria – Autobuses eléctricos – „Доставка чрез покупка на 6 (шест) броя нови електрически, единични автобуси и специализирано оборудване към тях, в това число 6 (шест) броя зарядни станции за бавно зареждане“",
-    "buyer": "ОБЩИНСКИ ТРАНСПОРТ РУСЕ ЕАД",
-    "country": "BGR",
-    "countryName": "Bulgaria",
-    "countryIso2": null,
-    "cpv": [
-     "34144910",
-     "31158000",
-     "31681500"
-    ],
-    "sectors": [
-     "energia",
-     "transporte"
-    ],
-    "published": "2026-12-04",
-    "deadline": "",
-    "value": 1800000,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/842984-2026"
-   },
-   {
-    "id": "843284-2026",
-    "title": "Rumanía – Combustibles – CARBURANȚI AUTO: motorină și benzină pe bază de carduri",
-    "buyer": "SC PIETE PREST SA",
-    "country": "ROU",
-    "countryName": "Rumanía",
-    "countryIso2": null,
-    "cpv": [
-     "09100000",
-     "09100000",
-     "09132100"
-    ],
-    "sectors": [
-     "energia"
-    ],
-    "published": "2026-12-04",
-    "deadline": "",
-    "value": 1796350,
-    "currency": "RON",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843284-2026"
-   },
-   {
-    "id": "843764-2026",
-    "title": "Portugal – Gasóleos – Aquisição de combustíveis rodoviários em postos de abastecimento público para as viaturas e máquinas da frota municipal do Município de Vila Nova de Gaia",
-    "buyer": "Município de Vila Nova de Gaia",
-    "country": "PRT",
-    "countryName": "Portugal",
-    "countryIso2": "PT",
-    "cpv": [
-     "09134000",
-     "09134000"
-    ],
-    "sectors": [
-     "energia"
-    ],
-    "published": "2026-12-04",
-    "deadline": "2027-01-04",
-    "value": 1500000,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843764-2026"
-   },
-   {
-    "id": "843394-2026",
-    "title": "España – Motores, generadores y transformadores eléctricos – SUMINISTRO DE MATERIAL ESPECÍFICO PARA CICLOS FORMATIVOS DE LA PROVINCIA DE CÁDIZ FINANCIADO CON CARGO A FONDOS DEL INSTRUMENTO FINANCIERO DEL FONDO DE TRANSICIÓN JUSTA (FTJ), MARCO OPERATIVO 2021-2027 (00089/ISE/2026/SC)",
-    "buyer": "Agencia Pública Andaluza de Educación",
-    "country": "ESP",
-    "countryName": "España",
-    "countryIso2": null,
-    "cpv": [
-     "31100000",
-     "31600000"
-    ],
-    "sectors": [
-     "energia"
-    ],
-    "published": "2026-12-04",
-    "deadline": "",
-    "value": 1322350,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843394-2026"
-   },
-   {
-    "id": "843432-2026",
-    "title": "España – Equipo de subestación – Suministro de detectores de tensión de corriente continua con entrega a través de los almacenes de Adif. 2 lotes",
-    "buyer": "Administrador de Infraestructuras Ferroviarias",
-    "country": "ESP",
-    "countryName": "España",
-    "countryIso2": null,
-    "cpv": [
-     "31682540",
-     "31682540",
-     "31682540"
-    ],
-    "sectors": [
-     "energia"
-    ],
-    "published": "2026-12-04",
-    "deadline": "2027-01-04",
-    "value": 935000,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843432-2026"
-   },
-   {
-    "id": "843572-2026",
-    "title": "Francia – Servicios de reparación y mantenimiento de equipos de distribución eléctrica – Entretien et maintenance des onduleurs et des sources auxiliaires",
-    "buyer": "GHT MAYENNE ET HAUT-ANJOU",
-    "country": "FRA",
-    "countryName": "Francia",
-    "countryIso2": "FR",
-    "cpv": [
-     "50532400",
-     "31155000",
-     "50532400"
-    ],
-    "sectors": [
-     "energia"
-    ],
-    "published": "2026-12-04",
-    "deadline": "2027-01-07",
-    "value": 336000,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843572-2026"
-   },
-   {
-    "id": "843028-2026",
-    "title": "Francia – Explotación de instalaciones eléctricas – INSTALLATION, MISE À DISPOSITION, GESTION, ENTRETIEN ET MAINTENANCE D'UNE CENTRALE PHOTOVOLTAÏQUE EN AUTOCONSOMMATION INDIVIDUELLE SUR LE SITE du SDIS du Loiret",
-    "buyer": "SDIS 45 Loiret",
-    "country": "FRA",
-    "countryName": "Francia",
-    "countryIso2": "FR",
-    "cpv": [
-     "65320000",
-     "09332000",
-     "50710000"
-    ],
-    "sectors": [
-     "energia"
-    ],
-    "published": "2026-12-04",
-    "deadline": "2027-01-18",
-    "value": 250000,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843028-2026"
-   },
-   {
-    "id": "843869-2026",
-    "title": "Grecia – Gasoil – Διακήρυξη 87/2026 ΠΡΟΜΗΘΕΙΑ ΠΕΤΡΕΛΑΙΟΥ ΚΙΝΗΣΗΣ",
-    "buyer": "ΥΠΟΥΡΓΕΙΟ ΥΓΕΙΑΣ",
-    "country": "GRC",
-    "countryName": "Grecia",
-    "countryIso2": null,
-    "cpv": [
-     "09134100",
-     "09134100",
-     "09134100"
-    ],
-    "sectors": [
-     "energia"
-    ],
-    "published": "2026-12-04",
-    "deadline": "2027-01-11",
-    "value": 231250.44,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843869-2026"
-   },
-   {
-    "id": "843778-2026",
-    "title": "Bulgaria – Petróleo para calefacción – Доставка на гориво за отопление за нуждите на Националната гимназия за древни езици и култури „Св. Константин-Кирил Философ“",
-    "buyer": "НАЦИОНАЛНА ГИМНАЗИЯ ЗА ДРЕВНИ ЕЗИЦИ И КУЛТУРИ",
-    "country": "BGR",
-    "countryName": "Bulgaria",
-    "countryIso2": null,
-    "cpv": [
-     "09135100",
-     "09135100"
-    ],
-    "sectors": [
-     "energia"
-    ],
-    "published": "2026-12-04",
-    "deadline": "",
-    "value": 84600,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843778-2026"
-   },
-   {
-    "id": "843904-2026",
-    "title": "Bulgaria – Gasóleos – Доставка чрез закупуване на 3000 литра газьол за отопление за нуждите на ТП \"ДГС Котел\" за срок от 24 месеца, чрез борсова сделка по реда на Закона за стоковите борси и тържищата”",
-    "buyer": "ТЕРИТОРИАЛНО ПОДЕЛЕНИЕ \"ДЪРЖАВНО ГОРСКО СТОПАНСТВО КОТЕЛ\"",
-    "country": "BGR",
-    "countryName": "Bulgaria",
-    "countryIso2": null,
-    "cpv": [
-     "09134000",
-     "09134000"
-    ],
-    "sectors": [
-     "energia"
-    ],
-    "published": "2026-12-04",
-    "deadline": "",
-    "value": 4410,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843904-2026"
-   },
-   {
-    "id": "843075-2026",
-    "title": "Polonia – Electricidad – dostawy energiii elektrycznej - 10/DIR/26",
-    "buyer": "Akademia Policji w Szczytnie",
-    "country": "POL",
-    "countryName": "Polonia",
-    "countryIso2": null,
-    "cpv": [
-     "09310000",
-     "09300000"
-    ],
-    "sectors": [
-     "energia"
-    ],
-    "published": "2026-12-04",
-    "deadline": "2026-12-08",
-    "value": null,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843075-2026"
-   },
-   {
-    "id": "843010-2026",
-    "title": "Hungría – Equipo y material informático – IKT eszközök beszerzése RRF B",
-    "buyer": "Mátészalkai Szakképzési Centrum",
-    "country": "HUN",
-    "countryName": "Hungría",
-    "countryIso2": null,
-    "cpv": [
-     "30200000",
-     "30200000",
-     "30200000"
+     "32320000",
+     "31700000",
+     "32000000"
     ],
     "sectors": [
      "energia",
      "tech"
     ],
-    "published": "2026-12-04",
-    "deadline": "2026-12-14",
-    "value": null,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843010-2026"
+    "published": "2026-12-07",
+    "deadline": "",
+    "value": 14000000,
+    "currency": "NOK",
+    "url": "https://ted.europa.eu/es/notice/-/detail/846768-2026"
    },
    {
-    "id": "843852-2026",
-    "title": "Polonia – Instalación solar – Wykonanie instalacji fotowoltaicznej wraz z magazynem energii dla 4 jednostek organizacyjnych Powiatu Janowskiego",
-    "buyer": "Powiat Janowski",
-    "country": "POL",
-    "countryName": "Polonia",
+    "id": "847060-2026",
+    "title": "Rumanía – Servicio de lectura de contadores – Servicii de citiri contoare de energie electrica - Sucursala FOCSANI",
+    "buyer": "DISTRIBUȚIE ENERGIE ELECTRICĂ ROMANIA S.A.",
+    "country": "ROU",
+    "countryName": "Rumanía",
     "countryIso2": null,
     "cpv": [
-     "09332000",
-     "09331200",
-     "31430000"
+     "65500000",
+     "65500000"
     ],
     "sectors": [
      "energia"
     ],
-    "published": "2026-12-04",
-    "deadline": "2026-12-15",
-    "value": null,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843852-2026"
+    "published": "2026-12-07",
+    "deadline": "",
+    "value": 5795052.88,
+    "currency": "RON",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847060-2026"
    },
    {
-    "id": "843264-2026",
-    "title": "Francia – Trabajos de revisión y reacondicionamiento – Accord-cadre Travaux d'entretien et de rénovation pour le SDIS de Mayotte _ Relance",
-    "buyer": "SDIS (976)",
+    "id": "846888-2026",
+    "title": "Francia – Combustible para motores diésel – Fourniture de carburant en stations par lots géographiques - Groupement de commandes publiques CD48 / SDIS 48",
+    "buyer": "Département de la Lozère",
     "country": "FRA",
     "countryName": "Francia",
     "countryIso2": "FR",
     "cpv": [
-     "45453000",
-     "45259000",
-     "45259000"
+     "09134200",
+     "09134200",
+     "09134200"
+    ],
+    "sectors": [
+     "energia"
+    ],
+    "published": "2026-12-07",
+    "deadline": "",
+    "value": 5284000,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/846888-2026"
+   },
+   {
+    "id": "846901-2026",
+    "title": "Moldavia – Sistemas de avisador de incendios – Sistem de alarmă inteligent de notificare a incendiilor/dezastrelor pentru întreg raionul Nisporeni(în cadrul proiectului DARE-EU - Disaster Assistance and Response in Moldova, Bulgaria and Turkey BSB01060)",
+    "buyer": "Consiliul raional Nisporeni",
+    "country": "MDA",
+    "countryName": "MDA",
+    "countryIso2": null,
+    "cpv": [
+     "31625200",
+     "31625200"
+    ],
+    "sectors": [
+     "energia"
+    ],
+    "published": "2026-12-07",
+    "deadline": "",
+    "value": 4974580,
+    "currency": "MDL",
+    "url": "https://ted.europa.eu/es/notice/-/detail/846901-2026"
+   },
+   {
+    "id": "847508-2026",
+    "title": "Italia – Hilos y cables aislados – Procedura Aperta per l'affidamento della fornitura in posa di impianti anti-intrusione, di allarme e di controllo accessi nei locali tecnici delle stazioni della metropolitana linee A-B-B1 e nei siti di superficie suddivida in tre lotti.",
+    "buyer": "ATAC - Corporate e Tecnologie",
+    "country": "ITA",
+    "countryName": "Italia",
+    "countryIso2": "IT",
+    "cpv": [
+     "31300000",
+     "38800000",
+     "32500000"
     ],
     "sectors": [
      "energia",
-     "industria"
+     "tech"
     ],
-    "published": "2026-12-04",
-    "deadline": "2026-12-28",
-    "value": null,
+    "published": "2026-12-07",
+    "deadline": "2027-01-29",
+    "value": 3941561.9,
     "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843264-2026"
+    "url": "https://ted.europa.eu/es/notice/-/detail/847508-2026"
    },
    {
-    "id": "843581-2026",
-    "title": "Chequia – Trabajos de construcción – Parkovací dům Kralupy nad Vltavou – Design & Build",
-    "buyer": "Město Kralupy nad Vltavou",
-    "country": "CZE",
-    "countryName": "Chequia",
+    "id": "846902-2026",
+    "title": "Croacia – Equipo electrotécnico – 110 kV prekidači",
+    "buyer": "HOPS d.d.",
+    "country": "HRV",
+    "countryName": "Croacia",
     "countryIso2": null,
     "cpv": [
-     "45000000",
-     "71000000",
-     "45213312"
+     "31730000",
+     "31730000"
     ],
     "sectors": [
      "energia"
     ],
-    "published": "2026-12-04",
-    "deadline": "2027-01-07",
-    "value": null,
+    "published": "2026-12-07",
+    "deadline": "",
+    "value": 3650000,
     "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843581-2026"
+    "url": "https://ted.europa.eu/es/notice/-/detail/846902-2026"
    },
    {
-    "id": "843216-2026",
-    "title": "Eslovenia – Transformador para aparatos de medida – Nabava merilnih transformatorjev za havarijsko rezervo 2027",
-    "buyer": "ELES, d. o. o., operater kombiniranega prenosnega in distribucijskega elektroenergetskega omrežja",
-    "country": "SVN",
-    "countryName": "Eslovenia",
+    "id": "847191-2026",
+    "title": "Rumanía – Acumuladores ácidos de plomo – BATERII DE ACUMULATOARE - LOT 1 - BATERII TIP OPZS, LOT 2 - BATERII TIP VRLA",
+    "buyer": "Compania Nationala de Cai Ferate \"CFR\" - SA",
+    "country": "ROU",
+    "countryName": "Rumanía",
     "countryIso2": null,
     "cpv": [
-     "31173000",
-     "31173000"
+     "31431000",
+     "31431000",
+     "31431000"
     ],
     "sectors": [
      "energia"
     ],
-    "published": "2026-12-04",
-    "deadline": "2027-01-18",
-    "value": null,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843216-2026"
+    "published": "2026-12-07",
+    "deadline": "",
+    "value": 2204400,
+    "currency": "RON",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847191-2026"
    },
    {
-    "id": "843199-2026",
-    "title": "Grecia – Combustibles – ΕΤΗΣΙΑ ΠΡΟΜΗΘΕΙΑ ΚΑΥΣΙΜΩΝ",
-    "buyer": "6Η ΥΓΕΙΟΝΟΜΙΚΗ ΠΕΡΙΦΕΡΕΙΑ - Γ. Ν. ΠΑΤΡΩΝ \"Ο ΑΓΙΟΣ ΑΝΔΡΕΑΣ\"",
-    "country": "GRC",
-    "countryName": "Grecia",
+    "id": "847531-2026",
+    "title": "Polonia – Servicios de instalación de equipo eléctrico – Zakup i montaż energooszczędnych opraw oświetleniowych - zamówienie o podobnym charakterze do zamówienia realizowanego na podstawie umowy nr 193/U/ZDMK/2026",
+    "buyer": "Zarząd Dróg Miasta Krakowa",
+    "country": "POL",
+    "countryName": "Polonia",
+    "countryIso2": null,
+    "cpv": [
+     "51110000",
+     "31520000",
+     "51110000"
+    ],
+    "sectors": [
+     "energia"
+    ],
+    "published": "2026-12-07",
+    "deadline": "",
+    "value": 1990189.4,
+    "currency": "PLN",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847531-2026"
+   },
+   {
+    "id": "847420-2026",
+    "title": "Italia – Distribución de agua y servicios conexos – SERVIZIO DI LIMITAZIONE, SOSPENSIONE, RIATTIVAZIONE E DISATTIVAZIONE DELLE FORNITURE IDRICHE MOROSE (REMSI) NEI DISTRETTI IDRICI N°3 – VIBO-LAMEZIA TERME E N°6 – REGGIO CALABRIA",
+    "buyer": "SORICAL SPA",
+    "country": "ITA",
+    "countryName": "Italia",
+    "countryIso2": "IT",
+    "cpv": [
+     "65100000",
+     "65100000"
+    ],
+    "sectors": [
+     "energia"
+    ],
+    "published": "2026-12-07",
+    "deadline": "2027-01-05",
+    "value": 874000,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847420-2026"
+   },
+   {
+    "id": "847678-2026",
+    "title": "Francia – Gasóleos – Achat de carburants pour la ville d'Annonay, le C.C.A.S. d'Annonay, Annonay Rhône agglo et le C.I.A.S. d'Annonay Rhône Agglo (Groupement de commandes)",
+    "buyer": "Commune d'Annonay",
+    "country": "FRA",
+    "countryName": "Francia",
+    "countryIso2": "FR",
+    "cpv": [
+     "09134000",
+     "30163100",
+     "09134000"
+    ],
+    "sectors": [
+     "energia",
+     "tech"
+    ],
+    "published": "2026-12-07",
+    "deadline": "2026-12-18",
+    "value": 560000,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847678-2026"
+   },
+   {
+    "id": "846967-2026",
+    "title": "España – Gasóleos – Suministro de Gasóleo C de diversos centros pertenecientes al Ecyl para el 2027 y 2028.",
+    "buyer": "Servicio Público de Empleo de Castilla y León",
+    "country": "ESP",
+    "countryName": "España",
+    "countryIso2": null,
+    "cpv": [
+     "09134000",
+     "09134000"
+    ],
+    "sectors": [
+     "energia"
+    ],
+    "published": "2026-12-07",
+    "deadline": "2026-12-24",
+    "value": 448769.23,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/846967-2026"
+   },
+   {
+    "id": "847526-2026",
+    "title": "Francia – Servicios de viajes – Organisation de séjours pour les séniors pour l'année 2027",
+    "buyer": "Ville d'Elancourt",
+    "country": "FRA",
+    "countryName": "Francia",
+    "countryIso2": "FR",
+    "cpv": [
+     "63515000",
+     "63515000",
+     "63515000"
+    ],
+    "sectors": [
+     "energia",
+     "transporte"
+    ],
+    "published": "2026-12-07",
+    "deadline": "",
+    "value": 410000,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847526-2026"
+   },
+   {
+    "id": "847509-2026",
+    "title": "España – Gasolina sin plomo – Suministro de Carburantes para la flota de vehículos y maquinaria del Ayuntamiento de Daimiel mediante entregas sucesivas.",
+    "buyer": "Junta de Gobierno del Ayuntamiento de Daimiel",
+    "country": "ESP",
+    "countryName": "España",
+    "countryIso2": null,
+    "cpv": [
+     "09132100",
+     "09134200",
+     "09132100"
+    ],
+    "sectors": [
+     "energia"
+    ],
+    "published": "2026-12-07",
+    "deadline": "2027-01-08",
+    "value": 282562.62,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847509-2026"
+   },
+   {
+    "id": "847391-2026",
+    "title": "Francia – Explotación del suministro de agua – réalisation prestations de services afin d'assurer l'exploitation, l'entretien, la surveillance et la maintenance des installations de traitement et transport de l'eau potable du Syndicat Intercommunal de Traitement et de Transport de l'Eau Potable",
+    "buyer": "Syndicat Intercommunal de Traitement et de Transport de l'Eau Potable - SITTEP",
+    "country": "FRA",
+    "countryName": "Francia",
+    "countryIso2": "FR",
+    "cpv": [
+     "65130000",
+     "65111000",
+     "65130000"
+    ],
+    "sectors": [
+     "energia"
+    ],
+    "published": "2026-12-07",
+    "deadline": "2027-01-21",
+    "value": 216000,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847391-2026"
+   },
+   {
+    "id": "847712-2026",
+    "title": "Rumanía – Fuentes de alimentación eléctrica de emergencia – „Echipamente destinate cercetării fundamentale în domeniul automotive – partea II”",
+    "buyer": "UNIVERSITATEA TEHNICA DIN CLUJ NAPOCA",
+    "country": "ROU",
+    "countryName": "Rumanía",
+    "countryIso2": null,
+    "cpv": [
+     "31682530",
+     "31682530"
+    ],
+    "sectors": [
+     "energia"
+    ],
+    "published": "2026-12-07",
+    "deadline": "2027-01-11",
+    "value": 83993.38,
+    "currency": "RON",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847712-2026"
+   },
+   {
+    "id": "847621-2026",
+    "title": "Bulgaria – Luces para alumbrado exterior – „Доставка на нова коледна украса за град Сливен“",
+    "buyer": "ОБЩИНА СЛИВЕН",
+    "country": "BGR",
+    "countryName": "Bulgaria",
+    "countryIso2": null,
+    "cpv": [
+     "31527200",
+     "31527200"
+    ],
+    "sectors": [
+     "energia"
+    ],
+    "published": "2026-12-07",
+    "deadline": "",
+    "value": 52000,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847621-2026"
+   },
+   {
+    "id": "846944-2026",
+    "title": "Bulgaria – Combustibles – Доставка на течни горива чрез карти за безналично плащане за нуждите на моторни превозни средства (МПС) на Община Чепеларе",
+    "buyer": "ОБЩИНА ЧЕПЕЛАРЕ",
+    "country": "BGR",
+    "countryName": "Bulgaria",
     "countryIso2": null,
     "cpv": [
      "09100000",
@@ -963,103 +819,165 @@
     "sectors": [
      "energia"
     ],
-    "published": "2026-12-04",
-    "deadline": "2027-01-22",
-    "value": null,
+    "published": "2026-12-07",
+    "deadline": "",
+    "value": 35000,
     "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843199-2026"
+    "url": "https://ted.europa.eu/es/notice/-/detail/846944-2026"
    },
    {
-    "id": "843192-2026",
-    "title": "Suiza – Cables de alta tensión – Herstellung, Lieferung, Montage und Prüfung 220 kV HS-Kabelanlage im UW Laufenburg",
-    "buyer": "Swissgrid AG - Asset & Maintenance",
-    "country": "CHE",
-    "countryName": "Suiza",
-    "countryIso2": "CH",
+    "id": "847232-2026",
+    "title": "Alemania – Gasolinas especiales – Lieferung von Sonderkraftstoffen und Biokettenöl",
+    "buyer": "Staatsbetrieb Sachsenforst - Geschäftsleitung",
+    "country": "DEU",
+    "countryName": "Alemania",
+    "countryIso2": "DE",
     "cpv": [
-     "31321300",
-     "31321300",
-     "31300000"
+     "09222000",
+     "09211000",
+     "09222000"
     ],
     "sectors": [
      "energia"
     ],
-    "published": "2026-12-04",
-    "deadline": "2027-01-29",
+    "published": "2026-12-07",
+    "deadline": "2026-12-15",
     "value": null,
     "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843192-2026"
+    "url": "https://ted.europa.eu/es/notice/-/detail/847232-2026"
    },
    {
-    "id": "843866-2026",
-    "title": "España – Servicios complementarios para el transporte aéreo – Servicio De Soporte A Fuerzas Y Cuerpos De Seguridad Del Estado Para El Control De Pasaportes Previsto Por El Reglamento (Ue) 2017/2226.",
-    "buyer": "Aena. Consejo de Administración",
-    "country": "ESP",
-    "countryName": "España",
+    "id": "847532-2026",
+    "title": "Letonia – Material de iluminación y lámparas eléctricas – Telpu apgaismojuma ierīkošana “Daugavpils Sporta skolas” vajadzībām Kandavas ielā 17A, Daugavpilī",
+    "buyer": "Daugavpils valstspilsētas pašvaldība",
+    "country": "LVA",
+    "countryName": "Letonia",
     "countryIso2": null,
     "cpv": [
-     "63730000",
-     "63730000",
-     "63730000"
+     "31500000",
+     "31500000"
     ],
     "sectors": [
-     "transporte"
+     "energia"
     ],
-    "published": "2026-12-04",
-    "deadline": "2026-12-09",
-    "value": 27163955.76,
+    "published": "2026-12-07",
+    "deadline": "2026-12-21",
+    "value": null,
     "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843866-2026"
+    "url": "https://ted.europa.eu/es/notice/-/detail/847532-2026"
    },
    {
-    "id": "843012-2026",
-    "title": "Chequia – Autobuses de servicio público – Dodávka elektrobusu kategorie 8-10 m pro MHD Tábor",
-    "buyer": "COMETT PLUS, spol. s r.o.",
-    "country": "CZE",
-    "countryName": "Chequia",
+    "id": "847419-2026",
+    "title": "Alemania – Cables de baja y media tensión – Rahmenvertrag Kabelversorgung Elektrizitätsnetz 2027-2033",
+    "buyer": "Stadtwerke Heidelberg GmbH",
+    "country": "DEU",
+    "countryName": "Alemania",
+    "countryIso2": "DE",
+    "cpv": [
+     "31321200",
+     "31321210",
+     "31321220"
+    ],
+    "sectors": [
+     "energia"
+    ],
+    "published": "2026-12-07",
+    "deadline": "2027-01-04",
+    "value": null,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847419-2026"
+   },
+   {
+    "id": "846956-2026",
+    "title": "Polonia – Instalación solar – Budowa instalacji fotowoltaicznych na terenie PGE Zielona Góra S.A. – ETAP II",
+    "buyer": "PGE Zielona Góra S.A.",
+    "country": "POL",
+    "countryName": "Polonia",
+    "countryIso2": null,
+    "cpv": [
+     "09332000",
+     "09332000"
+    ],
+    "sectors": [
+     "energia"
+    ],
+    "published": "2026-12-07",
+    "deadline": "2027-01-05",
+    "value": null,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/846956-2026"
+   },
+   {
+    "id": "847213-2026",
+    "title": "Polonia – Autobuses de servicio público – ZAKUP 10 SZT. NOWYCH ZEROEMISYJNYCH AUTOBUSÓW MIEJSKICH KLASY MEGA (EV) WRAZ Z NIEZBĘDNĄ INFRASTRUKTURĄ DO ICH ŁADOWANIA W STANDARDZIE PLUG-IN, STANOWIĄCYM INTEGRALNĄ CZĘŚĆ PROJEKTU PN. „ZAKUP AUTOBUSÓW ZEROEMISYJNYCH – GMINA MIASTO CZĘSTOCHOWA”",
+    "buyer": "Miejskie Przedsiębiorstwo Komunikacyjne w Częstochowie S.A.",
+    "country": "POL",
+    "countryName": "Polonia",
     "countryIso2": null,
     "cpv": [
      "34121100",
-     "34144910",
-     "34121100"
+     "34121400",
+     "34144910"
     ],
     "sectors": [
+     "energia",
      "transporte"
     ],
-    "published": "2026-12-04",
-    "deadline": "",
-    "value": 7316205,
-    "currency": "CZK",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843012-2026"
+    "published": "2026-12-07",
+    "deadline": "2027-01-11",
+    "value": null,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847213-2026"
    },
    {
-    "id": "843715-2026",
-    "title": "Suecia – Servicios de transformación de vehículos – Påbyggnadsarbeten småbilar",
-    "buyer": "Räddningstjänsten Fyrbodal",
-    "country": "SWE",
-    "countryName": "Suecia",
+    "id": "847537-2026",
+    "title": "Macedonia del Norte – Derivados del petróleo, combustibles, electricidad y otras fuentes de energía – Oil and oil derivatives according to specification lists",
+    "buyer": "JP Vodovod i Kanalizacija Skopje",
+    "country": "MKD",
+    "countryName": "MKD",
     "countryIso2": null,
     "cpv": [
-     "50117100",
-     "50117100",
-     "34114000"
+     "09000000",
+     "09000000",
+     "09000000"
     ],
     "sectors": [
-     "transporte"
+     "energia"
     ],
-    "published": "2026-12-04",
-    "deadline": "",
-    "value": 4000000,
-    "currency": "SEK",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843715-2026"
+    "published": "2026-12-07",
+    "deadline": "2027-01-11",
+    "value": null,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847537-2026"
    },
    {
-    "id": "843093-2026",
-    "title": "Italia – Servicios de transporte por la vía pública – PROCEDURA APERTA SOPRA SOGLIA EUROPEA PER IL SERVIZIO DI RITIRO E TRASPORTO DEI CAMPIONI EMATICI PER LO SCREENING NEONATALE",
-    "buyer": "AZIENDA OSPEDALIERO-UNIVERSITARIA “Renato Dulbecco”",
-    "country": "ITA",
-    "countryName": "Italia",
-    "countryIso2": "IT",
+    "id": "846828-2026",
+    "title": "Polonia – Material médico fungible – Sukcesywna dostawa materiałów medycznych dla oddziałów szpitalnych Specjalistycznego Szpitala im. dra Alfreda Sokołowskiego w Wałbrzychu",
+    "buyer": "Specjalistyczny Szpital im. dra Alfreda Sokołowskiego",
+    "country": "POL",
+    "countryName": "Polonia",
+    "countryIso2": null,
+    "cpv": [
+     "33140000",
+     "33140000",
+     "33140000"
+    ],
+    "sectors": [
+     "energia"
+    ],
+    "published": "2026-12-07",
+    "deadline": "2027-01-12",
+    "value": null,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/846828-2026"
+   },
+   {
+    "id": "847276-2026",
+    "title": "Chequia – Servicios de transporte por la vía pública – Zajištění provozu MHD v České Lípě v letech 2029-2039",
+    "buyer": "Město Česká Lípa",
+    "country": "CZE",
+    "countryName": "Chequia",
+    "countryIso2": null,
     "cpv": [
      "60112000",
      "60112000"
@@ -1067,80 +985,394 @@
     "sectors": [
      "transporte"
     ],
-    "published": "2026-12-04",
-    "deadline": "",
-    "value": 3168000,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843093-2026"
+    "published": "2026-12-07",
+    "deadline": "2027-01-13",
+    "value": 1110500000,
+    "currency": "CZK",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847276-2026"
    },
    {
-    "id": "843680-2026",
-    "title": "Eslovaquia – Contenedores para agua – DNS - prenájom sanitárnych kontajnerov, chemických WC a hygienických zariadení",
-    "buyer": "Ministerstvo obrany Slovenskej republiky",
+    "id": "846792-2026",
+    "title": "Francia – Mobiliario urbano – FOURNITURE ET POSE DE MOBILIER URBAIN",
+    "buyer": "CAP Territoires (60)",
+    "country": "FRA",
+    "countryName": "Francia",
+    "countryIso2": "FR",
+    "cpv": [
+     "34928400",
+     "34928400",
+     "34928400"
+    ],
+    "sectors": [
+     "transporte"
+    ],
+    "published": "2026-12-07",
+    "deadline": "2026-12-21",
+    "value": 92000000,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/846792-2026"
+   },
+   {
+    "id": "847726-2026",
+    "title": "Dinamarca – Transporte no regular de pasajeros – Udbud af visiteret kørsel",
+    "buyer": "HØJE-TAASTRUP KOMMUNE",
+    "country": "DNK",
+    "countryName": "Dinamarca",
+    "countryIso2": null,
+    "cpv": [
+     "60140000",
+     "60140000",
+     "60140000"
+    ],
+    "sectors": [
+     "transporte"
+    ],
+    "published": "2026-12-07",
+    "deadline": "",
+    "value": 68369240,
+    "currency": "DKK",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847726-2026"
+   },
+   {
+    "id": "847738-2026",
+    "title": "Suecia – Barrederas viales – Maskinsopning",
+    "buyer": "Ängelholms kommun",
+    "country": "SWE",
+    "countryName": "Suecia",
+    "countryIso2": null,
+    "cpv": [
+     "34921100",
+     "34921100"
+    ],
+    "sectors": [
+     "transporte"
+    ],
+    "published": "2026-12-07",
+    "deadline": "2027-01-23",
+    "value": 17000000,
+    "currency": "SEK",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847738-2026"
+   },
+   {
+    "id": "846804-2026",
+    "title": "Irlanda – Servicios chárter – RFT for the provision of Charter Flights and Associated Support Services for the purpose of Return Operations",
+    "buyer": "Department of Justice Home Affairs and Migration",
+    "country": "IRL",
+    "countryName": "Irlanda",
+    "countryIso2": null,
+    "cpv": [
+     "60423000",
+     "63516000",
+     "63700000"
+    ],
+    "sectors": [
+     "transporte"
+    ],
+    "published": "2026-12-07",
+    "deadline": "2026-12-17",
+    "value": 14000000,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/846804-2026"
+   },
+   {
+    "id": "847072-2026",
+    "title": "España – Servicios de eliminación de malezas – Servicio de control de vegetación, mantenimiento de drenajes y cerramientos en la red de Metrovalencia.",
+    "buyer": "Gerencia de Ferrocarrils de la Generalitat Valenciana",
+    "country": "ESP",
+    "countryName": "España",
+    "countryIso2": null,
+    "cpv": [
+     "77312100",
+     "34928100",
+     "77340000"
+    ],
+    "sectors": [
+     "transporte"
+    ],
+    "published": "2026-12-07",
+    "deadline": "2027-01-18",
+    "value": 11949903.52,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847072-2026"
+   },
+   {
+    "id": "847407-2026",
+    "title": "Finlandia – Servicios de transporte (excluido el transporte de residuos) – JÄLKI-ILMOITUS: Vammaisten työ- ja päivätoimintakuljetukset 2026",
+    "buyer": "Vantaan ja Keravan hyvinvointialue",
+    "country": "FIN",
+    "countryName": "Finlandia",
+    "countryIso2": null,
+    "cpv": [
+     "60000000",
+     "60100000",
+     "60120000"
+    ],
+    "sectors": [
+     "transporte"
+    ],
+    "published": "2026-12-07",
+    "deadline": "",
+    "value": 9600000,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847407-2026"
+   },
+   {
+    "id": "846941-2026",
+    "title": "Rumanía – Partes y accesorios para vehículos y sus motores – Acord-cadru de furnizare piese de schimb de origine pentru autovehicule - 2025",
+    "buyer": "DIRECTIA ASIGURARE LOGISTICA INTEGRATA",
+    "country": "ROU",
+    "countryName": "Rumanía",
+    "countryIso2": null,
+    "cpv": [
+     "34300000",
+     "34300000",
+     "34300000"
+    ],
+    "sectors": [
+     "transporte"
+    ],
+    "published": "2026-12-07",
+    "deadline": "",
+    "value": 5600000,
+    "currency": "RON",
+    "url": "https://ted.europa.eu/es/notice/-/detail/846941-2026"
+   },
+   {
+    "id": "847595-2026",
+    "title": "Suecia – Equipos de transporte y productos auxiliares – Cyklar, service och reparationer",
+    "buyer": "Landskrona kommun",
+    "country": "SWE",
+    "countryName": "Suecia",
+    "countryIso2": null,
+    "cpv": [
+     "34000000",
+     "34422000",
+     "34431000"
+    ],
+    "sectors": [
+     "transporte"
+    ],
+    "published": "2026-12-07",
+    "deadline": "2027-01-22",
+    "value": 4800000,
+    "currency": "SEK",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847595-2026"
+   },
+   {
+    "id": "847692-2026",
+    "title": "Eslovaquia – Material médico fungible – DNS - Chemikálie a spotrebný laboratórny materiál",
+    "buyer": "Univerzita Pavla Jozefa Šafárika v Košiciach",
     "country": "SVK",
     "countryName": "Eslovaquia",
     "countryIso2": null,
     "cpv": [
-     "44613500",
-     "60000000",
-     "85142300"
+     "33140000",
+     "33141625",
+     "33790000"
     ],
     "sectors": [
      "transporte",
      "industria"
     ],
-    "published": "2026-12-04",
+    "published": "2026-12-07",
     "deadline": "",
-    "value": 2916666.67,
+    "value": 4048264.28,
     "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843680-2026"
+    "url": "https://ted.europa.eu/es/notice/-/detail/847692-2026"
    },
    {
-    "id": "843792-2026",
-    "title": "España – Automóviles de policía – Arrendamiento sin opción de compra de cuarenta y dos vehículos nuevos totalmente equipados con destino a la Policía Local y los/las agentes de movilidad del Excmo. Ayuntamiento de Castellón de la Plana, dividido en nueve lotes",
-    "buyer": "Junta de Gobierno del Ayuntamiento de Castellón de la Plana",
+    "id": "846781-2026",
+    "title": "Suecia – Vehículos especiales – Inspektionsbuss 2027",
+    "buyer": "Tyresö kommun",
+    "country": "SWE",
+    "countryName": "Suecia",
+    "countryIso2": null,
+    "cpv": [
+     "34114000",
+     "34140000",
+     "34144000"
+    ],
+    "sectors": [
+     "transporte"
+    ],
+    "published": "2026-12-07",
+    "deadline": "",
+    "value": 4000000,
+    "currency": "SEK",
+    "url": "https://ted.europa.eu/es/notice/-/detail/846781-2026"
+   },
+   {
+    "id": "847004-2026",
+    "title": "Rumanía – Servicios de reparación y mantenimiento de vehículos de motor y equipo asociado – Servicii de revizii, întreţinere, reparaţii, inspecții tehnice periodice și furnizare piese de schimb pentru autovehiculele din dotarea Inspectoratului de Poliţie Judeţean Mureş",
+    "buyer": "Inspectoratul de Politie Judetean Mures",
+    "country": "ROU",
+    "countryName": "Rumanía",
+    "countryIso2": null,
+    "cpv": [
+     "50110000",
+     "50110000",
+     "50110000"
+    ],
+    "sectors": [
+     "transporte"
+    ],
+    "published": "2026-12-07",
+    "deadline": "",
+    "value": 3493954.46,
+    "currency": "RON",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847004-2026"
+   },
+   {
+    "id": "847550-2026",
+    "title": "Italia – Vehículos de recogida de basuras – GARA EUROPEA A PROCEDURA APERTA PER L’AFFIDAMENTO DELLA FORNITURA DI UN SISTEMA INTEGRATO PER LA RACCOLTA DIFFERENZIATA DEL VETRO, COMPRENSIVO DI CONTENITORI STRADALI, DISPOSITIVI DI MONITORAGGIO, SISTEMA INFORMATICO, AUTOCARRI ALLESTITI, FULL SERVICE E RICONDIZIONAMENTO DI ATTREZZATURE ESISTENTI – TERRITORIO DELL’ISOLA D’ELBA",
+    "buyer": "ESA S.p.A.",
+    "country": "ITA",
+    "countryName": "Italia",
+    "countryIso2": "IT",
+    "cpv": [
+     "34144511",
+     "34144511"
+    ],
+    "sectors": [
+     "transporte"
+    ],
+    "published": "2026-12-07",
+    "deadline": "2027-01-25",
+    "value": 3016056,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847550-2026"
+   },
+   {
+    "id": "847488-2026",
+    "title": "Suecia – Cargadoras sobre ruedas – Hjullastare TK 157",
+    "buyer": "Skellefteå kommun",
+    "country": "SWE",
+    "countryName": "Suecia",
+    "countryIso2": null,
+    "cpv": [
+     "34144710",
+     "34144710",
+     "43261100"
+    ],
+    "sectors": [
+     "transporte",
+     "industria"
+    ],
+    "published": "2026-12-07",
+    "deadline": "2027-01-22",
+    "value": 3000000,
+    "currency": "SEK",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847488-2026"
+   },
+   {
+    "id": "847018-2026",
+    "title": "España – Repuestos para vehículos de transporte de mercancías, camionetas y automóviles – Suministro de piezas de recambio para el mantenimiento preventivo y correctivo de los vehículos destinados a la limpieza de viales, tales como barredoras, fregadoras y/o decapadoras de aceras.",
+    "buyer": "Comisión Ejecutiva de la Limpieza Pública y Protección Ambiental Sociedad Anónima Municipal (LIPASAM)",
     "country": "ESP",
     "countryName": "España",
     "countryIso2": null,
     "cpv": [
-     "34114200",
-     "34114200",
-     "34114200"
+     "34330000",
+     "34330000",
+     "34330000"
     ],
     "sectors": [
      "transporte"
     ],
-    "published": "2026-12-04",
-    "deadline": "2027-01-04",
-    "value": 2804400,
+    "published": "2026-12-07",
+    "deadline": "2027-01-12",
+    "value": 2734400,
     "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843792-2026"
+    "url": "https://ted.europa.eu/es/notice/-/detail/847018-2026"
    },
    {
-    "id": "843882-2026",
-    "title": "Países Bajos – Buques y barcos – De Levering van werkondersteuningsvaartuigen",
-    "buyer": "Ministerie van Defensie",
-    "country": "NLD",
-    "countryName": "Países Bajos",
-    "countryIso2": "NL",
+    "id": "846910-2026",
+    "title": "Italia – Servicios de almacenamiento y depósito – PROCEDURA APERTA PER L’AFFIDAMENTO DEL SERVIZIO DI LOGISTICA INTEGRATA IN OUTSOURCING DEL MAGAZZINO ECONOMALE, INCLUSIVO DI MESSA A DISPOSIZIONE DELLA STRUTTURA LOGISTICA E DELLA GESTIONE OPERATIVA, PER 72 MESI, OCCORRENTE ALL’ASST DI CREMA",
+    "buyer": "ASST DI CREMA",
+    "country": "ITA",
+    "countryName": "Italia",
+    "countryIso2": "IT",
     "cpv": [
-     "34500000",
-     "34511100",
-     "34513000"
+     "63120000",
+     "60300000",
+     "60300000"
     ],
     "sectors": [
      "transporte"
     ],
-    "published": "2026-12-04",
-    "deadline": "2027-03-02",
-    "value": 2677686,
+    "published": "2026-12-07",
+    "deadline": "",
+    "value": 2681403,
     "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843882-2026"
+    "url": "https://ted.europa.eu/es/notice/-/detail/846910-2026"
    },
    {
-    "id": "843397-2026",
-    "title": "Italia – Autobuses de servicio público – Affidamento dell'appalto per la “Fornitura di n. 7 autobus di Classe III, a 2 porte, alimentati a gas naturale compresso EURO 6 (METANO CNG), lunghezza da 11,90 mt a 12,10 mt” – SALVATORE LUMIA S.R.L. Intervento finanziato a valere sulle risorse assegnate nell'ambito della programmazione di cui al D.M. n. 81/2020 e al D.M. n. 445/2025, per il periodo 2024-2028.",
-    "buyer": "Salvatore Lumia S.r.l.",
+    "id": "847485-2026",
+    "title": "Eslovaquia – Servicios de reparación y mantenimiento – Revízie, opravy a renovácie stanov",
+    "buyer": "Ministerstvo obrany Slovenskej republiky",
+    "country": "SVK",
+    "countryName": "Eslovaquia",
+    "countryIso2": null,
+    "cpv": [
+     "50000000",
+     "50532000",
+     "60000000"
+    ],
+    "sectors": [
+     "transporte"
+    ],
+    "published": "2026-12-07",
+    "deadline": "",
+    "value": 1751244.72,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847485-2026"
+   },
+   {
+    "id": "847616-2026",
+    "title": "Italia – Equipo de salvamento y emergencia – GARA EUROPEA A PROCEDURA APERTA TELEMATICA AI SENSI DELL’ART. 71 ED ART. 59 D.LGS. 36/2023, FINALIZZATA ALLA SOTTOSCRIZIONE DI UN ACCORDO QUADRO PER LA FORNITURA DI MATERIALE DIDATTICO PER LA FORMAZIONE IN AMBITO SALUTE, COMPRENSIVA DI TRASPORTO E CONSEGNA, PER LE STRUTTURE DELL’ASSOCIAZIONE DELLA CROCE ROSSA ITALIANA – OdV",
+    "buyer": "Associazione della Croce Rossa Italiana OdV",
+    "country": "ITA",
+    "countryName": "Italia",
+    "countryIso2": "IT",
+    "cpv": [
+     "35112000",
+     "34152000",
+     "34152000"
+    ],
+    "sectors": [
+     "transporte"
+    ],
+    "published": "2026-12-07",
+    "deadline": "2027-01-07",
+    "value": 1398000,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847616-2026"
+   },
+   {
+    "id": "847283-2026",
+    "title": "Portugal – Vehículos para desperdicios – Concurso Público com publicação no JOUE para a aquisição de Viaturas para Recolha Seletiva",
+    "buyer": "GESAMB - Gestão Ambiental e de Resíduos, EIM",
+    "country": "PRT",
+    "countryName": "Portugal",
+    "countryIso2": "PT",
+    "cpv": [
+     "34144510",
+     "34144510",
+     "34144510"
+    ],
+    "sectors": [
+     "transporte"
+    ],
+    "published": "2026-12-07",
+    "deadline": "2027-01-19",
+    "value": 1187750,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847283-2026"
+   },
+   {
+    "id": "847106-2026",
+    "title": "Italia – Autobuses de servicio público – Affidamento dell'appalto per la “Fornitura di n. 02 autobus nuovi di fabbrica per trasporto pubblico locale urbano, classe di lunghezza Corto, Classe I, a trazione elettrica, avente lunghezza compresa tra 7,51 m e 8,00 m” – PATTITOUR S.R.L. Interventi a valere sulle risorse assegnate nell’ambito della programmazione di cui al D.M. n. 81/2020 e al D.M. n. 445/2025, per il periodo 2024-2028.",
+    "buyer": "PATTITOUR S.R.L.",
     "country": "ITA",
     "countryName": "Italia",
     "countryIso2": "IT",
@@ -1151,80 +1383,410 @@
     "sectors": [
      "transporte"
     ],
-    "published": "2026-12-04",
-    "deadline": "2026-12-18",
-    "value": 2030000,
+    "published": "2026-12-07",
+    "deadline": "2026-12-21",
+    "value": 840000,
     "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843397-2026"
+    "url": "https://ted.europa.eu/es/notice/-/detail/847106-2026"
    },
    {
-    "id": "843323-2026",
-    "title": "Rumanía – Servicios de reparación, mantenimiento y servicios asociados de vehículos y equipo conexo – Servicii de intretinere, constatare/diagnosticare, reglari si reparatii inclusiv furnizare de piese de schimb si materiale de exploatare pentru remorci si semiremorci: Lot 1 – METAL VURAIC B 83 FUI, Lot 2 – Semiremorca LANGENDORF SKS-HS, Lot 3 – Semiremorca B 83 FRS, Lot 4 – Semiremorca MAX TRAILER FS43 – B 106 ZSP, Lot 5 – Remorca HUMBAUR HTD 30",
-    "buyer": "COMPANIA NATIONALA DE ADMINISTRARE A INFRASTRUCTURII RUTIERE S.A.",
+    "id": "847010-2026",
+    "title": "Rumanía – Contenedores móviles para usos especiales – Contract de furnizare a produsului ”container pentru creșterea capacității de efort fizic” din cadrul proiectului „Enhancing the intervention skills of professional firefighters” ROMD00073 - EnIS'', finanțat prin Programul de cooperare transfrontalieră lnterreg NEXT România- Republica Moldova – cod proiect ROMD00073",
+    "buyer": "Inspectoratul pentru Situatii de Urgenta \"General Eremia Grigorescu\" al judetului Galati",
     "country": "ROU",
     "countryName": "Rumanía",
     "countryIso2": null,
     "cpv": [
-     "50100000",
-     "50100000",
-     "34300000"
+     "34221000",
+     "34221000"
     ],
     "sectors": [
      "transporte"
     ],
-    "published": "2026-12-04",
-    "deadline": "2027-01-18",
-    "value": 1707359.15,
+    "published": "2026-12-07",
+    "deadline": "2026-12-28",
+    "value": 780165,
     "currency": "RON",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843323-2026"
+    "url": "https://ted.europa.eu/es/notice/-/detail/847010-2026"
    },
    {
-    "id": "843100-2026",
-    "title": "Croacia – Mobiliario (incluido el de oficina), complementos de mobiliario, aparatos electrodomésticos (excluida la iluminación) y productos de limpieza – Opremanje Centra gaming industrije (faza 1)",
-    "buyer": "Regionalni koordinator Sisačko-moslavačke županije",
-    "country": "HRV",
-    "countryName": "Croacia",
+    "id": "846955-2026",
+    "title": "Polonia – Vehículos de emergencia – dostawa 1 szt. nowego kompletnego zabudowanego ambulansu sanitarnego o DMC powyżej 3,5 t – z napędem 4x4, z podstawowym wyposażeniem",
+    "buyer": "KRAKOWSKIE POGOTOWIE RATUNKOWE",
+    "country": "POL",
+    "countryName": "Polonia",
     "countryIso2": null,
     "cpv": [
-     "39000000",
-     "39000000",
-     "39000000"
+     "34114100",
+     "34114100"
+    ],
+    "sectors": [
+     "transporte"
+    ],
+    "published": "2026-12-07",
+    "deadline": "",
+    "value": 509998.5,
+    "currency": "PLN",
+    "url": "https://ted.europa.eu/es/notice/-/detail/846955-2026"
+   },
+   {
+    "id": "846859-2026",
+    "title": "Irlanda – Servicios de eventos – AU3993F - Audio-Visual, Lighting, Staging and Event Management Services at Trinity College Dublin",
+    "buyer": "Education Procurement Service (EPS)",
+    "country": "IRL",
+    "countryName": "Irlanda",
+    "countryIso2": null,
+    "cpv": [
+     "79952000",
+     "32321200",
+     "32320000"
     ],
     "sectors": [
      "transporte",
      "tech"
     ],
-    "published": "2026-12-04",
-    "deadline": "2027-01-04",
-    "value": 1512000,
+    "published": "2026-12-07",
+    "deadline": "2027-01-25",
+    "value": 500000,
     "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843100-2026"
+    "url": "https://ted.europa.eu/es/notice/-/detail/846859-2026"
    },
    {
-    "id": "843519-2026",
-    "title": "Polonia – Vehículos para desperdicios – Dostawa fabrycznie nowych samochodów ciężarowych (podwozia tej samej marki) - typu śmieciarka i hakowiec do obsługi Punktu Selektywnej Zbiórki Odpadów Komunalnych (...)",
-    "buyer": "Gmina Starachowice",
-    "country": "POL",
-    "countryName": "Polonia",
-    "countryIso2": null,
+    "id": "847620-2026",
+    "title": "Italia – Vehículos de recogida de basuras – PROCEDURA APERTA PER L'AFFIDAMENTO DELLA FORNITURA DI N. 6 AUTOCARRI DA 35 Q.LI NUOVI DI FABBRICA ALLESTITI CON MINI-COMPATTATORE DA 5 MC PER LA RACCOLTA E IL TRASPORTO DEI RIFIUTI COMPRENSIVA DI FINANZIAMENTO MEDIANTE CONTRATTO DI LEASING FINANZIARIO.",
+    "buyer": "Alea Ambiente",
+    "country": "ITA",
+    "countryName": "Italia",
+    "countryIso2": "IT",
     "cpv": [
-     "34144510",
-     "34144750",
-     "34144510"
+     "34144511",
+     "34144511"
     ],
     "sectors": [
      "transporte"
     ],
-    "published": "2026-12-04",
-    "deadline": "2027-01-13",
-    "value": 1469250,
-    "currency": "PLN",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843519-2026"
+    "published": "2026-12-07",
+    "deadline": "",
+    "value": 495000,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847620-2026"
    },
    {
-    "id": "843137-2026",
-    "title": "Eslovaquia – Equipo de catering – Kuchynské stroje a zariadenia - DNS",
-    "buyer": "Ministerstvo obrany Slovenskej republiky",
+    "id": "846940-2026",
+    "title": "Chequia – Trabajos de construcción – Realizace protipovodňových opatření města Brna - Etapy IX,X,XI – výběr zhotovitele",
+    "buyer": "statutární město Brno",
+    "country": "CZE",
+    "countryName": "Chequia",
+    "countryIso2": null,
+    "cpv": [
+     "45000000",
+     "45233162",
+     "45247230"
+    ],
+    "sectors": [
+     "industria"
+    ],
+    "published": "2026-12-07",
+    "deadline": "2026-12-22",
+    "value": 2970000000,
+    "currency": "CZK",
+    "url": "https://ted.europa.eu/es/notice/-/detail/846940-2026"
+   },
+   {
+    "id": "846961-2026",
+    "title": "Irlanda – Productos de limpieza – FCL033F Single Supplier Framework Agreement for the supply of Cleaning, Paper, Personal Hygiene and Period Equality Products",
+    "buyer": "The Office of Government Procurement",
+    "country": "IRL",
+    "countryName": "Irlanda",
+    "countryIso2": null,
+    "cpv": [
+     "39830000",
+     "33760000",
+     "33761000"
+    ],
+    "sectors": [
+     "industria"
+    ],
+    "published": "2026-12-07",
+    "deadline": "",
+    "value": 150000000,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/846961-2026"
+   },
+   {
+    "id": "847277-2026",
+    "title": "Chequia – Guijarros – Kamenivo pro letní a zimní údržbu pro Správu a údržbu silnic Pardubického kraje",
+    "buyer": "Správa a údržba silnic Pardubického kraje",
+    "country": "CZE",
+    "countryName": "Chequia",
+    "countryIso2": null,
+    "cpv": [
+     "14212120",
+     "14212300",
+     "14212000"
+    ],
+    "sectors": [
+     "industria"
+    ],
+    "published": "2026-12-07",
+    "deadline": "",
+    "value": 130000000,
+    "currency": "CZK",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847277-2026"
+   },
+   {
+    "id": "846975-2026",
+    "title": "Suecia – Servicio municipal de salud – Läkemedelsautomater",
+    "buyer": "Växjö kommun",
+    "country": "SWE",
+    "countryName": "Suecia",
+    "countryIso2": null,
+    "cpv": [
+     "85323000",
+     "33100000",
+     "42933000"
+    ],
+    "sectors": [
+     "industria"
+    ],
+    "published": "2026-12-07",
+    "deadline": "",
+    "value": 16000000,
+    "currency": "SEK",
+    "url": "https://ted.europa.eu/es/notice/-/detail/846975-2026"
+   },
+   {
+    "id": "847348-2026",
+    "title": "Noruega – Maquinaria de ingeniería civil – Hire of machines",
+    "buyer": "Oslo kommune v/ Vann- og avløpsetaten",
+    "country": "NOR",
+    "countryName": "Noruega",
+    "countryIso2": null,
+    "cpv": [
+     "43310000",
+     "43261000",
+     "43132200"
+    ],
+    "sectors": [
+     "industria"
+    ],
+    "published": "2026-12-07",
+    "deadline": "",
+    "value": 15000000,
+    "currency": "NOK",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847348-2026"
+   },
+   {
+    "id": "847013-2026",
+    "title": "Suecia – Maquinaria para el movimiento de tierras y la excavación, y sus partes – Grävmaskiner inkl. förare",
+    "buyer": "Orust kommun",
+    "country": "SWE",
+    "countryName": "Suecia",
+    "countryIso2": null,
+    "cpv": [
+     "43200000",
+     "43200000",
+     "45112000"
+    ],
+    "sectors": [
+     "industria"
+    ],
+    "published": "2026-12-07",
+    "deadline": "",
+    "value": 10000000,
+    "currency": "SEK",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847013-2026"
+   },
+   {
+    "id": "847280-2026",
+    "title": "Francia – Trabajos a pie de obra – TRAVAUX ET ENTRETIEN DES BATIMENTS COMMUNAUX",
+    "buyer": "Ville de Manosque",
+    "country": "FRA",
+    "countryName": "Francia",
+    "countryIso2": "FR",
+    "cpv": [
+     "45113000",
+     "45113000",
+     "45113000"
+    ],
+    "sectors": [
+     "industria"
+    ],
+    "published": "2026-12-07",
+    "deadline": "2027-01-07",
+    "value": 6400000,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847280-2026"
+   },
+   {
+    "id": "847275-2026",
+    "title": "Chequia – Instalaciones de aire acondicionado – Snížení energetické náročnosti gastroprovozu - Základní škola Soběslav, Komenského 20 – dodávka vzduchotechniky",
+    "buyer": "Základní škola Soběslav, Komenského 20",
+    "country": "CZE",
+    "countryName": "Chequia",
+    "countryIso2": null,
+    "cpv": [
+     "42512000",
+     "45331000",
+     "45000000"
+    ],
+    "sectors": [
+     "industria"
+    ],
+    "published": "2026-12-07",
+    "deadline": "2026-12-18",
+    "value": 4409875,
+    "currency": "CZK",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847275-2026"
+   },
+   {
+    "id": "846825-2026",
+    "title": "España – Intercambiadores de calor, equipos de aire acondicionado y refrigeración y aparatos para filtrar – SUMINISTRO DE FILTROS PARA LOS CLIMATIZADORES NO CRÍTICOS DEL HOSPITAL UNIVERSITARIO 12 DE OCTUBRE, CENTROS DE ESPECIALIDADES ADSCRITOS Y CENTRO DE ACTIVIDADES AMBULATORIAS”",
+    "buyer": "SERVICIO MADRILEÑO DE SALUD-HOSPITAL UNIVERSITARIO 12 DE OCTUBRE",
+    "country": "ESP",
+    "countryName": "España",
+    "countryIso2": null,
+    "cpv": [
+     "42510000",
+     "42510000"
+    ],
+    "sectors": [
+     "industria"
+    ],
+    "published": "2026-12-07",
+    "deadline": "2026-12-14",
+    "value": 3487290,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/846825-2026"
+   },
+   {
+    "id": "847680-2026",
+    "title": "Rumanía – Desinfectantes – Achizitie produse DETERGENTI, DEZINFECTANTI Sl MATERIALE CURATENIE Sl IGIENA, pentru Spitalul Municipal Odorheiu Secuiesc",
+    "buyer": "Spitalul Municipal Odorheiu Secuiesc",
+    "country": "ROU",
+    "countryName": "Rumanía",
+    "countryIso2": null,
+    "cpv": [
+     "24455000",
+     "24455000",
+     "24455000"
+    ],
+    "sectors": [
+     "industria"
+    ],
+    "published": "2026-12-07",
+    "deadline": "",
+    "value": 1396600,
+    "currency": "RON",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847680-2026"
+   },
+   {
+    "id": "846855-2026",
+    "title": "España – Herramientas manuales – SUMINISTRO DE ÚTILES DE FERRETERÍA, HERRAMIENTAS, EQUIPOS DE MAQUINARÍA, TORNILLERÍA y CARPAS Y SUS ACCESORIOS",
+    "buyer": "CANAL DE ISABEL II, S.A., M.P.",
+    "country": "ESP",
+    "countryName": "España",
+    "countryIso2": null,
+    "cpv": [
+     "44511000",
+     "44316000",
+     "43830000"
+    ],
+    "sectors": [
+     "industria"
+    ],
+    "published": "2026-12-07",
+    "deadline": "2026-12-21",
+    "value": 736678.43,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/846855-2026"
+   },
+   {
+    "id": "847530-2026",
+    "title": "Lituania – Instalaciones de calderas – 2026-VKJ-155-Suodžių pūstuvų atsarginės dalys bei aptarnavimo paslaugos",
+    "buyer": "UAB Ignitis grupės paslaugų centras (PV)",
+    "country": "LTU",
+    "countryName": "Lituania",
+    "countryIso2": null,
+    "cpv": [
+     "42160000",
+     "42160000"
+    ],
+    "sectors": [
+     "industria"
+    ],
+    "published": "2026-12-07",
+    "deadline": "",
+    "value": 600000,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847530-2026"
+   },
+   {
+    "id": "847067-2026",
+    "title": "España – Cloradores – Suministro de dieciocho (18) equipos de generación de hipoclorito sódico in situ mediante electrólisis y tres (3) filtros de eliminación de hierro y manganeso para el tratamiento del agua para el servicio de agua en alta, para la empresa Agua y Residuos del Campo de Gibraltar Sociedad Anónima (ARCGISA).",
+    "buyer": "Consejería Delegada de Agua y Residuos del Campo de Gibraltar, S.A. (ARCGISA)",
+    "country": "ESP",
+    "countryName": "España",
+    "countryIso2": null,
+    "cpv": [
+     "42993100",
+     "42993100"
+    ],
+    "sectors": [
+     "industria"
+    ],
+    "published": "2026-12-07",
+    "deadline": "2026-12-23",
+    "value": 458399.85,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847067-2026"
+   },
+   {
+    "id": "846819-2026",
+    "title": "Países Bajos – Señales y artículos conexos – Bewegwijzering Camp New Amsterdam",
+    "buyer": "Ministerie van Defensie",
+    "country": "NLD",
+    "countryName": "Países Bajos",
+    "countryIso2": "NL",
+    "cpv": [
+     "44423400",
+     "34928470",
+     "34928471"
+    ],
+    "sectors": [
+     "transporte",
+     "industria"
+    ],
+    "published": "2026-12-07",
+    "deadline": "",
+    "value": 289256,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/846819-2026"
+   },
+   {
+    "id": "847744-2026",
+    "title": "Lituania – Calderas para calefacción central – MOBILI KATILINĖ SUMŲ SAVIVALDYBEI, UKRAINA",
+    "buyer": "Viešoji įstaiga Centrinė projektų valdymo agentūra",
+    "country": "LTU",
+    "countryName": "Lituania",
+    "countryIso2": null,
+    "cpv": [
+     "44621220",
+     "44621220"
+    ],
+    "sectors": [
+     "industria"
+    ],
+    "published": "2026-12-07",
+    "deadline": "",
+    "value": 265000,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847744-2026"
+   },
+   {
+    "id": "847361-2026",
+    "title": "Eslovaquia – Equipo de catering – DNS Profesionálne gastro vybavenie kuchýň",
+    "buyer": "Úrad vlády Slovenskej republiky",
     "country": "SVK",
     "countryName": "Eslovaquia",
     "countryIso2": null,
@@ -1237,1089 +1799,573 @@
      "transporte",
      "industria"
     ],
-    "published": "2026-12-04",
+    "published": "2026-12-07",
     "deadline": "",
-    "value": 948210.83,
+    "value": 227500,
     "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843137-2026"
+    "url": "https://ted.europa.eu/es/notice/-/detail/847361-2026"
    },
    {
-    "id": "843307-2026",
-    "title": "Polonia – Ambulancias – „Ambulans medyczny, nosze główne, defibrylator”",
-    "buyer": "Wojewódzka Stacja Pogotowia Ratunkowego SP ZOZ w Zielonej Górze",
-    "country": "POL",
-    "countryName": "Polonia",
-    "countryIso2": null,
-    "cpv": [
-     "34114121",
-     "33192160",
-     "33100000"
-    ],
-    "sectors": [
-     "transporte"
-    ],
-    "published": "2026-12-04",
-    "deadline": "",
-    "value": 906818,
-    "currency": "PLN",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843307-2026"
-   },
-   {
-    "id": "843487-2026",
-    "title": "Italia – Autobuses de servicio público – Affidamento della “Fornitura di n. 3 autobus di Classe III (extraurbani), con propulsore Ibrido alimentato a gasolio (Euro 6) e lunghezza compresa tra 11,90 e 12,10 metri” – AUTOSERVIZI EMANUELE SRL. Intervento finanziato a valere sulle risorse assegnate nell’ambito della programmazione di cui al D.M. n. 81/2020 e al D.M. n. 445/2025, per il periodo 2024-2028.",
-    "buyer": "AUTOSERVIZI EMANUELE SRL",
-    "country": "ITA",
-    "countryName": "Italia",
-    "countryIso2": "IT",
-    "cpv": [
-     "34121100",
-     "34121100"
-    ],
-    "sectors": [
-     "transporte"
-    ],
-    "published": "2026-12-04",
-    "deadline": "2026-12-17",
-    "value": 800000,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843487-2026"
-   },
-   {
-    "id": "843299-2026",
-    "title": "España – Bicicletas con motor auxiliar – Sistema de préstamo de bicicletas eléctricas en el municipio de Camargo incluido en el Plan de Actuación Integrado de Camargo",
-    "buyer": "Alcaldía del Ayuntamiento de Camargo",
-    "country": "ESP",
-    "countryName": "España",
-    "countryIso2": null,
-    "cpv": [
-     "34422000",
-     "45233293",
-     "45310000"
-    ],
-    "sectors": [
-     "transporte"
-    ],
-    "published": "2026-12-04",
-    "deadline": "2027-01-04",
-    "value": 709303.58,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843299-2026"
-   },
-   {
-    "id": "843359-2026",
-    "title": "Polonia – Servicios de eventos – Kompleksowa usługa organizacyjno-noclegowo-gastronomiczna podczas wydarzeń podsumowujących wdrażanie Instrumentu Zielonej Transformacji Miast (IZTM)",
-    "buyer": "Ministerstwo Funduszy i Polityki Regionalnej",
-    "country": "POL",
-    "countryName": "Polonia",
-    "countryIso2": null,
-    "cpv": [
-     "79952000",
-     "79952100",
-     "79342200"
-    ],
-    "sectors": [
-     "transporte"
-    ],
-    "published": "2026-12-04",
-    "deadline": "",
-    "value": 398551.63,
-    "currency": "PLN",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843359-2026"
-   },
-   {
-    "id": "842965-2026",
-    "title": "Alemania – Vehículos de salvamento – Fertigung und Lieferung von zwei Rettungswagen mit Kofferaufbau nach DIN EN 1789, Stand Dezember 2020, einschließlich Fahrgestell",
-    "buyer": "Landkreis Rotenburg (Wümme)",
-    "country": "DEU",
-    "countryName": "Alemania",
-    "countryIso2": "DE",
-    "cpv": [
-     "34114110",
-     "34114110"
-    ],
-    "sectors": [
-     "transporte"
-    ],
-    "published": "2026-12-04",
-    "deadline": "2027-01-28",
-    "value": 337000,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/842965-2026"
-   },
-   {
-    "id": "843306-2026",
-    "title": "Croacia – Automóviles para pasajeros – Nabava vozila CDD i CZB",
-    "buyer": "Hrvatska agencija za poljoprivredu i hranu",
-    "country": "HRV",
-    "countryName": "Croacia",
-    "countryIso2": null,
-    "cpv": [
-     "34110000",
-     "34110000",
-     "34110000"
-    ],
-    "sectors": [
-     "transporte"
-    ],
-    "published": "2026-12-04",
-    "deadline": "",
-    "value": 320000,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843306-2026"
-   },
-   {
-    "id": "843043-2026",
-    "title": "Hungría – Barrederas viales automóviles – 1 db 6m3-es seprő gépjármű beszerzése 2026",
-    "buyer": "Netta-Pannonia Környezetvédelmi Kft.",
-    "country": "HUN",
-    "countryName": "Hungría",
-    "countryIso2": null,
-    "cpv": [
-     "34144430",
-     "34144511",
-     "34144500"
-    ],
-    "sectors": [
-     "transporte"
-    ],
-    "published": "2026-12-04",
-    "deadline": "",
-    "value": 268620,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843043-2026"
-   },
-   {
-    "id": "843353-2026",
-    "title": "España – Servicios de almacenamiento y depósito – Servicio de localización, retirada, transporte, depósito, custodia y entrega de bienes muebles embargados por las Unidades de Recaudación Ejecutiva dependientes de la Dirección Provincial de la TGSS de Toledo.",
-    "buyer": "TGSS-Dirección provincial de Toledo",
-    "country": "ESP",
-    "countryName": "España",
-    "countryIso2": null,
-    "cpv": [
-     "63120000",
-     "50118110",
-     "63120000"
-    ],
-    "sectors": [
-     "transporte"
-    ],
-    "published": "2026-12-04",
-    "deadline": "",
-    "value": 264387.2,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843353-2026"
-   },
-   {
-    "id": "842964-2026",
-    "title": "Alemania – Vehículos de extinción de incendios – Lieferung und Ausbau eines Einsatzleitwagens ELW 1",
-    "buyer": "Stadt Wildeshausen",
-    "country": "DEU",
-    "countryName": "Alemania",
-    "countryIso2": "DE",
-    "cpv": [
-     "34144210",
-     "34144210"
-    ],
-    "sectors": [
-     "transporte"
-    ],
-    "published": "2026-12-04",
-    "deadline": "2027-01-04",
-    "value": 243000,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/842964-2026"
-   },
-   {
-    "id": "843376-2026",
-    "title": "Suecia – Grandes contenedores – Containrar, Lastväxlarflak, Citybehållare med mera",
-    "buyer": "Halmstads Energi och Miljö AB",
-    "country": "SWE",
-    "countryName": "Suecia",
-    "countryIso2": null,
-    "cpv": [
-     "44613000",
-     "44613000"
-    ],
-    "sectors": [
-     "industria"
-    ],
-    "published": "2026-12-04",
-    "deadline": "",
-    "value": 12000000,
-    "currency": "SEK",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843376-2026"
-   },
-   {
-    "id": "843188-2026",
-    "title": "Rumanía – Cemento – Furnizare ciment CEM II/A-LL marca 42,5 R si filer de calcar 2026",
-    "buyer": "Domeniul Public Napoca SA",
-    "country": "ROU",
-    "countryName": "Rumanía",
-    "countryIso2": null,
-    "cpv": [
-     "44111200",
-     "44111200",
-     "44831200"
-    ],
-    "sectors": [
-     "industria"
-    ],
-    "published": "2026-12-04",
-    "deadline": "2027-01-05",
-    "value": 6580000,
-    "currency": "RON",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843188-2026"
-   },
-   {
-    "id": "843846-2026",
-    "title": "Suecia – Maquinaria industrial – Upphandling av materialhanterare till Siviks Avfallsanläggning",
-    "buyer": "RAMBO AB",
-    "country": "SWE",
-    "countryName": "Suecia",
-    "countryIso2": null,
-    "cpv": [
-     "42000000",
-     "42000000",
-     "43260000"
-    ],
-    "sectors": [
-     "industria"
-    ],
-    "published": "2026-12-04",
-    "deadline": "2027-01-13",
-    "value": 4000000,
-    "currency": "SEK",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843846-2026"
-   },
-   {
-    "id": "843293-2026",
-    "title": "Francia – Servicios de cantina y de suministros de comidas desde el exterior – Operation of the canteen and related services (self-service fridges and breakfast), catering services, vending machines, coffee machines and water dispensers in eu-LISA sites in Strasbourg Eurométropole",
-    "buyer": "European Union Agency for the Operational Management of Large-Scale IT Systems in the Area of Freedom, Security and Justice (eu-LISA)",
-    "country": "FRA",
-    "countryName": "Francia",
-    "countryIso2": "FR",
-    "cpv": [
-     "55500000",
-     "55500000",
-     "42933000"
-    ],
-    "sectors": [
-     "industria"
-    ],
-    "published": "2026-12-04",
-    "deadline": "",
-    "value": 3000000,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843293-2026"
-   },
-   {
-    "id": "843597-2026",
-    "title": "Suecia – Equipo de cocina, artículos de uso doméstico y artículos de catering – Matlådor och förpackningsmaterial",
-    "buyer": "Karlshamns kommun",
-    "country": "SWE",
-    "countryName": "Suecia",
-    "countryIso2": null,
-    "cpv": [
-     "39220000",
-     "39220000",
-     "39310000"
-    ],
-    "sectors": [
-     "industria"
-    ],
-    "published": "2026-12-04",
-    "deadline": "2027-01-06",
-    "value": 2800000,
-    "currency": "SEK",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843597-2026"
-   },
-   {
-    "id": "843341-2026",
-    "title": "Croacia – Grúas – Auto dizalice",
-    "buyer": "REPUBLIKA HRVATSKA MINISTARSTVO OBRANE",
-    "country": "HRV",
-    "countryName": "Croacia",
-    "countryIso2": null,
-    "cpv": [
-     "42414100",
-     "42414100",
-     "42414100"
-    ],
-    "sectors": [
-     "industria"
-    ],
-    "published": "2026-12-04",
-    "deadline": "2027-01-12",
-    "value": 720000,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843341-2026"
-   },
-   {
-    "id": "843384-2026",
-    "title": "Italia – Nitrógeno líquido – GARA EUROPEA A PROCEDURA APERTA SOPRASOGLIA PER L'AFFIDAMENTO DELLA FORNITURA DI AZOTO LIQUIDO, CONCESSIONE IN COMODATO DEGLI IMPIANTI DI STOCCAGGIO E DISTRIBUZIONE, PER LA DURATA DI 36 (TRENTASEI) MESI",
-    "buyer": "Elettra - Sincrotrone Trieste S.C.p.A.",
-    "country": "ITA",
-    "countryName": "Italia",
-    "countryIso2": "IT",
-    "cpv": [
-     "24111800",
-     "24111800"
-    ],
-    "sectors": [
-     "industria"
-    ],
-    "published": "2026-12-04",
-    "deadline": "2027-01-18",
-    "value": 697312,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843384-2026"
-   },
-   {
-    "id": "843111-2026",
-    "title": "Rumanía – Equipo de laboratorio, óptico y de precisión (excepto gafas) – Echipamente de laborator – 3 loturi",
-    "buyer": "Institutul National de Cercetare-Dezvoltare pentru Electrochimie si Materie Condensata",
-    "country": "ROU",
-    "countryName": "Rumanía",
-    "countryIso2": null,
-    "cpv": [
-     "38000000",
-     "38000000",
-     "42943200"
-    ],
-    "sectors": [
-     "industria"
-    ],
-    "published": "2026-12-04",
-    "deadline": "",
-    "value": 189500,
-    "currency": "RON",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843111-2026"
-   },
-   {
-    "id": "843322-2026",
-    "title": "Francia – Grava, arena, piedras machacadas y agregados – ACHATS DE GRANULATS",
-    "buyer": "Mairie de Brive",
-    "country": "FRA",
-    "countryName": "Francia",
-    "countryIso2": "FR",
-    "cpv": [
-     "14210000",
-     "14210000",
-     "14210000"
-    ],
-    "sectors": [
-     "industria"
-    ],
-    "published": "2026-12-04",
-    "deadline": "2027-01-07",
-    "value": 170000,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843322-2026"
-   },
-   {
-    "id": "843440-2026",
-    "title": "Polonia – Herramientas electromecánicas de uso manual – Dostawa narzędzi i elektronarzędzi z akcesoriami na potrzeby jednostek organizacyjnych Regionalnego Zarządu Gospodarki Wodnej w Lublinie",
-    "buyer": "Państwowe Gospodarstwo Wodne Wody Polskie",
-    "country": "POL",
-    "countryName": "Polonia",
-    "countryIso2": null,
-    "cpv": [
-     "42652000",
-     "42652000",
-     "42652000"
-    ],
-    "sectors": [
-     "industria"
-    ],
-    "published": "2026-12-04",
-    "deadline": "",
-    "value": 129856.12,
-    "currency": "PLN",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843440-2026"
-   },
-   {
-    "id": "843373-2026",
-    "title": "Irlanda – Palas cargadoras de carga frontal, sin pala retroexcavadora – Contract for Supply of Teleporter for Waterford and Wexford Education and Training Board",
-    "buyer": "Waterford and Wexford Education and Training Board_110494",
+    "id": "846966-2026",
+    "title": "Irlanda – Máquinas herramienta para trabajar piedra, cerámica, hormigón o vidrio – Supply, Delivery, Installation, Commissioning, Training and After-Sales Support of Stone cutting machine for Feelystone Ltd, Greatmeadow, Boyle, Co. Roscommon.",
+    "buyer": "Feelystone.",
     "country": "IRL",
     "countryName": "Irlanda",
     "countryIso2": null,
     "cpv": [
-     "43252000",
-     "43250000",
-     "43251000"
+     "42641000",
+     "42641000"
     ],
     "sectors": [
-     "transporte",
      "industria"
     ],
-    "published": "2026-12-04",
-    "deadline": "2026-12-14",
-    "value": 100000,
+    "published": "2026-12-07",
+    "deadline": "2027-01-04",
+    "value": 198000,
     "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843373-2026"
+    "url": "https://ted.europa.eu/es/notice/-/detail/846966-2026"
    },
    {
-    "id": "843579-2026",
-    "title": "Chequia – Maquinaria industrial – Tryskací kabina pro automatizované tryskání odlitků na Slévárně šedé litiny I",
-    "buyer": "Slévárny Třinec, a.s.",
+    "id": "847690-2026",
+    "title": "Rumanía – Bombas de vacío – Achiziție Sistem de vid înalt în cadrul proiectului “Hub-ul Român de Hidrogen și Noi Tehnologii Energetice – Ro-HydroHub” Cod SMIS 351358",
+    "buyer": "INSTITUTUL NATIONAL DE CERCETARE-DEZVOLTARE PENTRU TEHNOLOGII CRIOGENICE SI IZOTOPICE - ICSI RM. VALCEA",
+    "country": "ROU",
+    "countryName": "Rumanía",
+    "countryIso2": null,
+    "cpv": [
+     "42122450",
+     "42122450"
+    ],
+    "sectors": [
+     "industria"
+    ],
+    "published": "2026-12-07",
+    "deadline": "",
+    "value": 98616,
+    "currency": "RON",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847690-2026"
+   },
+   {
+    "id": "847150-2026",
+    "title": "Lituania – Herramientas – 2026-ESO-738-10 kV teleskopinės lazdos ir jų priedai",
+    "buyer": "UAB Ignitis grupės paslaugų centras (PV)",
+    "country": "LTU",
+    "countryName": "Lituania",
+    "countryIso2": null,
+    "cpv": [
+     "44510000",
+     "44510000"
+    ],
+    "sectors": [
+     "industria"
+    ],
+    "published": "2026-12-07",
+    "deadline": "",
+    "value": 80000,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847150-2026"
+   },
+   {
+    "id": "846878-2026",
+    "title": "Eslovenia – Herramientas – Dobava orodja za vzdrževanje in gradnjo distribucijskega omrežja z vzpostavitvijo dinamičnega nabavnega sistema",
+    "buyer": "ELEKTRO LJUBLJANA, podjetje za distribucijo električne energije, d.d.",
+    "country": "SVN",
+    "countryName": "Eslovenia",
+    "countryIso2": null,
+    "cpv": [
+     "44510000",
+     "44510000",
+     "44510000"
+    ],
+    "sectors": [
+     "industria"
+    ],
+    "published": "2026-12-07",
+    "deadline": "",
+    "value": 5000,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/846878-2026"
+   },
+   {
+    "id": "847579-2026",
+    "title": "Chequia – Trabajos de construcción de líneas de comunicación – VHCN - JAW.cz s.r.o. 1",
+    "buyer": "JAW.cz s.r.o.",
     "country": "CZE",
     "countryName": "Chequia",
     "countryIso2": null,
     "cpv": [
-     "42000000",
-     "44211110",
-     "45213000"
+     "45231600",
+     "45200000",
+     "32500000"
     ],
     "sectors": [
-     "industria"
-    ],
-    "published": "2026-12-04",
-    "deadline": "2026-12-14",
-    "value": null,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843579-2026"
-   },
-   {
-    "id": "843844-2026",
-    "title": "Alemania – Productos de limpieza – RV Reinigungsmittel und Sanitärverbrauchsmaterial LBIH",
-    "buyer": "Land Hessen, vertreten durch das Hessische Competence Center -Beschaffungen-",
-    "country": "DEU",
-    "countryName": "Alemania",
-    "countryIso2": "DE",
-    "cpv": [
-     "39830000",
-     "33760000",
-     "39224000"
-    ],
-    "sectors": [
-     "industria"
-    ],
-    "published": "2026-12-04",
-    "deadline": "2026-12-15",
-    "value": null,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843844-2026"
-   },
-   {
-    "id": "842973-2026",
-    "title": "Polonia – Trabajos de construcción – Wykonanie Zakresu Nr I zadania pn.: Przebudowa terenów zielonych, rekreacyjnych, ulic oraz chodników wokół budynku ratusza, budowa nowych ciągów pieszych w terenach zielonych, wykonanie małej architektury wraz z oświetleniem w ramach zadania błękitno-zielonej infrastruktury",
-    "buyer": "Miasto Ostrów Mazowiecka",
-    "country": "POL",
-    "countryName": "Polonia",
-    "countryIso2": null,
-    "cpv": [
-     "45000000",
-     "45100000",
-     "45110000"
-    ],
-    "sectors": [
-     "transporte",
-     "industria"
-    ],
-    "published": "2026-12-04",
-    "deadline": "2026-12-18",
-    "value": null,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/842973-2026"
-   },
-   {
-    "id": "843015-2026",
-    "title": "Polonia – Puestos de trabajo – Rozbudowa systemu PACS NetRAAD o stacje robocze, licencje przeglądarkowe badań obrazowych, licencje akwizycji i transmisji badań z pracowni diagnostycznych (działanie 5.1.11) oraz dostawa urządzeń wielofunkcyjnych, skanerów kodów kreskowych dla obsługi procesów administracyjnych i medycznych CKA/AOS (działanie 5.1.13)",
-    "buyer": "Narodowy Instytut Kardiologii Stefana Kardynała Wyszyńskiego - Państwowy Instytut Badawczy",
-    "country": "POL",
-    "countryName": "Polonia",
-    "countryIso2": null,
-    "cpv": [
-     "30214000",
-     "42962300",
-     "33197000"
-    ],
-    "sectors": [
-     "industria",
      "tech"
     ],
-    "published": "2026-12-04",
-    "deadline": "2026-12-18",
-    "value": null,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843015-2026"
-   },
-   {
-    "id": "843672-2026",
-    "title": "Hungría – Reactivos y medios de contraste – SzSzBVK - Laboratóriumi reagensek és kellékanyagok",
-    "buyer": "Szabolcs-Szatmár-Bereg Vármegyei Oktatókórház",
-    "country": "HUN",
-    "countryName": "Hungría",
-    "countryIso2": null,
-    "cpv": [
-     "33696000",
-     "33696000",
-     "33696000"
-    ],
-    "sectors": [
-     "industria"
-    ],
-    "published": "2026-12-04",
-    "deadline": "2026-12-22",
-    "value": null,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843672-2026"
-   },
-   {
-    "id": "842994-2026",
-    "title": "España – Escoria y batiduras, desperdicios y desechos ferrosos – ACUERDO MARCO PARA LA HOMOLOGACIÓN DE VARIOS EMPRESARIOS PARA LA VENTA DE CHATARRA DE PROCESO (CER 190102)",
-    "buyer": "Servei d'Incineració de Residus Urbans, SA",
-    "country": "ESP",
-    "countryName": "España",
-    "countryIso2": null,
-    "cpv": [
-     "14630000",
-     "14630000"
-    ],
-    "sectors": [
-     "industria"
-    ],
-    "published": "2026-12-04",
+    "published": "2026-12-07",
     "deadline": "2027-01-04",
-    "value": null,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/842994-2026"
+    "value": 131683970,
+    "currency": "CZK",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847579-2026"
    },
    {
-    "id": "843521-2026",
-    "title": "Polonia – Trabajos de construcción de redes de calefacción urbana – \"Wyłonienie Generalnego Wykonawcy dla realizacji projektu pn.: \"Budowa sieci ciepłowniczej magistralnej z EC Mikołaj do dzielnicy Bielszowice w Rudzie Śląskiej\"",
-    "buyer": "WĘGLOKOKS ENERGIA ZCP sp. z o.o",
-    "country": "POL",
-    "countryName": "Polonia",
+    "id": "846861-2026",
+    "title": "Chequia – Trabajos de construcción de líneas de comunicación – VHCN - JAW.cz s.r.o. 5",
+    "buyer": "JAW.cz s.r.o.",
+    "country": "CZE",
+    "countryName": "Chequia",
     "countryIso2": null,
     "cpv": [
-     "45232140",
-     "45000000",
-     "45100000"
+     "45231600",
+     "45200000",
+     "32500000"
     ],
     "sectors": [
-     "industria"
+     "tech"
     ],
-    "published": "2026-12-04",
+    "published": "2026-12-07",
     "deadline": "2027-01-04",
-    "value": null,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843521-2026"
+    "value": 78907710,
+    "currency": "CZK",
+    "url": "https://ted.europa.eu/es/notice/-/detail/846861-2026"
    },
    {
-    "id": "843525-2026",
-    "title": "Francia – Señales y artículos conexos – Fourniture et pose de Signalétique dans le cadre des travaux du Projet Grande Bibliothèque de Besançon (BU et BA)",
-    "buyer": "Grand Besançon Métropole",
+    "id": "847258-2026",
+    "title": "Chequia – Trabajos de construcción de líneas de comunicación – VHCN - JAW.cz s.r.o. 3",
+    "buyer": "JAW.cz s.r.o.",
+    "country": "CZE",
+    "countryName": "Chequia",
+    "countryIso2": null,
+    "cpv": [
+     "45231600",
+     "45200000",
+     "32500000"
+    ],
+    "sectors": [
+     "tech"
+    ],
+    "published": "2026-12-07",
+    "deadline": "2027-01-04",
+    "value": 68583470,
+    "currency": "CZK",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847258-2026"
+   },
+   {
+    "id": "846761-2026",
+    "title": "Noruega – Máquinas, equipo y artículos de oficina y de informática, excepto mobiliario y paquetes de software – Framework agreement for computers and IT user equipment and Teams Rooms units with accompanying meeting room equipment.",
+    "buyer": "Troms Fylkeskommune",
+    "country": "NOR",
+    "countryName": "Noruega",
+    "countryIso2": null,
+    "cpv": [
+     "30000000",
+     "30231000",
+     "30237200"
+    ],
+    "sectors": [
+     "tech"
+    ],
+    "published": "2026-12-07",
+    "deadline": "2026-12-14",
+    "value": 65000000,
+    "currency": "NOK",
+    "url": "https://ted.europa.eu/es/notice/-/detail/846761-2026"
+   },
+   {
+    "id": "847667-2026",
+    "title": "Chequia – Trabajos de construcción de líneas de comunicación – VHCN - Speednet 3",
+    "buyer": "Speednet, s.r.o.",
+    "country": "CZE",
+    "countryName": "Chequia",
+    "countryIso2": null,
+    "cpv": [
+     "45231600",
+     "45200000",
+     "32500000"
+    ],
+    "sectors": [
+     "tech"
+    ],
+    "published": "2026-12-07",
+    "deadline": "2027-01-04",
+    "value": 64109395,
+    "currency": "CZK",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847667-2026"
+   },
+   {
+    "id": "846778-2026",
+    "title": "Francia – Servicios TI: consultoría, desarrollo de software, Internet y apoyo – VOCE 2",
+    "buyer": "Ministères sociaux",
     "country": "FRA",
     "countryName": "Francia",
     "countryIso2": "FR",
     "cpv": [
-     "44423400",
-     "35261000",
-     "45233290"
-    ],
-    "sectors": [
-     "industria"
-    ],
-    "published": "2026-12-04",
-    "deadline": "2027-01-04",
-    "value": null,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843525-2026"
-   },
-   {
-    "id": "843214-2026",
-    "title": "Suecia – Servicios TI: consultoría, desarrollo de software, Internet y apoyo – IT-infrastrukturtjänster (ITSOS, ITA, ITD)",
-    "buyer": "Västerås stad",
-    "country": "SWE",
-    "countryName": "Suecia",
-    "countryIso2": null,
-    "cpv": [
+     "72000000",
      "72000000",
      "72000000"
     ],
     "sectors": [
      "tech"
     ],
-    "published": "2026-12-04",
+    "published": "2026-12-07",
     "deadline": "",
-    "value": 1000000000,
-    "currency": "SEK",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843214-2026"
+    "value": 26100000,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/846778-2026"
    },
    {
-    "id": "843759-2026",
-    "title": "Chequia – Servicios de apoyo al software – Poskytování licenční podpory SAP",
+    "id": "847561-2026",
+    "title": "Chequia – Trabajos de construcción de líneas de comunicación – VHCN - Speednet 1",
+    "buyer": "Speednet, s.r.o.",
+    "country": "CZE",
+    "countryName": "Chequia",
+    "countryIso2": null,
+    "cpv": [
+     "45231600",
+     "45200000",
+     "32500000"
+    ],
+    "sectors": [
+     "tech"
+    ],
+    "published": "2026-12-07",
+    "deadline": "2027-01-04",
+    "value": 20830295,
+    "currency": "CZK",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847561-2026"
+   },
+   {
+    "id": "847218-2026",
+    "title": "Polonia – Paquetes de software de TI – Procedura wykonawcza do umowy ramowej na dostawę Oprogramowania SIEM wraz z udzieleniem licencji, usługami wsparcia technicznego i Gwarancją",
+    "buyer": "Centrum Zakupów dla Sądownictwa Instytucja Gospodarki Budżetowej reprezentująca Sąd Apelacyjny w Krakowie",
+    "country": "POL",
+    "countryName": "Polonia",
+    "countryIso2": null,
+    "cpv": [
+     "48517000",
+     "48600000",
+     "48517000"
+    ],
+    "sectors": [
+     "tech"
+    ],
+    "published": "2026-12-07",
+    "deadline": "",
+    "value": 19620000,
+    "currency": "PLN",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847218-2026"
+   },
+   {
+    "id": "847167-2026",
+    "title": "Dinamarca – Equipos de radio, televisión, comunicaciones y telecomunicaciones y equipos conexos – OT Nätverkstjänster",
+    "buyer": "Øresundsbro Konsortiet I/S",
+    "country": "DNK",
+    "countryName": "Dinamarca",
+    "countryIso2": null,
+    "cpv": [
+     "32000000",
+     "32000000"
+    ],
+    "sectors": [
+     "tech"
+    ],
+    "published": "2026-12-07",
+    "deadline": "",
+    "value": 16000000,
+    "currency": "DKK",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847167-2026"
+   },
+   {
+    "id": "846963-2026",
+    "title": "Países Bajos – Equipo y material informático – End User en Werkplek Devices",
+    "buyer": "Gemeente Haarlem",
+    "country": "NLD",
+    "countryName": "Países Bajos",
+    "countryIso2": "NL",
+    "cpv": [
+     "30200000",
+     "32250000",
+     "72100000"
+    ],
+    "sectors": [
+     "tech"
+    ],
+    "published": "2026-12-07",
+    "deadline": "2027-01-05",
+    "value": 11500000,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/846963-2026"
+   },
+   {
+    "id": "847284-2026",
+    "title": "Chequia – Servidores de red – Pořízení HSM zařízení + příslušenství pro CA PostSignum",
     "buyer": "Česká pošta, s.p.",
     "country": "CZE",
     "countryName": "Chequia",
     "countryIso2": null,
     "cpv": [
+     "48821000",
      "72261000",
-     "72261000"
+     "48821000"
     ],
     "sectors": [
      "tech"
     ],
-    "published": "2026-12-04",
-    "deadline": "2026-12-29",
-    "value": 66000000,
+    "published": "2026-12-07",
+    "deadline": "",
+    "value": 9500000,
     "currency": "CZK",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843759-2026"
+    "url": "https://ted.europa.eu/es/notice/-/detail/847284-2026"
    },
    {
-    "id": "843243-2026",
-    "title": "Noruega – Servicios de juegos de azar y apuestas – Instant Game System",
-    "buyer": "Norsk Tipping AS",
+    "id": "847538-2026",
+    "title": "Noruega – Servicios de desarrollo de software personalizado – Dynamic Purchasing System - System Development",
+    "buyer": "Registerenheten i Brønnøysund",
     "country": "NOR",
     "countryName": "Noruega",
     "countryIso2": null,
     "cpv": [
-     "92350000",
-     "92351000",
-     "92351100"
+     "72230000",
+     "72220000",
+     "72221000"
     ],
     "sectors": [
      "tech"
     ],
-    "published": "2026-12-04",
+    "published": "2026-12-07",
     "deadline": "",
-    "value": 60000000,
+    "value": 9250000,
     "currency": "NOK",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843243-2026"
+    "url": "https://ted.europa.eu/es/notice/-/detail/847538-2026"
    },
    {
-    "id": "843855-2026",
-    "title": "Suecia – Servicios TI: consultoría, desarrollo de software, Internet y apoyo – Upphandling Datacenter - Server/Lagring",
-    "buyer": "Post- och Telestyrelsen",
-    "country": "SWE",
-    "countryName": "Suecia",
+    "id": "847541-2026",
+    "title": "Noruega – Servicios de desarrollo de software de planificación – KI Rota",
+    "buyer": "Ålesund kommune",
+    "country": "NOR",
+    "countryName": "Noruega",
     "countryIso2": null,
     "cpv": [
-     "72000000",
+     "72212332",
+     "72243000",
      "72000000"
     ],
     "sectors": [
      "tech"
     ],
-    "published": "2026-12-04",
-    "deadline": "2027-01-21",
-    "value": 40000000,
-    "currency": "SEK",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843855-2026"
+    "published": "2026-12-07",
+    "deadline": "2027-01-13",
+    "value": 7000000,
+    "currency": "NOK",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847541-2026"
    },
    {
-    "id": "843267-2026",
-    "title": "Países Bajos – Servicios de programación de software y de consultoría – Procesautomatisering en elektrotechniek",
-    "buyer": "Waterschap Hunze en Aa's",
-    "country": "NLD",
-    "countryName": "Países Bajos",
-    "countryIso2": "NL",
-    "cpv": [
-     "72200000",
-     "45315100",
-     "45317000"
-    ],
-    "sectors": [
-     "tech"
-    ],
-    "published": "2026-12-04",
-    "deadline": "",
-    "value": 24000000,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843267-2026"
-   },
-   {
-    "id": "843311-2026",
-    "title": "Suecia – Redes – Nätverksprodukter med tillhörande tjänster SOLTAK",
-    "buyer": "Soltak AB",
+    "id": "847287-2026",
+    "title": "Suecia – Impresoras y trazadores gráficos – Multimaterialbaserat 3D-utskriftssystem för digital anatomi, Region Skåne",
+    "buyer": "Region Skåne, Koncernstab inköp och ekonomistyrning",
     "country": "SWE",
     "countryName": "Suecia",
     "countryIso2": null,
     "cpv": [
-     "32400000",
-     "32400000"
-    ],
-    "sectors": [
-     "tech"
-    ],
-    "published": "2026-12-04",
-    "deadline": "2027-01-07",
-    "value": 20000000,
-    "currency": "SEK",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843311-2026"
-   },
-   {
-    "id": "842926-2026",
-    "title": "Noruega – Equipamiento médico – Contract award - Equipment for picture management system operations - AIO and St.Olav.",
-    "buyer": "SYKEHUSINNKJØP HF",
-    "country": "NOR",
-    "countryName": "Noruega",
-    "countryIso2": null,
-    "cpv": [
+     "30232100",
      "33100000",
-     "32321200",
-     "33110000"
+     "33140000"
     ],
     "sectors": [
      "tech"
     ],
-    "published": "2026-12-04",
-    "deadline": "",
-    "value": 16000000,
-    "currency": "NOK",
-    "url": "https://ted.europa.eu/es/notice/-/detail/842926-2026"
-   },
-   {
-    "id": "843814-2026",
-    "title": "Francia – Servicios de suministro de software – l'approvisionnement et la rationalisation du portefeuille de logiciels avec mise à disposition d'une bibliothèque logicielle mutil-éditeurs",
-    "buyer": "Seine et Yvelines Numérique",
-    "country": "FRA",
-    "countryName": "Francia",
-    "countryIso2": "FR",
-    "cpv": [
-     "72268000",
-     "72268000",
-     "72268000"
-    ],
-    "sectors": [
-     "tech"
-    ],
-    "published": "2026-12-04",
-    "deadline": "2027-01-11",
-    "value": 12000000,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843814-2026"
-   },
-   {
-    "id": "843106-2026",
-    "title": "Bulgaria – Paquetes de software y sistemas de información – „Доставка на лицензи за поддръжка и права на ползване за софтуерни продукти и развитие на Технологичната архитектура на Агенция „Митници“",
-    "buyer": "АГЕНЦИЯ \"МИТНИЦИ\"",
-    "country": "BGR",
-    "countryName": "Bulgaria",
-    "countryIso2": null,
-    "cpv": [
-     "48000000",
-     "48000000"
-    ],
-    "sectors": [
-     "tech"
-    ],
-    "published": "2026-12-04",
-    "deadline": "",
-    "value": 9249708,
-    "currency": "BGN",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843106-2026"
-   },
-   {
-    "id": "842916-2026",
-    "title": "Rumanía – Plataformas informáticas – 2026_PAAP_010 soluție unificată de detecție și mitigare a vulnerabilităților",
-    "buyer": "MINISTERUL FINANȚELOR",
-    "country": "ROU",
-    "countryName": "Rumanía",
-    "countryIso2": null,
-    "cpv": [
-     "30211300",
-     "30211300"
-    ],
-    "sectors": [
-     "tech"
-    ],
-    "published": "2026-12-04",
-    "deadline": "2026-12-16",
-    "value": 8218854.79,
-    "currency": "RON",
-    "url": "https://ted.europa.eu/es/notice/-/detail/842916-2026"
-   },
-   {
-    "id": "843568-2026",
-    "title": "Eslovaquia – Servicios de tecnología de la información – Vývoj EIS v ZSSK – Zmluva na podporu SW SAP a nákup nových licencií Zmluva na technickú podporu licencií",
-    "buyer": "Železničná spoločnosť Slovensko, a.s.",
-    "country": "SVK",
-    "countryName": "Eslovaquia",
-    "countryIso2": null,
-    "cpv": [
-     "72222300",
-     "72268000",
-     "72267000"
-    ],
-    "sectors": [
-     "tech"
-    ],
-    "published": "2026-12-04",
-    "deadline": "2026-12-14",
-    "value": 8127500,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843568-2026"
-   },
-   {
-    "id": "843863-2026",
-    "title": "Suecia – Servicios relacionados con el software – Förvaltningsteam för IFS Cloud",
-    "buyer": "AB Svenska Spel",
-    "country": "SWE",
-    "countryName": "Suecia",
-    "countryIso2": null,
-    "cpv": [
-     "72260000",
-     "72261000",
-     "72265000"
-    ],
-    "sectors": [
-     "tech"
-    ],
-    "published": "2026-12-04",
-    "deadline": "2027-01-07",
-    "value": 8000000,
+    "published": "2026-12-07",
+    "deadline": "2027-01-21",
+    "value": 7000000,
     "currency": "SEK",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843863-2026"
+    "url": "https://ted.europa.eu/es/notice/-/detail/847287-2026"
    },
    {
-    "id": "843383-2026",
-    "title": "Rumanía – Equipo de red – Sistem Securizare si modernizare infrastructura retea Datacenter",
-    "buyer": "DISTRIBUȚIE ENERGIE ELECTRICĂ ROMANIA S.A.",
-    "country": "ROU",
-    "countryName": "Rumanía",
-    "countryIso2": null,
-    "cpv": [
-     "32420000",
-     "32420000"
-    ],
-    "sectors": [
-     "tech"
-    ],
-    "published": "2026-12-04",
-    "deadline": "",
-    "value": 7700000,
-    "currency": "RON",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843383-2026"
-   },
-   {
-    "id": "843261-2026",
-    "title": "Noruega – Micrófonos y altavoces – Loudspeaker system",
-    "buyer": "KONGSBERG KOMMUNE",
-    "country": "NOR",
-    "countryName": "Noruega",
-    "countryIso2": null,
-    "cpv": [
-     "32340000",
-     "32342000",
-     "32342400"
-    ],
-    "sectors": [
-     "tech"
-    ],
-    "published": "2026-12-04",
-    "deadline": "",
-    "value": 4500000,
-    "currency": "NOK",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843261-2026"
-   },
-   {
-    "id": "843197-2026",
-    "title": "Chequia – Paquetes de software y sistemas de información – POSKYTOVÁNÍ LICENCÍ MICROSOFT 2027",
-    "buyer": "CENDIS, s.p.",
+    "id": "847375-2026",
+    "title": "Chequia – Sistema de vigilancia por vídeo – Obnova technologie projekčních modulů zobrazovací stěny BARCO na HDŘÚ",
+    "buyer": "Technická správa komunikací hl. m. Prahy, a.s.",
     "country": "CZE",
     "countryName": "Chequia",
     "countryIso2": null,
     "cpv": [
-     "48000000",
-     "48000000",
-     "48810000"
+     "32323500",
+     "50343000",
+     "32323500"
     ],
     "sectors": [
      "tech"
     ],
-    "published": "2026-12-04",
-    "deadline": "",
-    "value": 4100000,
+    "published": "2026-12-07",
+    "deadline": "2027-01-08",
+    "value": 6000000,
     "currency": "CZK",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843197-2026"
+    "url": "https://ted.europa.eu/es/notice/-/detail/847375-2026"
    },
    {
-    "id": "843273-2026",
-    "title": "España – Servicios de consultoría en sistemas y consultoría técnica – Contrato de servicios para desarrollo de tareas relacionadas con consultoría en el análisis del entorno de la información, gestión, conocimiento y prospectiva estratégica",
-    "buyer": "Jefatura de Asuntos Económicos del Estado Mayor de la Defensa",
+    "id": "846986-2026",
+    "title": "Francia – Servicios de tramitación y liquidación – Acquisition de titres restaurant dématérialisés pour le personnel de la Ville et du CCAS de Bron",
+    "buyer": "Ville de Bron",
+    "country": "FRA",
+    "countryName": "Francia",
+    "countryIso2": "FR",
+    "cpv": [
+     "66133000",
+     "30199770",
+     "66133000"
+    ],
+    "sectors": [
+     "tech"
+    ],
+    "published": "2026-12-07",
+    "deadline": "",
+    "value": 6000000,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/846986-2026"
+   },
+   {
+    "id": "847154-2026",
+    "title": "España – Servicios de consultoría en sistemas y consultoría técnica – Servicio de mantenimiento y evolución de los sistemas corporativos de información social (HSU/ALBEDO), de los sistemas implantados en centros residenciales de la Gerencia de Servicios Sociales y de los portales de acceso para profesionales y ciudadanía.",
+    "buyer": "Gerencia de Servicios Sociales de la Junta de Castilla y León",
     "country": "ESP",
     "countryName": "España",
     "countryIso2": null,
     "cpv": [
+     "72220000",
      "72220000",
      "72220000"
     ],
     "sectors": [
      "tech"
     ],
-    "published": "2026-12-04",
-    "deadline": "2027-01-11",
-    "value": 3397353.76,
+    "published": "2026-12-07",
+    "deadline": "2027-01-22",
+    "value": 5558582.22,
     "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843273-2026"
+    "url": "https://ted.europa.eu/es/notice/-/detail/847154-2026"
    },
    {
-    "id": "843211-2026",
-    "title": "Suecia – Sistemas de información financiera – Upphandling av boknings-, inpasserings- och betalsystem för Oasen och Kotten",
-    "buyer": "Kungälvs kommun",
+    "id": "847746-2026",
+    "title": "Bulgaria – Servicios relacionados con el software – „Периодична доставка на ваучери за храна от оператор за нуждите на Университетска многопрофилна болница за активно лечение „Свети Георги” ЕАД гр. Пловдив.“",
+    "buyer": "УНИВЕРСИТЕТСКА МНОГОПРОФИЛНА БОЛНИЦА ЗА АКТИВНО ЛЕЧЕНИЕ \"СВЕТИ ГЕОРГИ\" ЕАД",
+    "country": "BGR",
+    "countryName": "Bulgaria",
+    "countryIso2": null,
+    "cpv": [
+     "72260000",
+     "30199770",
+     "72260000"
+    ],
+    "sectors": [
+     "tech"
+    ],
+    "published": "2026-12-07",
+    "deadline": "2027-01-04",
+    "value": 5471207.93,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847746-2026"
+   },
+   {
+    "id": "846785-2026",
+    "title": "España – Servicios de programación de software y de consultoría – Mantenimiento y mejora del Sistema Informático Agrario",
+    "buyer": "Entidad Pública Aragonesa de Servicios Telemáticos",
+    "country": "ESP",
+    "countryName": "España",
+    "countryIso2": null,
+    "cpv": [
+     "72200000",
+     "72200000"
+    ],
+    "sectors": [
+     "tech"
+    ],
+    "published": "2026-12-07",
+    "deadline": "2027-01-13",
+    "value": 5149914.94,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/846785-2026"
+   },
+   {
+    "id": "847643-2026",
+    "title": "Suecia – Paquetes de software de creación de documentos, dibujo, tratamiento de imágenes, planificación y productividad – BIM-viewer och informationsplattform för fastighetsförvaltning",
+    "buyer": "Specialfastigheter Sverige AB",
     "country": "SWE",
     "countryName": "Suecia",
     "countryIso2": null,
     "cpv": [
-     "48812000",
+     "48300000",
      "48000000",
-     "48110000"
+     "48300000"
     ],
     "sectors": [
      "tech"
     ],
-    "published": "2026-12-04",
-    "deadline": "2026-12-28",
-    "value": 3000000,
+    "published": "2026-12-07",
+    "deadline": "2027-01-18",
+    "value": 5000000,
     "currency": "SEK",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843211-2026"
+    "url": "https://ted.europa.eu/es/notice/-/detail/847643-2026"
    },
    {
-    "id": "843830-2026",
-    "title": "Austria – Paquetes de software y sistemas de información – Security Software 2027 - 3",
-    "buyer": "Auftraggeber sind die Republik Österreich (Bund), die Bundesbeschaffung GmbH sowie alle weiteren Auftraggeber, gemäß der den Ausschreibungsunterlagen beiliegenden Kundenliste, im Vergabeverfahren alle vertreten durch die Bundesbeschaffung GmbH.",
-    "country": "AUT",
-    "countryName": "Austria",
-    "countryIso2": null,
-    "cpv": [
-     "48000000",
-     "48000000"
-    ],
-    "sectors": [
-     "tech"
-    ],
-    "published": "2026-12-04",
-    "deadline": "2027-01-11",
-    "value": 3000000,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843830-2026"
-   },
-   {
-    "id": "843374-2026",
-    "title": "Chequia – Servicios contractuales de programación y análisis de sistemas – Rozvoj klinického informačního systému FN HK 4",
-    "buyer": "Fakultní nemocnice Hradec Králové",
-    "country": "CZE",
-    "countryName": "Chequia",
-    "countryIso2": null,
-    "cpv": [
-     "72245000",
-     "72263000",
-     "72222300"
-    ],
-    "sectors": [
-     "tech"
-    ],
-    "published": "2026-12-04",
-    "deadline": "",
-    "value": 2649000,
-    "currency": "CZK",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843374-2026"
-   },
-   {
-    "id": "843237-2026",
-    "title": "Noruega – Servicios de reparación y mantenimiento de equipos eléctricos y mecánicos de edificios – Building automation - central operational control (central control system) operation, service and maintenance for Helse Fonna HF",
-    "buyer": "SYKEHUSINNKJØP HF",
-    "country": "NOR",
-    "countryName": "Noruega",
-    "countryIso2": null,
-    "cpv": [
-     "50710000",
-     "48921000",
-     "50711000"
-    ],
-    "sectors": [
-     "tech"
-    ],
-    "published": "2026-12-04",
-    "deadline": "",
-    "value": 2000000,
-    "currency": "NOK",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843237-2026"
-   },
-   {
-    "id": "843594-2026",
-    "title": "España – Equipo audiovisual y de televisión – Suministro, renovación y soporte de los sistemas de grabación de RTVE",
+    "id": "847356-2026",
+    "title": "España – Servicios TI: consultoría, desarrollo de software, Internet y apoyo – Plataforma Híbrida para RTVE.es",
     "buyer": "Compras de la Corporación de Radio y Televisión Española S.A.",
     "country": "ESP",
     "countryName": "España",
     "countryIso2": null,
     "cpv": [
-     "32320000",
-     "32320000"
-    ],
-    "sectors": [
-     "tech"
-    ],
-    "published": "2026-12-04",
-    "deadline": "2027-01-08",
-    "value": 1992325,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843594-2026"
-   },
-   {
-    "id": "843751-2026",
-    "title": "Rumanía – Equipo de comunicaciones – contract de achizitie publica -furnizare produse echipamente cuantica, pe ruta Arad Nadlac",
-    "buyer": "Agentia de Administrare a Retelei Nationale de Informatica pentru Educatie si Cercetare",
-    "country": "ROU",
-    "countryName": "Rumanía",
-    "countryIso2": null,
-    "cpv": [
-     "32570000",
-     "32570000"
-    ],
-    "sectors": [
-     "tech"
-    ],
-    "published": "2026-12-04",
-    "deadline": "2026-12-21",
-    "value": 1845232.5,
-    "currency": "RON",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843751-2026"
-   },
-   {
-    "id": "843770-2026",
-    "title": "Eslovaquia – Servicios de tecnología de la información – Modernizácia nemocničného informačného systému (NIS) a modernizácia laboratórneho informačného systému (LIS)",
-    "buyer": "Národný onkologický ústav v Bratislave",
-    "country": "SVK",
-    "countryName": "Eslovaquia",
-    "countryIso2": null,
-    "cpv": [
-     "72222300",
-     "48000000",
-     "48810000"
-    ],
-    "sectors": [
-     "tech"
-    ],
-    "published": "2026-12-04",
-    "deadline": "2026-12-16",
-    "value": 1360600,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843770-2026"
-   },
-   {
-    "id": "843673-2026",
-    "title": "Finlandia – Servicios TI: consultoría, desarrollo de software, Internet y apoyo – Kiertokapula Oy:n ICT-perustietotekniikkapalveluiden hankinta",
-    "buyer": "Kiertokapula Oy",
-    "country": "FIN",
-    "countryName": "Finlandia",
-    "countryIso2": null,
-    "cpv": [
      "72000000",
-     "30000000",
-     "72600000"
+     "72212211",
+     "72317000"
     ],
     "sectors": [
      "tech"
     ],
-    "published": "2026-12-04",
-    "deadline": "2026-12-11",
-    "value": 1200000,
+    "published": "2026-12-07",
+    "deadline": "2027-01-08",
+    "value": 4500240,
     "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/843673-2026"
+    "url": "https://ted.europa.eu/es/notice/-/detail/847356-2026"
+   },
+   {
+    "id": "847080-2026",
+    "title": "Estonia – Servicios de programación de software y de consultoría – Riigiportaali eesti.ee ja kesksete teenuste arendus- ja hooldustööd",
+    "buyer": "Riigi Infosüsteemi Amet",
+    "country": "EST",
+    "countryName": "Estonia",
+    "countryIso2": null,
+    "cpv": [
+     "72200000",
+     "72250000",
+     "72200000"
+    ],
+    "sectors": [
+     "tech"
+    ],
+    "published": "2026-12-07",
+    "deadline": "2026-12-21",
+    "value": 4000000,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847080-2026"
+   },
+   {
+    "id": "847724-2026",
+    "title": "Irlanda – Servicios de consultoría en gestión de recursos humanos – PQQ Stage for ENQEIR962 – HR Software Systems",
+    "buyer": "EirGrid plc",
+    "country": "IRL",
+    "countryName": "Irlanda",
+    "countryIso2": null,
+    "cpv": [
+     "79414000",
+     "79600000",
+     "79500000"
+    ],
+    "sectors": [
+     "tech"
+    ],
+    "published": "2026-12-07",
+    "deadline": "",
+    "value": 4000000,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/847724-2026"
    }
   ]
  }
