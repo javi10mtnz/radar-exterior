@@ -1,11 +1,26 @@
 {
- "updatedAt": "2026-12-08T15:58:05.924Z",
+ "updatedAt": "2026-12-09T01:54:39.541Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
  "refresh": "Cada 15–30 minutos",
  "data": {
   "items": [
+   {
+    "id": "amid canada import narrowed october surplus tariffs trade",
+    "type": "geo",
+    "title": "Canada trade surplus narrowed in October amid U . S . tariffs , import bans - National",
+    "url": "https://globalnews.ca/news/12183843/trade-surplus-october-2026/",
+    "domain": "globalnews.ca",
+    "lang": "en",
+    "sourceCountry": "Canada",
+    "at": "2026-12-08T17:15:00Z",
+    "countries": [
+     "CA"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
    {
     "id": "china cotton exports india sheet terry towel weaken",
     "type": "arancel",
@@ -946,127 +961,16 @@
     ],
     "sectors": [],
     "severity": "baja"
-   },
-   {
-    "id": "coast drug guard operations presence puerto ramps rico",
-    "type": "sancion",
-    "title": "US Coast Guard ramps up presence in Puerto Rico as drug operations in the Caribbean face scrutiny",
-    "url": "https://abcnews.com/International/wireStory/us-coast-guard-ramps-presence-puerto-rico-drug-138578402",
-    "domain": "abcnews.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-12-01T22:30:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [
-     "transporte"
-    ],
-    "severity": "baja"
-   },
-   {
-    "id": "bunker could december downwards hellenic mabux market trend",
-    "type": "sancion",
-    "title": "MABUX : Bunker Market Could Trend Downwards in December | Hellenic Shipping News Worldwide",
-    "url": "https://www.hellenicshippingnews.com/mabux-bunker-market-could-trend-downwards-in-december/",
-    "domain": "hellenicshippingnews.com",
-    "lang": "en",
-    "sourceCountry": "China",
-    "at": "2026-12-01T22:30:00Z",
-    "countries": [],
-    "sectors": [
-     "transporte"
-    ],
-    "severity": "baja"
-   },
-   {
-    "id": "deal growth india likely potential significant soon trade",
-    "type": "regulacion",
-    "title": "India - US trade deal likely soon , significant growth potential for Indian exporters in US market : Trident Group Founder and Rajya Sabha MP Rajinder Gupta",
-    "url": "http://www.southeastasiapost.com/news/279477299/india-us-trade-deal-likely-soon-significant-growth-potential-for-indian-exporters-in-us-market-trident-group-founder-and-rajya-sabha-mp-rajinder-gupta",
-    "domain": "southeastasiapost.com",
-    "lang": "en",
-    "sourceCountry": "Pakistan",
-    "at": "2026-12-01T21:30:00Z",
-    "countries": [
-     "US",
-     "IN"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "aumento carga costos importacion importadores rechazan transporte vehiculos",
-    "type": "arancel",
-    "title": "Rechazan importadores aumento a costos de importación de vehículos de carga y transporte",
-    "url": "https://horacero.com.mx/reynosa/costos-de-importacion",
-    "domain": "horacero.com.mx",
-    "lang": "es",
-    "sourceCountry": "Mexico",
-    "at": "2026-12-01T21:30:00Z",
-    "countries": [],
-    "sectors": [
-     "transporte"
-    ],
-    "severity": "baja"
-   },
-   {
-    "id": "computadoras crecio exportacion mexicana",
-    "type": "arancel",
-    "title": "Exportación mexicana de computadoras creció 207 %",
-    "url": "https://www.tiempo.com.mx/economia/exportacion-mexicana-partes-computadora-crecer-207-porciento-meses/",
-    "domain": "tiempo.com.mx",
-    "lang": "es",
-    "sourceCountry": "Mexico",
-    "at": "2026-12-01T21:30:00Z",
-    "countries": [
-     "MX"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "acuerdo aranceles comercial entre estados nuevos unidos vilo",
-    "type": "arancel",
-    "title": "El acuerdo comercial entre la UE y Estados Unidos , en vilo por los nuevos aranceles al acero",
-    "url": "https://es.euronews.com/2026/12/01/acuerdo-comercial-ue-eeuu-en-vilo-por-aranceles-al-acero-de-hasta-el-50",
-    "domain": "es.euronews.com",
-    "lang": "es",
-    "sourceCountry": "United States",
-    "at": "2026-12-01T21:30:00Z",
-    "countries": [
-     "US",
-     "EU"
-    ],
-    "sectors": [
-     "industria"
-    ],
-    "severity": "media"
-   },
-   {
-    "id": "abrir acusa cnog cupos economia importaciones industriales negocian",
-    "type": "arancel",
-    "title": "CNOG acusa que industriales negocian con Economía abrir más cupos de importaciones - Entre Líneas",
-    "url": "https://entrelineas.com.mx/cnog-acusa-que-industriales-negocian-con-economia-abrir-mas-cupos-de-importaciones/",
-    "domain": "entrelineas.com.mx",
-    "lang": "es",
-    "sourceCountry": "Mexico",
-    "at": "2026-12-01T21:30:00Z",
-    "countries": [],
-    "sectors": [
-     "industria"
-    ],
-    "severity": "baja"
    }
   ],
   "partialErrors": [
-   "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
+   "arancel/english: fetch failed",
+   "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "sancion/english: fetch failed",
+   "sancion/spanish: fetch failed",
+   "logistica/english: fetch failed",
+   "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
 }
