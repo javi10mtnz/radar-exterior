@@ -1,11 +1,57 @@
 {
- "updatedAt": "2026-12-10T05:45:20.328Z",
+ "updatedAt": "2026-12-10T22:33:27.337Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
  "refresh": "Cada 15–30 minutos",
  "data": {
   "items": [
+   {
+    "id": "aranceles autos cuestan hasta trump",
+    "type": "arancel",
+    "title": "Aranceles de Trump : autos cuestan hasta $6 , 000 más",
+    "url": "https://eldiariony.com/2026/12/10/aranceles-de-trump-elevan-el-precio-de-los-autos-pagarias-hasta-6000-mas/",
+    "domain": "eldiariony.com",
+    "lang": "es",
+    "sourceCountry": "United States",
+    "at": "2026-12-10T15:00:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "acuerdo aranceles eeuu enclaveeconomica frenar mexico para video",
+    "type": "arancel",
+    "title": "Video : México y EEUU : ¿ Acuerdo para frenar los aranceles ? EnClaveEconómica por Diario Gestión",
+    "url": "https://www.deperu.com/tv/-LlIvK5ARlk.mexico-y-eeuu-acuerdo-para-frenar-los-aranceles-enclaveeconomica.UC1FZF46zaC26_CynNc786_g.html",
+    "domain": "deperu.com",
+    "lang": "es",
+    "sourceCountry": "United States",
+    "at": "2026-12-10T15:00:00Z",
+    "countries": [
+     "US",
+     "MX"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "canada deal doesnt expect rubio says trade with",
+    "type": "geo",
+    "title": "Rubio says he doesnt expect a trade deal with Canada until next year",
+    "url": "https://cedarnews.net/newstasks/1264382/rubio-he-doesnt-says-expect-trade-deal/",
+    "domain": "cedarnews.net",
+    "lang": "en",
+    "sourceCountry": "Lebanon",
+    "at": "2026-12-10T15:00:00Z",
+    "countries": [
+     "CA"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
    {
     "id": "discuss enhance investment opportunities pakistan trade",
     "type": "regulacion",
@@ -600,94 +646,19 @@
     ],
     "sectors": [],
     "severity": "media"
-   },
-   {
-    "id": "amid canada global mixed opportunities podcast pursues trade",
-    "type": "arancel",
-    "title": "PODCAST : Canada pursues global trade opportunities amid mixed signals from Washington",
-    "url": "https://www.gx94radio.com/2026/12/03/podcast-canada-pursues-global-trade-opportunities-amid-mixed-signals-from-washington/",
-    "domain": "gx94radio.com",
-    "lang": "en",
-    "sourceCountry": "Canada",
-    "at": "2026-12-03T22:30:00Z",
-    "countries": [
-     "US",
-     "CA"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "changing deal finalized india multiple policies times trade",
-    "type": "arancel",
-    "title": "India - US trade deal finalized multiple times but changing US policies delayed progress : Piyush Goyal",
-    "url": "https://newsindiatimes.com/india-us-trade-deal-finalized-multiple-times-but-changing-us-policies-delayed-progress-piyush-goyal/",
-    "domain": "newsindiatimes.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-12-03T22:30:00Z",
-    "countries": [
-     "US",
-     "IN"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "acuerdo bajar carros comercial coreanos ecuador podrian precio",
-    "type": "arancel",
-    "title": "Carros coreanos podrían bajar de precio en Ecuador por acuerdo comercial",
-    "url": "https://www.teleamazonas.com/actualidad/noticias/economia/carros-coreanos-bajar-precio-ecuador-acuerdo-comercial-134888/",
-    "domain": "teleamazonas.com",
-    "lang": "es",
-    "sourceCountry": "United States",
-    "at": "2026-12-03T22:30:00Z",
-    "countries": [
-     "KR"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "aranceles carne condiciones endurecer ganaderos importar para piden",
-    "type": "arancel",
-    "title": "Ganaderos piden endurecer condiciones para importar carne sin aranceles",
-    "url": "https://forbes.com.mx/ganaderos-piden-endurecer-condiciones-para-importar-carne-sin-aranceles/",
-    "domain": "forbes.com.mx",
-    "lang": "es",
-    "sourceCountry": "Mexico",
-    "at": "2026-12-03T21:30:00Z",
-    "countries": [],
-    "sectors": [
-     "alim"
-    ],
-    "severity": "baja"
-   },
-   {
-    "id": "administration businesses challenge fresh refunds seek tariff trump",
-    "type": "arancel",
-    "title": "US businesses seek $31B in tariff refunds in fresh challenge to Trump administration : Report",
-    "url": "https://aa.com.tr/en/americas/us-businesses-seek-31b-in-tariff-refunds-in-fresh-challenge-to-trump-administration-report/4147277",
-    "domain": "aa.com.tr",
-    "lang": "en",
-    "sourceCountry": "Turkey",
-    "at": "2026-12-03T21:30:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "baja"
    }
   ],
   "partialErrors": [
    "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "arancel/spanish: fetch failed",
-   "sancion/english: fetch failed",
+   "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/spanish: fetch failed"
+   "logistica/spanish: fetch failed",
+   "regulacion/english: fetch failed",
+   "regulacion/spanish: fetch failed",
+   "divisa/english: fetch failed",
+   "divisa/spanish: fetch failed",
+   "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
 }
