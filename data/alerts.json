@@ -1,11 +1,59 @@
 {
- "updatedAt": "2026-12-12T22:04:39.786Z",
+ "updatedAt": "2026-12-13T09:42:21.433Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
  "refresh": "Cada 15–30 minutos",
  "data": {
   "items": [
+   {
+    "id": "canada conclude eliminate india talks tariffs trade",
+    "type": "regulacion",
+    "title": "Canada and India conclude talks to cut or eliminate tariffs on 95 % of trade",
+    "url": "https://www.eastlondonadvertiser.co.uk/news/national/26813564.canada-india-conclude-talks-cut-eliminate-tariffs-95-trade/",
+    "domain": "eastlondonadvertiser.co.uk",
+    "lang": "en",
+    "sourceCountry": "United Kingdom",
+    "at": "2026-12-13T03:00:00Z",
+    "countries": [
+     "IN",
+     "CA"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "canada conclude deal india ottawa talks tariffs trade",
+    "type": "regulacion",
+    "title": "India , Canada conclude trade deal talks , Ottawa to cut tariffs on 98 % lines",
+    "url": "https://www.business-standard.com/economy/news/india-canada-conclude-cepa-trade-deal-negotiations-tariffs-investment-126121300097_1.html",
+    "domain": "business-standard.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-12-13T03:00:00Z",
+    "countries": [
+     "IN",
+     "CA"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "agenda ambassador india indian kwatra miami outlines vinay",
+    "type": "regulacion",
+    "title": "Indian ambassador to US Vinay Kwatra outlines India Miami G20 agenda , says trade deal talks are",
+    "url": "http://www.asiabulletin.com/news/279500644/indian-ambassador-to-us-vinay-kwatra-outlines-india-miami-g20-agenda-says-trade-deal-talks-are-close",
+    "domain": "asiabulletin.com",
+    "lang": "en",
+    "sourceCountry": "China",
+    "at": "2026-12-13T03:00:00Z",
+    "countries": [
+     "US",
+     "IN"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
    {
     "id": "computing controls export impose quantum technology",
     "type": "sancion",
@@ -368,15 +416,12 @@
   ],
   "partialErrors": [
    "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "sancion/spanish: fetch failed",
-   "logistica/english: fetch failed",
-   "logistica/spanish: fetch failed",
-   "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "regulacion/spanish: fetch failed",
    "divisa/english: fetch failed",
    "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/english: fetch failed"
+   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
 }
