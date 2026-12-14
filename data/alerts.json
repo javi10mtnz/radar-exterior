@@ -1,11 +1,93 @@
 {
- "updatedAt": "2026-12-14T01:26:43.612Z",
+ "updatedAt": "2026-12-14T16:25:24.105Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
  "refresh": "Cada 15–30 minutos",
  "data": {
   "items": [
+   {
+    "id": "action could face manufacturing mexico over policies trade",
+    "type": "arancel",
+    "title": "Mexico could face US trade action over manufacturing policies",
+    "url": "http://www.austinglobe.com/news/279500119/mexico-could-face-us-trade-action-over-manufacturing-policies",
+    "domain": "austinglobe.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-13T16:45:00Z",
+    "countries": [
+     "US",
+     "MX"
+    ],
+    "sectors": [
+     "industria"
+    ],
+    "severity": "media"
+   },
+   {
+    "id": "china host rivalry spotlight summit trade trump with",
+    "type": "arancel",
+    "title": "Trump to host G20 summit with US - China trade and AI rivalry in the spotlight",
+    "url": "https://www.wbaltv.com/article/trump-g20-summit-china-trade-ai-rivalry/74686753",
+    "domain": "wbaltv.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-13T16:45:00Z",
+    "countries": [
+     "US",
+     "CN"
+    ],
+    "sectors": [
+     "tech"
+    ],
+    "severity": "media"
+   },
+   {
+    "id": "dispute india litres million releases scotch tariff whisky",
+    "type": "arancel",
+    "title": "India releases a million litres of Scotch whisky as tariff dispute resolved",
+    "url": "https://www.eveshamjournal.co.uk/news/national/26814165.india-releases-million-litres-scotch-whisky-tariff-dispute-resolved/",
+    "domain": "eveshamjournal.co.uk",
+    "lang": "en",
+    "sourceCountry": "United Kingdom",
+    "at": "2026-12-13T16:45:00Z",
+    "countries": [
+     "IN"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "amitabh bring business costs down kant outperform vietnam",
+    "type": "arancel",
+    "title": "Bring down business costs , outperform Vietnam : Amitabh Kant message to states after India Canada trade deal",
+    "url": "https://www.businesstoday.in/latest/economy/story/bring-down-business-costs-outperform-mexico-and-vietnam-amitabh-kants-message-to-states-after-india-canada-trade-deal-572979-2026-12-13",
+    "domain": "businesstoday.in",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-12-13T16:45:00Z",
+    "countries": [
+     "IN",
+     "CA"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "accompanies amid deal goyal modi piyush talks trade",
+    "type": "arancel",
+    "title": "Piyush Goyal accompanies PM Modi to US amid trade deal talks",
+    "url": "https://www.business-standard.com/economy/news/piyush-goyal-accompanies-pm-modi-to-us-amid-india-us-trade-deal-talks-126121300731_1.html",
+    "domain": "business-standard.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-12-13T16:45:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
    {
     "id": "canada conclude eliminate india talks tariffs trade",
     "type": "regulacion",
@@ -349,50 +431,16 @@
     ],
     "sectors": [],
     "severity": "baja"
-   },
-   {
-    "id": "china cotton exports india sheet terry towel weaken",
-    "type": "arancel",
-    "title": "India cotton sheet , terry towel exports to US weaken as China gains market share : Report",
-    "url": "http://www.calcuttanews.net/news/279488213/india-cotton-sheet-terry-towel-exports-to-us-weaken-as-china-gains-market-share-report",
-    "domain": "calcuttanews.net",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-12-07T11:45:00Z",
-    "countries": [
-     "US",
-     "CN",
-     "IN"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "companies duty fransiscus give legal nanga roka warn",
-    "type": "sancion",
-    "title": "Give AI Companies a Legal Duty to Warn - By Fransiscus Nanga Roka",
-    "url": "https://www.opinionnigeria.com/give-ai-companies-a-legal-duty-to-warn-by-fransiscus-nanga-roka/",
-    "domain": "opinionnigeria.com",
-    "lang": "en",
-    "sourceCountry": "Nigeria",
-    "at": "2026-12-07T11:45:00Z",
-    "countries": [],
-    "sectors": [
-     "tech"
-    ],
-    "severity": "baja"
    }
   ],
   "partialErrors": [
-   "arancel/english: fetch failed",
-   "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "logistica/english: fetch failed",
+   "sancion/english: fetch failed",
+   "sancion/spanish: fetch failed",
    "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
+   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
 }
