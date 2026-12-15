@@ -1,8 +1,8 @@
 {
  "fx": {
   "ok": true,
-  "updatedAt": "2026-12-14T16:19:14.735Z",
-  "ms": 1585
+  "updatedAt": "2026-12-15T12:59:07.110Z",
+  "ms": 399
  },
  "chokepoints": {
   "ok": false,
@@ -10,28 +10,28 @@
   "ms": 1845,
   "skipped": false,
   "error": "PortWatch: Unable to perform query. Too many requests.",
-  "failedAt": "2026-12-14T16:19:14.845Z"
+  "failedAt": "2026-12-15T12:59:07.250Z"
  },
  "electricity": {
   "ok": true,
-  "updatedAt": "2026-12-14T16:19:16.782Z",
-  "ms": 1937
+  "updatedAt": "2026-12-15T12:59:08.208Z",
+  "ms": 959
  },
  "alerts": {
   "ok": true,
-  "updatedAt": "2026-12-14T16:25:24.105Z",
-  "ms": 367324,
-  "warnings": 7
+  "updatedAt": "2026-12-15T13:04:52.696Z",
+  "ms": 344488,
+  "warnings": 11
  },
  "tenders": {
   "ok": true,
-  "updatedAt": "2026-12-14T16:25:32.057Z",
-  "ms": 7951
+  "updatedAt": "2026-12-15T13:05:01.224Z",
+  "ms": 8529
  },
  "commodities": {
   "ok": false,
   "skipped": true,
   "error": "SKIP: falta FRED_API_KEY (opcional)",
-  "failedAt": "2026-12-14T16:25:32.058Z"
+  "failedAt": "2026-12-15T13:05:01.226Z"
  }
 }
