@@ -1,11 +1,26 @@
 {
- "updatedAt": "2026-12-15T13:04:52.696Z",
+ "updatedAt": "2026-12-16T06:35:05.145Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
  "refresh": "Cada 15–30 minutos",
  "data": {
   "items": [
+   {
+    "id": "aranceles cosmeticos eximir myung pide presidente sheinbaum surcoreano",
+    "type": "arancel",
+    "title": "El presidente surcoreano , Lee Jae - myung , pide a Sheinbaum eximir de aranceles a sus cosméticos en México",
+    "url": "https://lopezdoriga.com/internacional/el-presidente-surcoreano-lee-jae-myung-pide-a-sheinbaum-eximir-de-aranceles-a-sus-cosmeticos-en-mexico/",
+    "domain": "lopezdoriga.com",
+    "lang": "es",
+    "sourceCountry": "Mexico",
+    "at": "2026-12-16T05:30:00Z",
+    "countries": [
+     "MX"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
    {
     "id": "boost deal exports india intensive jobs labour trade",
     "type": "arancel",
@@ -774,182 +789,10 @@
     ],
     "sectors": [],
     "severity": "baja"
-   },
-   {
-    "id": "court dispute from port scotch tariff tests whisky",
-    "type": "regulacion",
-    "title": "From port to court : How Scotch whisky tariff dispute tests India - UK trade deal",
-    "url": "https://www.moneycontrol.com/news/consumer/liquor/from-port-to-court-how-scotch-whisky-tariff-dispute-tests-india-uk-trade-deal-14099514.html",
-    "domain": "moneycontrol.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-12-09T06:30:00Z",
-    "countries": [
-     "GB",
-     "IN"
-    ],
-    "sectors": [
-     "transporte"
-    ],
-    "severity": "media"
-   },
-   {
-    "id": "canada confident deal during india modi trade with",
-    "type": "regulacion",
-    "title": "India Confident of Trade Deal with Canada During PM Modi December Visit",
-    "url": "https://openthemagazine.com/world/99-confident-of-deal-indian-high-commissioner-to-canada-looks-forward-to-bilateral-trade-deal",
-    "domain": "openthemagazine.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-12-09T06:30:00Z",
-    "countries": [
-     "IN",
-     "CA"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "case china kill switch trade trade unveil with",
-    "type": "geo",
-    "title": "EU set to unveil kill switch in case of trade war with China | Trade War News",
-    "url": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china",
-    "domain": "aljazeera.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-12-09T06:30:00Z",
-    "countries": [
-     "CN",
-     "EU"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "case china dominican kill switch trade unveil with",
-    "type": "geo",
-    "title": "EU set to unveil kill switch in case of trade war with China - Dominican Republic Post – Caribbean News , Business , Travel & Culture",
-    "url": "https://dominicanrepublicpost.com/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china/",
-    "domain": "dominicanrepublicpost.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-12-09T06:30:00Z",
-    "countries": [
-     "CN",
-     "EU"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "announces bessent economic iran israel reckoning sanctions treasury",
-    "type": "geo",
-    "title": "An economic reckoning ? US Treasury Bessent announces new Iran sanctions | US - Israel war on Iran News",
-    "url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions",
-    "domain": "aljazeera.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-12-09T06:30:00Z",
-    "countries": [
-     "US",
-     "IR"
-    ],
-    "sectors": [],
-    "severity": "alta"
-   },
-   {
-    "id": "amid crude even inch prices risks shipping stocks",
-    "type": "sancion",
-    "title": "Oil prices inch up amid shipping risks , even as US crude stocks rise – Ghanamma . com",
-    "url": "https://www.ghanamma.com/2026/12/09/oil-prices-inch-up-amid-shipping-risks-even-as-us-crude-stocks-rise/",
-    "domain": "ghanamma.com",
-    "lang": "en",
-    "sourceCountry": "Ghana",
-    "at": "2026-12-09T06:30:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [
-     "energia",
-     "transporte"
-    ],
-    "severity": "baja"
-   },
-   {
-    "id": "aerospace chinese experts factory firm installed iranian machinery",
-    "type": "sancion",
-    "title": "Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions , Reuters – Ya Libnan",
-    "url": "https://yalibnan.com/2026/12/08/chinese-experts-installed-machinery-at-iranian-factory-run-by-aerospace-firm-subject-to-us-sanctions-reuters/",
-    "domain": "yalibnan.com",
-    "lang": "en",
-    "sourceCountry": "Syria",
-    "at": "2026-12-08T17:15:00Z",
-    "countries": [
-     "US",
-     "CN",
-     "IR"
-    ],
-    "sectors": [
-     "industria"
-    ],
-    "severity": "alta"
-   },
-   {
-    "id": "arab chinese experts factory installed iranian machinery news",
-    "type": "sancion",
-    "title": "Arab News | Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions : sources",
-    "url": "https://www.arabnews.com/middle-east/chinese-experts-installed-machinery-at-iranian-factory-run-by-aerospace-firm-subject-to-us-sanctions-sources-3015674",
-    "domain": "arabnews.com",
-    "lang": "en",
-    "sourceCountry": "Saudi Arabia",
-    "at": "2026-12-08T17:15:00Z",
-    "countries": [
-     "US",
-     "CN",
-     "IR"
-    ],
-    "sectors": [
-     "industria"
-    ],
-    "severity": "alta"
-   },
-   {
-    "id": "allows china hong import india kong refiners vessels",
-    "type": "logistica",
-    "title": "India allows refiners to use China , Hong Kong vessels to import oil , gas",
-    "url": "https://www.thehindubusinessline.com/economy/india-allows-refiners-to-use-china-hong-kong-vessels-to-import-oil-gas/article71792075.ece",
-    "domain": "thehindubusinessline.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-12-08T17:15:00Z",
-    "countries": [
-     "CN",
-     "IN"
-    ],
-    "sectors": [
-     "energia",
-     "transporte"
-    ],
-    "severity": "media"
-   },
-   {
-    "id": "amid canada import narrowed october surplus tariffs trade",
-    "type": "geo",
-    "title": "Canada trade surplus narrowed in October amid U . S . tariffs , import bans - National",
-    "url": "https://globalnews.ca/news/12183843/trade-surplus-october-2026/",
-    "domain": "globalnews.ca",
-    "lang": "en",
-    "sourceCountry": "Canada",
-    "at": "2026-12-08T17:15:00Z",
-    "countries": [
-     "CA"
-    ],
-    "sectors": [],
-    "severity": "baja"
    }
   ],
   "partialErrors": [
-   "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "sancion/english: fetch failed",
    "sancion/spanish: fetch failed",
    "logistica/english: fetch failed",

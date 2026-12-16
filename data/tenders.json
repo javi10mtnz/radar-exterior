@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T13:05:01.224Z",
+ "updatedAt": "2026-12-16T06:35:13.636Z",
  "file": "tenders.json",
  "source": "TED – Tenders Electronic Daily (Oficina de Publicaciones de la UE)",
  "sourceUrl": "https://ted.europa.eu/",
@@ -759,28 +759,6 @@
     "url": "https://ted.europa.eu/es/notice/-/detail/864908-2026"
    },
    {
-    "id": "864543-2026",
-    "title": "Polonia – Equipo electrónico – Dostawa sprzętu do Centrum Nauki i Techniki EC1 w Łodzi",
-    "buyer": "\"EC1 Łódź - Miasto Kultury\" w Łodzi",
-    "country": "POL",
-    "countryName": "Polonia",
-    "countryIso2": null,
-    "cpv": [
-     "31710000",
-     "30232110",
-     "30231300"
-    ],
-    "sectors": [
-     "energia",
-     "tech"
-    ],
-    "published": "2026-12-14",
-    "deadline": "2026-12-16",
-    "value": null,
-    "currency": "EUR",
-    "url": "https://ted.europa.eu/es/notice/-/detail/864543-2026"
-   },
-   {
     "id": "864594-2026",
     "title": "Alemania – Servicios financieros y de seguros – Betankung mittels Tankkarten (2026)",
     "buyer": "Berliner Stadtreinigungsbetriebe Anstalt des öffentlichen Rechts",
@@ -802,6 +780,28 @@
     "value": null,
     "currency": "EUR",
     "url": "https://ted.europa.eu/es/notice/-/detail/864594-2026"
+   },
+   {
+    "id": "865470-2026",
+    "title": "Polonia – Gasolina sin plomo – Zakup paliw płynnych do pojazdów służbowych w formie bezgotówkowej ( PB-95, ON )",
+    "buyer": "Państwowy Instytut Medyczny Ministerstwa Spraw Wewnętrznych i Administracji",
+    "country": "POL",
+    "countryName": "Polonia",
+    "countryIso2": null,
+    "cpv": [
+     "09132100",
+     "09134100",
+     "30163100"
+    ],
+    "sectors": [
+     "energia",
+     "tech"
+    ],
+    "published": "2026-12-14",
+    "deadline": "2026-12-21",
+    "value": null,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/865470-2026"
    },
    {
     "id": "865441-2026",
