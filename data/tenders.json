@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T17:38:27.750Z",
+ "updatedAt": "2026-12-16T23:38:51.136Z",
  "file": "tenders.json",
  "source": "TED – Tenders Electronic Daily (Oficina de Publicaciones de la UE)",
  "sourceUrl": "https://ted.europa.eu/",
@@ -155,6 +155,27 @@
     "url": "https://ted.europa.eu/es/notice/-/detail/865411-2026"
    },
    {
+    "id": "865471-2026",
+    "title": "Grecia – Aceite de oliva – Διακήρυξη 09/2026",
+    "buyer": "ΧVI Μηχανοκίνητη Μεραρχία Πεζικού",
+    "country": "GRC",
+    "countryName": "Grecia",
+    "countryIso2": null,
+    "cpv": [
+     "15411110",
+     "15411110",
+     "15411110"
+    ],
+    "sectors": [
+     "alim"
+    ],
+    "published": "2026-12-14",
+    "deadline": "",
+    "value": 597600,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/865471-2026"
+   },
+   {
     "id": "864931-2026",
     "title": "Países Bajos – Flores cortadas – Bloemen & Overige Geschenken",
     "buyer": "Nederlandse Organisatie voor toegepast-natuurwetenschappelijk onderzoek TNO",
@@ -278,6 +299,27 @@
     "value": 90000,
     "currency": "EUR",
     "url": "https://ted.europa.eu/es/notice/-/detail/864699-2026"
+   },
+   {
+    "id": "865472-2026",
+    "title": "Eslovenia – Alimentos, bebidas, tabaco y productos afines – Sukcesivna dobava konvencionalnih živil in živil iz shem kakovosti",
+    "buyer": "VRTEC POSTOJNA",
+    "country": "SVN",
+    "countryName": "Eslovenia",
+    "countryIso2": null,
+    "cpv": [
+     "15000000",
+     "15000000",
+     "15000000"
+    ],
+    "sectors": [
+     "alim"
+    ],
+    "published": "2026-12-14",
+    "deadline": "2026-12-17",
+    "value": null,
+    "currency": "EUR",
+    "url": "https://ted.europa.eu/es/notice/-/detail/865472-2026"
    },
    {
     "id": "865093-2026",
