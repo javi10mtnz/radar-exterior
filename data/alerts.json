@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T03:35:37.957Z",
+ "updatedAt": "2026-12-17T17:00:22.986Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
@@ -7,16 +7,30 @@
  "data": {
   "items": [
    {
-    "id": "benefit billion double india people trade will years",
+    "id": "acuerdo anuncian aranceles colombia comercial elimina mutuos",
     "type": "arancel",
-    "title": "EU - India FTA will benefit 2 billion people , double trade in 5 years : German envoy Jasper Wieck",
-    "url": "http://www.bignewsnetwork.com/news/279508340/eu-india-fta-will-benefit-2-billion-people-double-trade-in-5-years-german-envoy-jasper-wieck",
-    "domain": "bignewsnetwork.com",
-    "lang": "en",
+    "title": "EE . UU . y Colombia anuncian un acuerdo comercial que elimina aranceles mutuos",
+    "url": "https://es.euronews.com/2026/12/17/eeuu-colombia-acuerdo-comercial-elimina-aranceles",
+    "domain": "es.euronews.com",
+    "lang": "es",
     "sourceCountry": "United States",
-    "at": "2026-12-16T21:15:00Z",
+    "at": "2026-12-17T10:00:00Z",
     "countries": [
-     "DE",
+     "CO"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "after double exports gjepc india jewellery nearly years",
+    "type": "regulacion",
+    "title": "India gem , jewellery exports to EU may nearly double to USD 5 bn in 3 years after FTA : GJEPC",
+    "url": "https://news.webindia123.com/news/Articles/Business/20261217/4534029.html",
+    "domain": "news.webindia123.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-12-17T10:00:00Z",
+    "countries": [
      "IN",
      "EU"
     ],
@@ -24,24 +38,121 @@
     "severity": "media"
    },
    {
-    "id": "boost competitiveness duties eliminate engineering export india msme",
-    "type": "arancel",
-    "title": "India - EU FTA to eliminate engineering export duties , boost MSME competitiveness : Industry",
-    "url": "http://www.bignewsnetwork.com/news/279508336/india-eu-fta-to-eliminate-engineering-export-duties-boost-msme-competitiveness-industry",
-    "domain": "bignewsnetwork.com",
+    "id": "2030 500b india reach states trade united",
+    "type": "regulacion",
+    "title": "India And The United States - Trade To Reach $500B By 2030",
+    "url": "https://www.armstrongeconomics.com/world-news/world-trade/india-and-the-united-states-trade-to-reach-500b-by-2030/",
+    "domain": "armstrongeconomics.com",
     "lang": "en",
     "sourceCountry": "United States",
-    "at": "2026-12-16T21:15:00Z",
+    "at": "2026-12-17T10:00:00Z",
+    "countries": [
+     "US",
+     "IN"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "billion boost create exports india indus jobs lakh",
+    "type": "regulacion",
+    "title": "India - EU FTA to boost exports by $75 billion , create 20 lakh jobs : CTI – Indus Age",
+    "url": "https://www.indusage.com.au/?p=100387",
+    "domain": "indusage.com.au",
+    "lang": "en",
+    "sourceCountry": "Australia",
+    "at": "2026-12-17T10:00:00Z",
     "countries": [
      "IN",
      "EU"
     ],
     "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "becoming boost china dependent switzerland trade with without",
+    "type": "regulacion",
+    "title": "Switzerland can boost trade with China without becoming dependent",
+    "url": "https://www.swissinfo.ch/eng/trade-policy/switzerland-can-boost-trade-with-china-without-becoming-dependent/92468622",
+    "domain": "swissinfo.ch",
+    "lang": "en",
+    "sourceCountry": "Switzerland",
+    "at": "2026-12-17T10:00:00Z",
+    "countries": [
+     "CN",
+     "CH"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "coming expects force india into lithuania months sees",
+    "type": "regulacion",
+    "title": "Lithuania sees India - EU FTA coming into force in 6 - 7 months , expects major boost to bilateral trade : Ambassador Diana Mickeviciene",
+    "url": "https://news.webindia123.com/news/Articles/World/20261217/4533990.html",
+    "domain": "news.webindia123.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-12-17T10:00:00Z",
+    "countries": [
+     "IN",
+     "EU"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "bhandari deals hails india pradeep says trade with",
+    "type": "regulacion",
+    "title": "BJP Pradeep Bhandari hails India - EU FTA , says trade deals with developed economies give India competitive edge",
+    "url": "https://news.webindia123.com/news/Articles/India/20261217/4533943.html",
+    "domain": "news.webindia123.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-12-17T10:00:00Z",
+    "countries": [
+     "IN",
+     "EU"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "brasil costar diario dolares millones noticia podria tension",
+    "type": "arancel",
+    "title": "La tensión con Brasil podría costar 4 . 000 millones de dólares - Diario Hoy En la noticia",
+    "url": "https://diariohoy.net/politica/la-tension-con-brasil-podria-costar-4000-millones-de-dolares-291316",
+    "domain": "diariohoy.net",
+    "lang": "es",
+    "sourceCountry": "Argentina",
+    "at": "2026-12-16T21:15:00Z",
+    "countries": [
+     "BR"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "advierte aranceles automotriz industria mexicana nuevos riesgo",
+    "type": "arancel",
+    "title": "Advierte industria automotriz mexicana riesgo por nuevos aranceles de EU",
+    "url": "https://www.elpuntocritico.com/nacionales/163-noticias-de-mexico-en-resumen/225797-advierte-industria-automotriz-mexicana-riesgo-por-nuevos-aranceles-de-eu",
+    "domain": "elpuntocritico.com",
+    "lang": "es",
+    "sourceCountry": "Mexico",
+    "at": "2026-12-16T21:15:00Z",
+    "countries": [
+     "MX",
+     "EU"
+    ],
+    "sectors": [
+     "industria"
+    ],
     "severity": "media"
    },
    {
     "id": "credits expanding export giriraj govt india modi singh",
-    "type": "arancel",
+    "type": "regulacion",
     "title": "Giriraj Singh credits Modi govt for expanding India export opportunities , targets USD 100 billion in textile exports",
     "url": "http://www.newzealandstar.com/news/279508201/giriraj-singh-credits-modi-govt-for-expanding-india-export-opportunities-targets-usd-100-billion-in-textile-exports",
     "domain": "newzealandstar.com",
@@ -59,6 +170,39 @@
     "type": "regulacion",
     "title": "PM Modi invites European firms to invest in India , calls for doubling bilateral trade in five years",
     "url": "http://www.bignewsnetwork.com/news/279508335/pm-modi-invites-european-firms-to-invest-in-india-calls-for-doubling-bilateral-trade-in-five-years",
+    "domain": "bignewsnetwork.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-16T21:15:00Z",
+    "countries": [
+     "IN",
+     "EU"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "benefit billion double india people trade will years",
+    "type": "regulacion",
+    "title": "EU - India FTA will benefit 2 billion people , double trade in 5 years : German envoy Jasper Wieck",
+    "url": "http://www.bignewsnetwork.com/news/279508340/eu-india-fta-will-benefit-2-billion-people-double-trade-in-5-years-german-envoy-jasper-wieck",
+    "domain": "bignewsnetwork.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-16T21:15:00Z",
+    "countries": [
+     "DE",
+     "IN",
+     "EU"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "boost competitiveness duties eliminate engineering export india msme",
+    "type": "regulacion",
+    "title": "India - EU FTA to eliminate engineering export duties , boost MSME competitiveness : Industry",
+    "url": "http://www.bignewsnetwork.com/news/279508336/india-eu-fta-to-eliminate-engineering-export-duties-boost-msme-competitiveness-industry",
     "domain": "bignewsnetwork.com",
     "lang": "en",
     "sourceCountry": "United States",
@@ -979,79 +1123,17 @@
      "tech"
     ],
     "severity": "baja"
-   },
-   {
-    "id": "afirman aristegui carteles gobierno rubio superan trump vivo",
-    "type": "sancion",
-    "title": "Aristegui en Vivo : Trump y Rubio afirman que carteles superan al gobierno en México ; EE . UU . sanciona a red del CJNG ( 10 / 12 / 2026 )",
-    "url": "https://aristeguinoticias.com/1012/mexico/aristegui-en-vivo-trump-y-rubio-afirman-que-carteles-superan-al-gobierno-en-mexico-ee-uu-sanciona-a-red-del-cjng-10-12-2026/",
-    "domain": "aristeguinoticias.com",
-    "lang": "es",
-    "sourceCountry": "Mexico",
-    "at": "2026-12-10T15:00:00Z",
-    "countries": [
-     "US",
-     "MX"
-    ],
-    "sectors": [],
-    "severity": "alta"
-   },
-   {
-    "id": "aranceles autos cuestan hasta trump",
-    "type": "arancel",
-    "title": "Aranceles de Trump : autos cuestan hasta $6 , 000 más",
-    "url": "https://eldiariony.com/2026/12/10/aranceles-de-trump-elevan-el-precio-de-los-autos-pagarias-hasta-6000-mas/",
-    "domain": "eldiariony.com",
-    "lang": "es",
-    "sourceCountry": "United States",
-    "at": "2026-12-10T15:00:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "acuerdo aranceles eeuu enclaveeconomica frenar mexico para video",
-    "type": "arancel",
-    "title": "Video : México y EEUU : ¿ Acuerdo para frenar los aranceles ? EnClaveEconómica por Diario Gestión",
-    "url": "https://www.deperu.com/tv/-LlIvK5ARlk.mexico-y-eeuu-acuerdo-para-frenar-los-aranceles-enclaveeconomica.UC1FZF46zaC26_CynNc786_g.html",
-    "domain": "deperu.com",
-    "lang": "es",
-    "sourceCountry": "United States",
-    "at": "2026-12-10T15:00:00Z",
-    "countries": [
-     "US",
-     "MX"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "canada deal doesnt expect rubio says trade with",
-    "type": "geo",
-    "title": "Rubio says he doesnt expect a trade deal with Canada until next year",
-    "url": "https://cedarnews.net/newstasks/1264382/rubio-he-doesnt-says-expect-trade-deal/",
-    "domain": "cedarnews.net",
-    "lang": "en",
-    "sourceCountry": "Lebanon",
-    "at": "2026-12-10T15:00:00Z",
-    "countries": [
-     "CA"
-    ],
-    "sectors": [],
-    "severity": "baja"
    }
   ],
   "partialErrors": [
    "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "arancel/spanish: fetch failed",
-   "sancion/english: fetch failed",
-   "sancion/spanish: fetch failed",
-   "logistica/english: fetch failed",
+   "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
+   "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "geo/spanish: fetch failed"
   ]
  }
 }
