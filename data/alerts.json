@@ -1,11 +1,58 @@
 {
- "updatedAt": "2026-12-17T17:00:22.986Z",
+ "updatedAt": "2026-12-17T21:14:35.988Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
  "refresh": "Cada 15–30 minutos",
  "data": {
   "items": [
+   {
+    "id": "divide exports highlighting luxury november surged swiss watch",
+    "type": "arancel",
+    "title": "Swiss Watch Exports Surged in November , Highlighting Luxury Divide",
+    "url": "https://www.morningstar.com/news/dow-jones/202612171740/swiss-watch-exports-surged-in-november-highlighting-luxury-divide",
+    "domain": "morningstar.com",
+    "lang": "en",
+    "sourceCountry": "China",
+    "at": "2026-12-17T10:00:00Z",
+    "countries": [
+     "CH"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "2030 500b india reach states trade united",
+    "type": "arancel",
+    "title": "India And The United States - Trade To Reach $500B By 2030",
+    "url": "https://www.armstrongeconomics.com/world-news/world-trade/india-and-the-united-states-trade-to-reach-500b-by-2030/",
+    "domain": "armstrongeconomics.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-17T10:00:00Z",
+    "countries": [
+     "US",
+     "IN"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "coming expects force india into lithuania months sees",
+    "type": "arancel",
+    "title": "Lithuania sees India - EU FTA coming into force in 6 - 7 months , expects major boost to bilateral trade : Ambassador Diana Mickeviciene",
+    "url": "https://news.webindia123.com/news/Articles/World/20261217/4533990.html",
+    "domain": "news.webindia123.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-12-17T10:00:00Z",
+    "countries": [
+     "IN",
+     "EU"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
    {
     "id": "acuerdo anuncian aranceles colombia comercial elimina mutuos",
     "type": "arancel",
@@ -33,22 +80,6 @@
     "countries": [
      "IN",
      "EU"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "2030 500b india reach states trade united",
-    "type": "regulacion",
-    "title": "India And The United States - Trade To Reach $500B By 2030",
-    "url": "https://www.armstrongeconomics.com/world-news/world-trade/india-and-the-united-states-trade-to-reach-500b-by-2030/",
-    "domain": "armstrongeconomics.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-12-17T10:00:00Z",
-    "countries": [
-     "US",
-     "IN"
     ],
     "sectors": [],
     "severity": "media"
@@ -86,10 +117,10 @@
     "severity": "media"
    },
    {
-    "id": "coming expects force india into lithuania months sees",
+    "id": "bhandari deals hails india pradeep says trade with",
     "type": "regulacion",
-    "title": "Lithuania sees India - EU FTA coming into force in 6 - 7 months , expects major boost to bilateral trade : Ambassador Diana Mickeviciene",
-    "url": "https://news.webindia123.com/news/Articles/World/20261217/4533990.html",
+    "title": "BJP Pradeep Bhandari hails India - EU FTA , says trade deals with developed economies give India competitive edge",
+    "url": "https://news.webindia123.com/news/Articles/India/20261217/4533943.html",
     "domain": "news.webindia123.com",
     "lang": "en",
     "sourceCountry": "India",
@@ -102,14 +133,46 @@
     "severity": "media"
    },
    {
-    "id": "bhandari deals hails india pradeep says trade with",
-    "type": "regulacion",
-    "title": "BJP Pradeep Bhandari hails India - EU FTA , says trade deals with developed economies give India competitive edge",
-    "url": "https://news.webindia123.com/news/Articles/India/20261217/4533943.html",
-    "domain": "news.webindia123.com",
+    "id": "credits expanding export giriraj govt india modi singh",
+    "type": "arancel",
+    "title": "Giriraj Singh credits Modi govt for expanding India export opportunities , targets USD 100 billion in textile exports",
+    "url": "http://www.newzealandstar.com/news/279508201/giriraj-singh-credits-modi-govt-for-expanding-india-export-opportunities-targets-usd-100-billion-in-textile-exports",
+    "domain": "newzealandstar.com",
     "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-12-17T10:00:00Z",
+    "sourceCountry": "New Zealand",
+    "at": "2026-12-16T21:15:00Z",
+    "countries": [
+     "IN"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "benefit billion double india people trade will years",
+    "type": "arancel",
+    "title": "EU - India FTA will benefit 2 billion people , double trade in 5 years : German envoy Jasper Wieck",
+    "url": "http://www.bignewsnetwork.com/news/279508340/eu-india-fta-will-benefit-2-billion-people-double-trade-in-5-years-german-envoy-jasper-wieck",
+    "domain": "bignewsnetwork.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-16T21:15:00Z",
+    "countries": [
+     "DE",
+     "IN",
+     "EU"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "boost competitiveness duties eliminate engineering export india msme",
+    "type": "arancel",
+    "title": "India - EU FTA to eliminate engineering export duties , boost MSME competitiveness : Industry",
+    "url": "http://www.bignewsnetwork.com/news/279508336/india-eu-fta-to-eliminate-engineering-export-duties-boost-msme-competitiveness-industry",
+    "domain": "bignewsnetwork.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-16T21:15:00Z",
     "countries": [
      "IN",
      "EU"
@@ -151,58 +214,10 @@
     "severity": "media"
    },
    {
-    "id": "credits expanding export giriraj govt india modi singh",
-    "type": "regulacion",
-    "title": "Giriraj Singh credits Modi govt for expanding India export opportunities , targets USD 100 billion in textile exports",
-    "url": "http://www.newzealandstar.com/news/279508201/giriraj-singh-credits-modi-govt-for-expanding-india-export-opportunities-targets-usd-100-billion-in-textile-exports",
-    "domain": "newzealandstar.com",
-    "lang": "en",
-    "sourceCountry": "New Zealand",
-    "at": "2026-12-16T21:15:00Z",
-    "countries": [
-     "IN"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
     "id": "calls doubling european firms india invest invites modi",
     "type": "regulacion",
     "title": "PM Modi invites European firms to invest in India , calls for doubling bilateral trade in five years",
     "url": "http://www.bignewsnetwork.com/news/279508335/pm-modi-invites-european-firms-to-invest-in-india-calls-for-doubling-bilateral-trade-in-five-years",
-    "domain": "bignewsnetwork.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-12-16T21:15:00Z",
-    "countries": [
-     "IN",
-     "EU"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "benefit billion double india people trade will years",
-    "type": "regulacion",
-    "title": "EU - India FTA will benefit 2 billion people , double trade in 5 years : German envoy Jasper Wieck",
-    "url": "http://www.bignewsnetwork.com/news/279508340/eu-india-fta-will-benefit-2-billion-people-double-trade-in-5-years-german-envoy-jasper-wieck",
-    "domain": "bignewsnetwork.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-12-16T21:15:00Z",
-    "countries": [
-     "DE",
-     "IN",
-     "EU"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "boost competitiveness duties eliminate engineering export india msme",
-    "type": "regulacion",
-    "title": "India - EU FTA to eliminate engineering export duties , boost MSME competitiveness : Industry",
-    "url": "http://www.bignewsnetwork.com/news/279508336/india-eu-fta-to-eliminate-engineering-export-duties-boost-msme-competitiveness-industry",
     "domain": "bignewsnetwork.com",
     "lang": "en",
     "sourceCountry": "United States",
@@ -1126,14 +1141,13 @@
    }
   ],
   "partialErrors": [
-   "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "sancion/english: fetch failed",
+   "sancion/spanish: fetch failed",
+   "logistica/english: fetch failed",
+   "regulacion/english: fetch failed",
    "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/spanish: fetch failed"
+   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
 }
