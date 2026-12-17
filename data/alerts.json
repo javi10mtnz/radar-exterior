@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T23:38:42.428Z",
+ "updatedAt": "2026-12-17T03:35:37.957Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
@@ -68,6 +68,24 @@
      "EU"
     ],
     "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "china leave rare summits tariffs tensions trade trump",
+    "type": "geo",
+    "title": "US - China trade tensions : Trump - Xi summits leave tariffs , rare earth disputes unresolved",
+    "url": "https://www.thehindubusinessline.com/news/world/china-gains-upper-hand-in-trade-war-as-trump-xi-diplomacy-yields-few-results/article71821366.ece",
+    "domain": "thehindubusinessline.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-12-16T07:30:00Z",
+    "countries": [
+     "US",
+     "CN"
+    ],
+    "sectors": [
+     "tech"
+    ],
     "severity": "media"
    },
    {
@@ -143,24 +161,6 @@
     "domain": "cnbc.com",
     "lang": "en",
     "sourceCountry": "United States",
-    "at": "2026-12-16T07:30:00Z",
-    "countries": [
-     "US",
-     "CN"
-    ],
-    "sectors": [
-     "tech"
-    ],
-    "severity": "media"
-   },
-   {
-    "id": "china leave rare summits tariffs tensions trade trump",
-    "type": "arancel",
-    "title": "US - China trade tensions : Trump - Xi summits leave tariffs , rare earth disputes unresolved",
-    "url": "https://www.thehindubusinessline.com/news/world/china-gains-upper-hand-in-trade-war-as-trump-xi-diplomacy-yields-few-results/article71821366.ece",
-    "domain": "thehindubusinessline.com",
-    "lang": "en",
-    "sourceCountry": "India",
     "at": "2026-12-16T07:30:00Z",
     "countries": [
      "US",
@@ -1041,49 +1041,17 @@
     ],
     "sectors": [],
     "severity": "baja"
-   },
-   {
-    "id": "discuss enhance investment opportunities pakistan trade",
-    "type": "regulacion",
-    "title": "US , Pakistan discuss opportunities to enhance trade , investment",
-    "url": "https://dunyanews.tv/en/Business/987446-us-pakistan-discuss-opportunities-to-enhance-trade-investment",
-    "domain": "dunyanews.tv",
-    "lang": "en",
-    "sourceCountry": "Pakistan",
-    "at": "2026-12-09T23:45:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "diversifyeu european market opening retailers trade urge wholesalers",
-    "type": "regulacion",
-    "title": "DiversifyEU : European retailers and wholesalers urge market opening , not new trade barriers - EUbusiness . com",
-    "url": "https://www.eubusiness.com/sme/diversifyeu-european-retailers-and-wholesalers-urge-market-opening-not-new-trade-barriers/",
-    "domain": "eubusiness.com",
-    "lang": "en",
-    "sourceCountry": "Greece",
-    "at": "2026-12-09T23:45:00Z",
-    "countries": [
-     "EU"
-    ],
-    "sectors": [],
-    "severity": "baja"
    }
   ],
   "partialErrors": [
-   "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "arancel/spanish: fetch failed",
    "sancion/english: fetch failed",
-   "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "sancion/spanish: fetch failed",
    "logistica/english: fetch failed",
-   "logistica/spanish: fetch failed",
-   "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/english: fetch failed",
-   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
+   "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
 }
