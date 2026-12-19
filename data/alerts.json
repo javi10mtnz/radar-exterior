@@ -1,11 +1,94 @@
 {
- "updatedAt": "2026-12-18T22:30:17.392Z",
+ "updatedAt": "2026-12-19T01:44:43.766Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
  "refresh": "Cada 15–30 minutos",
  "data": {
   "items": [
+   {
+    "id": "access canada deals grant india preferential trade with",
+    "type": "arancel",
+    "title": "India trade deals with Canada , US and EU grant preferential access to nearly half the world , says Piyush Goyal",
+    "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/latest-india-united-states-canada-eu-trade-deals-grant-preferential-access-to-nearly-half-the-world-says-piyush-goyal-import-tariffs-on-indian-goods/articleshow/136860263.cms",
+    "domain": "economictimes.indiatimes.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-12-19T01:00:00Z",
+    "countries": [
+     "US",
+     "IN",
+     "CA",
+     "EU"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "agrees extend importers refunds smaller tariff trump",
+    "type": "arancel",
+    "title": "US agrees to extend Trump tariff refunds for smaller importers",
+    "url": "https://www.taylorvilledailynews.com/us-agrees-to-extend-trump-tariff-refunds-for-smaller-importers/",
+    "domain": "taylorvilledailynews.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-19T01:00:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "auction buyers duty face factory ghana ghanamma price",
+    "type": "arancel",
+    "title": "US auction car buyers face duty on factory price in Ghana – Ghanamma . com",
+    "url": "https://www.ghanamma.com/2026/12/19/us-auction-car-buyers-face-duty-on-factory-price-in-ghana-2/",
+    "domain": "ghanamma.com",
+    "lang": "en",
+    "sourceCountry": "Ghana",
+    "at": "2026-12-19T01:00:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [
+     "industria"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "bill congress epstein happens overrides trump veto what",
+    "type": "arancel",
+    "title": "Congress overrides Trump veto of the Epstein bill – what happens now ? – Ghanamma . com",
+    "url": "https://www.ghanamma.com/2026/12/19/congress-overrides-trumps-veto-of-the-epstein-bill-what-happens-now-20/",
+    "domain": "ghanamma.com",
+    "lang": "en",
+    "sourceCountry": "Ghana",
+    "at": "2026-12-19T01:00:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "bullseye canada exporters give green indian light",
+    "type": "arancel",
+    "title": "A Bullseye For Indian Exporters As EU , US and Canada Give The Green Light",
+    "url": "https://wwd.com/sourcing-journal/trade/indian-exporters-eu-us-canada-trade-agreements-apparel-textiles-1239506471/",
+    "domain": "wwd.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-19T01:00:00Z",
+    "countries": [
+     "US",
+     "IN",
+     "CA",
+     "EU"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
    {
     "id": "acuerdo anuncian aranceles colombia comercial elimina mutuos",
     "type": "arancel",
@@ -1121,34 +1204,16 @@
     ],
     "sectors": [],
     "severity": "media"
-   },
-   {
-    "id": "computing controls export impose quantum technology",
-    "type": "sancion",
-    "title": "US to impose export controls on quantum computing technology",
-    "url": "https://www.freemalaysiatoday.com/category/business/2026/12/12/us-to-impose-export-controls-on-quantum-computing-technology",
-    "domain": "freemalaysiatoday.com",
-    "lang": "en",
-    "sourceCountry": "Malaysia",
-    "at": "2026-12-12T01:30:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [
-     "tech"
-    ],
-    "severity": "baja"
    }
   ],
   "partialErrors": [
-   "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "sancion/spanish: fetch failed",
+   "logistica/english: fetch failed",
+   "logistica/spanish: fetch failed",
    "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/spanish: fetch failed"
+   "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
 }
