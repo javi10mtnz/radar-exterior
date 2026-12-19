@@ -1,11 +1,28 @@
 {
- "updatedAt": "2026-12-19T07:52:24.449Z",
+ "updatedAt": "2026-12-19T14:08:05.014Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
  "refresh": "Cada 15–30 minutos",
  "data": {
   "items": [
+   {
+    "id": "auction buyers duty face factory ghana ghanamma price",
+    "type": "divisa",
+    "title": "US auction car buyers face duty on factory price in Ghana – Ghanamma . com",
+    "url": "https://www.ghanamma.com/2026/12/19/us-auction-car-buyers-face-duty-on-factory-price-in-ghana-2/",
+    "domain": "ghanamma.com",
+    "lang": "en",
+    "sourceCountry": "Ghana",
+    "at": "2026-12-19T01:00:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [
+     "industria"
+    ],
+    "severity": "baja"
+   },
    {
     "id": "access canada deals grant india preferential trade with",
     "type": "arancel",
@@ -37,23 +54,6 @@
      "US"
     ],
     "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "auction buyers duty face factory ghana ghanamma price",
-    "type": "arancel",
-    "title": "US auction car buyers face duty on factory price in Ghana – Ghanamma . com",
-    "url": "https://www.ghanamma.com/2026/12/19/us-auction-car-buyers-face-duty-on-factory-price-in-ghana-2/",
-    "domain": "ghanamma.com",
-    "lang": "en",
-    "sourceCountry": "Ghana",
-    "at": "2026-12-19T01:00:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [
-     "industria"
-    ],
     "severity": "baja"
    },
    {
@@ -1207,14 +1207,16 @@
    }
   ],
   "partialErrors": [
-   "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "arancel/english: fetch failed",
+   "arancel/spanish: fetch failed",
+   "sancion/english: fetch failed",
+   "sancion/spanish: fetch failed",
+   "logistica/english: fetch failed",
    "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/english: fetch failed",
-   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
+   "regulacion/english: fetch failed",
+   "divisa/spanish: fetch failed",
+   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
 }
