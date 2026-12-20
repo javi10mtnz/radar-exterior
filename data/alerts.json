@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T17:48:21.741Z",
+ "updatedAt": "2026-12-20T21:34:09.605Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
@@ -7,8 +7,54 @@
  "data": {
   "items": [
    {
+    "id": "after deal goal india make modi sets trade",
+    "type": "regulacion",
+    "title": "After trade deal , PM Modi sets a new goal for India Inc : Make Made in India the world most trusted brand",
+    "url": "https://www.businesstoday.in/india/story/after-trade-deals-pm-modi-sets-a-new-goal-for-india-inc-make-made-in-india-the-worlds-most-trusted-brand-574589-2026-12-20",
+    "domain": "businesstoday.in",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-12-20T17:45:00Z",
+    "countries": [
+     "IN"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "canada diversifies exports global rise sees trade",
+    "type": "regulacion",
+    "title": "Canada sees non - US exports rise as it diversifies global trade",
+    "url": "https://www.thenews.com.pk/latest/1428449-canada-sees-non-us-exports-rise-as-it-diversifies-global-trade",
+    "domain": "thenews.com.pk",
+    "lang": "en",
+    "sourceCountry": "Pakistan",
+    "at": "2026-12-20T17:45:00Z",
+    "countries": [
+     "US",
+     "CA"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "biscuits explains from modi month oman tonnes varanasi",
+    "type": "regulacion",
+    "title": "40 tonnes of biscuits from Varanasi to Oman in a month : PM Modi explains the power of trade deals",
+    "url": "https://www.businesstoday.in/india/story/40-tonnes-of-biscuits-from-varanasi-to-oman-in-a-month-pm-modi-explains-the-power-of-trade-deals-574591-2026-12-20",
+    "domain": "businesstoday.in",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-12-20T17:45:00Z",
+    "countries": [],
+    "sectors": [
+     "energia"
+    ],
+    "severity": "baja"
+   },
+   {
     "id": "canada diversify exports global soar trade tries works",
-    "type": "geo",
+    "type": "regulacion",
     "title": "Non - U . S . exports soar as Canada works to diversify its global trade tries",
     "url": "https://www.niagarafallsreview.ca/business/non-u-s-exports-soar-as-canada-works-to-diversify-its-global-trade-tries/article_002124d2-596e-5da4-86b3-cd93591f980e.html",
     "domain": "niagarafallsreview.ca",
@@ -20,6 +66,21 @@
     ],
     "sectors": [],
     "severity": "baja"
+   },
+   {
+    "id": "businessworld could exempt from import meat pork processors",
+    "type": "regulacion",
+    "title": "Meat processors could be exempt from pork import ban - BusinessWorld Online",
+    "url": "https://bworldonline.com/economy/2026/12/20/802413/meat-processors-could-be-exempt-from-pork-import-ban/",
+    "domain": "bworldonline.com",
+    "lang": "en",
+    "sourceCountry": "Philippines",
+    "at": "2026-12-20T12:15:00Z",
+    "countries": [],
+    "sectors": [
+     "alim"
+    ],
+    "severity": "media"
    },
    {
     "id": "auction buyers duty face factory ghana ghanamma price",
@@ -1094,10 +1155,9 @@
   "partialErrors": [
    "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "regulacion/english: fetch failed",
+   "sancion/spanish: fetch failed",
+   "logistica/english: fetch failed",
+   "logistica/spanish: fetch failed",
    "regulacion/spanish: fetch failed",
    "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
