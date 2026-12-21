@@ -1,11 +1,27 @@
 {
- "updatedAt": "2026-12-20T21:34:09.605Z",
+ "updatedAt": "2026-12-21T00:47:20.901Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
  "refresh": "Cada 15–30 minutos",
  "data": {
   "items": [
+   {
+    "id": "aplicara competiciones confirma europeas paquete participara rusia sanciones",
+    "type": "sancion",
+    "title": "La EHF confirma que aplicará el paquete de sanciones de la UE y Rusia no participará en competiciones europeas",
+    "url": "https://www.europapress.es/deportes/balonmano-00167/noticia-ehf-confirma-aplicara-paquete-sanciones-ue-rusia-no-participara-competiciones-europeas-20261220142328.html",
+    "domain": "europapress.es",
+    "lang": "es",
+    "sourceCountry": "Spain",
+    "at": "2026-12-20T17:45:00Z",
+    "countries": [
+     "RU",
+     "EU"
+    ],
+    "sectors": [],
+    "severity": "alta"
+   },
    {
     "id": "after deal goal india make modi sets trade",
     "type": "regulacion",
@@ -49,6 +65,21 @@
     "countries": [],
     "sectors": [
      "energia"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "2027 encaran espanoles estrategico mantener puertos reto valor",
+    "type": "arancel",
+    "title": "Los puertos españoles encaran 2027 con el reto de mantener su « valor estratégico » para los próximos años",
+    "url": "https://cronicadecantabria.com/cr/los-puertos-espaoles-encaran-2027-con-el-reto-de-mantener-su-valor-estratgico-para-los-prximos-aos/",
+    "domain": "cronicadecantabria.com",
+    "lang": "es",
+    "sourceCountry": "Spain",
+    "at": "2026-12-20T12:15:00Z",
+    "countries": [],
+    "sectors": [
+     "transporte"
     ],
     "severity": "baja"
    },
@@ -1154,13 +1185,12 @@
   ],
   "partialErrors": [
    "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "sancion/spanish: fetch failed",
-   "logistica/english: fetch failed",
-   "logistica/spanish: fetch failed",
-   "regulacion/spanish: fetch failed",
-   "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
+   "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "divisa/spanish: fetch failed",
+   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
 }
