@@ -1,11 +1,181 @@
 {
- "updatedAt": "2026-12-22T14:41:42.670Z",
+ "updatedAt": "2026-12-22T20:37:53.998Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
  "refresh": "Cada 15–30 minutos",
  "data": {
   "items": [
+   {
+    "id": "acuerdo argentina cayo comercial entre estados senado sesion",
+    "type": "arancel",
+    "title": "Se cayó la sesión del Senado por el acuerdo comercial entre Argentina y Estados Unidos",
+    "url": "https://www.diariopanorama.com/noticia/577129/se-cayo-sesion-senado-acuerdo-comercial-entre-argentina-estados-unidos",
+    "domain": "diariopanorama.com",
+    "lang": "es",
+    "sourceCountry": "Argentina",
+    "at": "2026-12-22T18:15:00Z",
+    "countries": [
+     "US",
+     "AR"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "2027 aranceles europea para productos reducira union venezolanos",
+    "type": "arancel",
+    "title": "La Unión Europea reducirá aranceles a productos venezolanos en 2027 para impulsar las exportaciones",
+    "url": "https://larepublica.pe/mundo/2026/12/22/la-union-europea-reducira-aranceles-a-productos-venezolanos-en-2027-para-impulsar-las-exportaciones-247940",
+    "domain": "larepublica.pe",
+    "lang": "es",
+    "sourceCountry": "Peru",
+    "at": "2026-12-22T18:15:00Z",
+    "countries": [
+     "EU"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "chips circuito comercial endurece queman restricciones tregua trump",
+    "type": "arancel",
+    "title": "¿ Se le queman los circuito a la tregua comercial de Trump y Xi ? EU endurece restricciones a chips – El Financiero",
+    "url": "https://www.elfinanciero.com.mx/economia/2026/12/22/se-le-queman-los-circuitos-a-la-tregua-comercial-de-trump-y-xi-eu-endurece-restricciones-a-chips/",
+    "domain": "elfinanciero.com.mx",
+    "lang": "es",
+    "sourceCountry": "Mexico",
+    "at": "2026-12-22T18:15:00Z",
+    "countries": [
+     "US",
+     "EU"
+    ],
+    "sectors": [
+     "tech"
+    ],
+    "severity": "media"
+   },
+   {
+    "id": "acuerdo comercial consiguio estados gobierno postergo quorum tratamiento",
+    "type": "arancel",
+    "title": "El Gobierno no consiguió quórum y postergó el tratamiento del acuerdo comercial con Estados Unidos en el Senado para 2027",
+    "url": "https://www.canal26.com/politica/2026/12/22/el-gobierno-no-consiguio-quorum-y-postergo-el-tratamiento-del-acuerdo-comercial-con-estados-unidos-en-el-senado-para-2027/",
+    "domain": "canal26.com",
+    "lang": "es",
+    "sourceCountry": "",
+    "at": "2026-12-22T18:15:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "eeuu exigencias leyes mexicanas negociacion rebasan reconoce sheinbaum",
+    "type": "arancel",
+    "title": "Sheinbaum reconoce exigencias de EEUU que rebasan las leyes mexicanas en negociación comercial",
+    "url": "https://www.elimparcial.com/mexico/2026/12/22/sheinbaum-reconoce-exigencias-de-eeuu-que-rebasan-las-leyes-mexicanas-en-negociacion-comercial/",
+    "domain": "elimparcial.com",
+    "lang": "es",
+    "sourceCountry": "Mexico",
+    "at": "2026-12-22T18:15:00Z",
+    "countries": [
+     "US",
+     "MX"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "acuerdo aprovecharon convirtio destino espana exportaciones segundo uruguayas",
+    "type": "arancel",
+    "title": "España se convirtió en el segundo destino de las exportaciones uruguayas que aprovecharon el acuerdo Mercosur - UE",
+    "url": "https://www.ambito.com/uruguay/economia/espana-se-convirtio-el-segundo-destino-las-exportaciones-uruguayas-que-aprovecharon-el-acuerdo-mercosur-ue-n6358402",
+    "domain": "ambito.com",
+    "lang": "es",
+    "sourceCountry": "Argentina",
+    "at": "2026-12-22T18:15:00Z",
+    "countries": [
+     "EU"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "canada canadian news press story tariff year",
+    "type": "regulacion",
+    "title": "The Canada - U . S . tariff row is The Canadian Press News Story of the Year",
+    "url": "https://www.pentictonherald.ca/news/national_news/article_aca274a8-7f07-5b4a-833a-133fed7e433b.html",
+    "domain": "pentictonherald.ca",
+    "lang": "en",
+    "sourceCountry": "Canada",
+    "at": "2026-12-22T18:15:00Z",
+    "countries": [
+     "CA"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "2027 early electricity increases purc statesman tariffs water",
+    "type": "divisa",
+    "title": "PURC increases electricity and water tariffs for early 2027 – The New Statesman :: Ghana Oldest Mainstream Newspaper since 1949",
+    "url": "https://thestatesmanonline.com/purc-increases-electricity-and-water-tariffs-for-early-2027/",
+    "domain": "thestatesmanonline.com",
+    "lang": "en",
+    "sourceCountry": "Ghana",
+    "at": "2026-12-22T18:15:00Z",
+    "countries": [],
+    "sectors": [
+     "energia"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "aparcan bilateral comercio impulsar para tensiones venezuela",
+    "type": "arancel",
+    "title": "Venezuela y la UE aparcan las tensiones para impulsar el comercio bilateral",
+    "url": "https://www.lavozdegalicia.es/noticia/internacional/2026/12/22/venezuela-ue-aparcan-tensiones-impulsar-comercio-bilateral/0003_202612G22P21995.htm",
+    "domain": "lavozdegalicia.es",
+    "lang": "es",
+    "sourceCountry": "Spain",
+    "at": "2026-12-22T06:30:00Z",
+    "countries": [
+     "EU"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "brief deals goyal india piyush sabha today trade",
+    "type": "regulacion",
+    "title": "Piyush Goyal to brief Lok Sabha on India trade deals today",
+    "url": "https://www.prokerala.com/news/articles/a1851999.html",
+    "domain": "prokerala.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-12-22T06:30:00Z",
+    "countries": [
+     "IN"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "access deals give india long markets trade wanted",
+    "type": "regulacion",
+    "title": "Trade deals give India access to markets it has long wanted making the most of them is a job for policy at home",
+    "url": "https://www.livemint.com/opinion/online-views/trade-deals-open-the-door-but-india-still-has-to-walk-through-it-11797860204158.html",
+    "domain": "livemint.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-12-22T06:30:00Z",
+    "countries": [
+     "IN"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
    {
     "id": "bill chip congress exports nvidia passes tighten wake",
     "type": "sancion",
@@ -41,6 +211,36 @@
     "severity": "baja"
    },
    {
+    "id": "arancel cero colombia entornointeligente logra para productos salvador",
+    "type": "arancel",
+    "title": "Colombia logra arancel cero para 16 productos con El Salvador – EntornoInteligente . com",
+    "url": "https://www.entornointeligente.com/colombia-logra-arancel-cero-para-16-productos-con-el-salvador/",
+    "domain": "entornointeligente.com",
+    "lang": "es",
+    "sourceCountry": "Venezuela",
+    "at": "2026-12-22T04:00:00Z",
+    "countries": [
+     "CO"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "chief china deputy joined severely system undermined years",
+    "type": "regulacion",
+    "title": "Ex - WTO Deputy Chief : China Has Severely Undermined The System It Joined 25 Years Ago",
+    "url": "https://www.zerohedge.com/markets/ex-wto-deputy-chief-china-has-severely-undermined-system-it-joined-25-years-ago",
+    "domain": "zerohedge.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-22T04:00:00Z",
+    "countries": [
+     "CN"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
     "id": "chip congress export nvidia passes restrictions scandal wake",
     "type": "sancion",
     "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal – Ghanamma . com",
@@ -73,19 +273,85 @@
     "severity": "baja"
    },
    {
-    "id": "chief china deputy joined severely system undermined years",
-    "type": "regulacion",
-    "title": "Ex - WTO Deputy Chief : China Has Severely Undermined The System It Joined 25 Years Ago",
-    "url": "https://www.zerohedge.com/markets/ex-wto-deputy-chief-china-has-severely-undermined-system-it-joined-25-years-ago",
-    "domain": "zerohedge.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-12-22T04:00:00Z",
+    "id": "aleman asesta bundesbank china exportador golpe motor segun",
+    "type": "arancel",
+    "title": "China asesta un golpe al motor exportador alemán , según el Bundesbank",
+    "url": "https://www.negocios.com/mercados/china-asesta-golpe-motor-exportador-aleman-bundesbank/20261221143702500207.html",
+    "domain": "negocios.com",
+    "lang": "es",
+    "sourceCountry": "Spain",
+    "at": "2026-12-22T01:15:00Z",
     "countries": [
+     "CN",
+     "DE"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "aprueba apuntan chips congreso estados exportaciones restricciones unidos",
+    "type": "arancel",
+    "title": "Congreso de Estados Unidos aprueba más restricciones a exportaciones de chips que apuntan a China",
+    "url": "https://www.nacion.com/el-mundo/congreso-de-estados-unidos-aprueba-mas/S7YITUCP5RHNDHFNCGFDNFW5VE/story/",
+    "domain": "nacion.com",
+    "lang": "es",
+    "sourceCountry": "United States",
+    "at": "2026-12-22T01:15:00Z",
+    "countries": [
+     "US",
      "CN"
+    ],
+    "sectors": [
+     "tech"
+    ],
+    "severity": "media"
+   },
+   {
+    "id": "aprovechar arancel cero colombiana estados moda necesita para",
+    "type": "arancel",
+    "title": "¿ Qué necesita la moda colombiana para aprovechar el arancel cero en Estados Unidos ?",
+    "url": "https://www.elespectador.com/moda-e-industria/que-necesita-la-moda-colombiana-para-aprovechar-el-arancel-cero-en-estados-unidos/",
+    "domain": "elespectador.com",
+    "lang": "es",
+    "sourceCountry": "Colombia",
+    "at": "2026-12-22T01:15:00Z",
+    "countries": [
+     "US",
+     "CO"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "aranceles importaciones petroleras preve reducir venezuela",
+    "type": "arancel",
+    "title": "UE prevé reducir aranceles a importaciones no petroleras de Venezuela",
+    "url": "https://www.nacion.com/economia/ue-preve-reducir-aranceles-a-importaciones-no/DEZ6JSQ7AVFTDJIY7B4PVVIZ2I/story/",
+    "domain": "nacion.com",
+    "lang": "es",
+    "sourceCountry": "United States",
+    "at": "2026-12-22T01:15:00Z",
+    "countries": [
+     "EU"
     ],
     "sectors": [],
     "severity": "baja"
+   },
+   {
+    "id": "antracita arancel corea impone limite para trump",
+    "type": "arancel",
+    "title": "Trump impone arancel del 100 % a la antracita , con un límite del 15 % para Corea del Sur",
+    "url": "https://world.kbs.co.kr/service/news_view.htm?lang=s&Seq_Code=100603",
+    "domain": "world.kbs.co.kr",
+    "lang": "es",
+    "sourceCountry": "South Korea",
+    "at": "2026-12-22T01:15:00Z",
+    "countries": [
+     "US",
+     "KR"
+    ],
+    "sectors": [],
+    "severity": "media"
    },
    {
     "id": "chip congress export kcol newstalk passes restrictions",
@@ -147,6 +413,21 @@
     "sectors": [
      "tech"
     ],
+    "severity": "baja"
+   },
+   {
+    "id": "aduanas alcanza efectivo flujo mexicanas recaudacion",
+    "type": "arancel",
+    "title": "Recaudación en flujo de efectivo en aduanas mexicanas alcanza los 124 mil 409 mdp",
+    "url": "https://www.excelsior.com.mx/finanzas/recaudacion-flujo-efectivo-aduanas-mexicanas-alcanza-124-mil-409-mdp",
+    "domain": "excelsior.com.mx",
+    "lang": "es",
+    "sourceCountry": "Mexico",
+    "at": "2026-12-21T23:30:00Z",
+    "countries": [
+     "MX"
+    ],
+    "sectors": [],
     "severity": "baja"
    },
    {
@@ -967,14 +1248,13 @@
   ],
   "partialErrors": [
    "arancel/english: fetch failed",
-   "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "sancion/english: fetch failed",
    "logistica/english: fetch failed",
    "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "regulacion/english: fetch failed",
    "regulacion/spanish: fetch failed",
    "divisa/spanish: fetch failed",
-   "geo/english: fetch failed"
+   "geo/english: fetch failed",
+   "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
 }
