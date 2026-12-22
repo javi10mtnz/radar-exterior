@@ -1,11 +1,77 @@
 {
- "updatedAt": "2026-12-22T06:40:53.035Z",
+ "updatedAt": "2026-12-22T14:41:42.670Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
  "refresh": "Cada 15–30 minutos",
  "data": {
   "items": [
+   {
+    "id": "bill chip congress exports nvidia passes tighten wake",
+    "type": "sancion",
+    "title": "US Congress passes Bill to tighten chip exports in wake of Nvidia scandal",
+    "url": "https://www.business-standard.com/world-news/us-congress-passes-bill-to-tighten-chip-exports-in-wake-of-nvidia-scandal-126122200199_1.html",
+    "domain": "business-standard.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-12-22T06:30:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [
+     "tech"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "approves chip congress exports restrictions",
+    "type": "sancion",
+    "title": "US : Congress approves restrictions on chip exports",
+    "url": "https://www.dw.com/en/us-congress-approves-restrictions-on-chip-exports/a-80273290",
+    "domain": "dw.com",
+    "lang": "en",
+    "sourceCountry": "Germany",
+    "at": "2026-12-22T06:30:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [
+     "tech"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "chip congress export nvidia passes restrictions scandal wake",
+    "type": "sancion",
+    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal – Ghanamma . com",
+    "url": "https://www.ghanamma.com/2026/12/22/us-congress-passes-ai-chip-export-restrictions-in-wake-of-nvidia-scandal-21/",
+    "domain": "ghanamma.com",
+    "lang": "en",
+    "sourceCountry": "Ghana",
+    "at": "2026-12-22T04:00:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [
+     "tech"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "aftermath bill controls export house nvidia passes tighten",
+    "type": "sancion",
+    "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
+    "url": "https://www.santafenewmexican.com/ap/business/house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings/article_490f48a2-b969-5134-ada8-b175f025f062.html",
+    "domain": "santafenewmexican.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-22T04:00:00Z",
+    "countries": [],
+    "sectors": [
+     "tech"
+    ],
+    "severity": "baja"
+   },
    {
     "id": "chief china deputy joined severely system undermined years",
     "type": "regulacion",
@@ -22,6 +88,176 @@
     "severity": "baja"
    },
    {
+    "id": "chip congress export kcol newstalk passes restrictions",
+    "type": "sancion",
+    "title": "Congress Passes AI Chip Export Restrictions | NewsTalk 600 KCOL",
+    "url": "https://600kcol.iheart.com/content/2026-12-21-congress-passes-ai-chip-export-restrictions/",
+    "domain": "600kcol.iheart.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-22T01:15:00Z",
+    "countries": [],
+    "sectors": [
+     "tech"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "1300 chip congress export newsradio passes restrictions wood",
+    "type": "sancion",
+    "title": "Congress Passes AI Chip Export Restrictions | Newsradio WOOD 1300 and 106 . 9 FM",
+    "url": "https://woodradio.iheart.com/content/2026-12-21-congress-passes-ai-chip-export-restrictions/",
+    "domain": "woodradio.iheart.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-22T01:15:00Z",
+    "countries": [],
+    "sectors": [
+     "tech"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "accounts attract billions chips contributions house passes trump",
+    "type": "sancion",
+    "title": "Trump Accounts Attract Billions in Contributions ; House Passes AI Chips Export Controls",
+    "url": "https://www.theepochtimes.com/epochtv/trump-accounts-attract-billions-in-contributions-house-passes-ai-chips-export-controls-6139667",
+    "domain": "theepochtimes.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-22T01:15:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [
+     "tech"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "1180 chip congress export newsradio passes restrictions wham",
+    "type": "sancion",
+    "title": "Congress Passes AI Chip Export Restrictions | NewsRadio WHAM 1180",
+    "url": "https://wham1180.iheart.com/content/2026-12-21-congress-passes-ai-chip-export-restrictions/",
+    "domain": "wham1180.iheart.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-22T01:15:00Z",
+    "countries": [],
+    "sectors": [
+     "tech"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "amid china chip exports house nvidia tighten votes",
+    "type": "sancion",
+    "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+    "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal",
+    "domain": "aljazeera.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-21T23:30:00Z",
+    "countries": [
+     "US",
+     "CN"
+    ],
+    "sectors": [
+     "tech"
+    ],
+    "severity": "media"
+   },
+   {
+    "id": "chip congress export newstalk passes restrictions wmeq",
+    "type": "sancion",
+    "title": "Congress Passes AI Chip Export Restrictions | NewsTalk WMEQ",
+    "url": "https://wmeq.iheart.com/content/2026-12-21-congress-passes-ai-chip-export-restrictions/",
+    "domain": "wmeq.iheart.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-21T23:30:00Z",
+    "countries": [],
+    "sectors": [
+     "tech"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "1410 chip congress export news passes radio restrictions",
+    "type": "sancion",
+    "title": "Congress Passes AI Chip Export Restrictions | News Radio 1410 WDOV",
+    "url": "https://wdov.iheart.com/content/2026-12-21-congress-passes-ai-chip-export-restrictions/",
+    "domain": "wdov.iheart.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-21T23:30:00Z",
+    "countries": [],
+    "sectors": [
+     "tech"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "aftermath bill control export hearings house nvidia passes",
+    "type": "sancion",
+    "title": "House passes AI export control bill in aftermath of Nvidia hearings",
+    "url": "https://www.wmur.com/article/house-passes-ai-export-control-bill-nvidia/74764046",
+    "domain": "wmur.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-21T23:30:00Z",
+    "countries": [],
+    "sectors": [
+     "tech"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "chip congress export passes restrictions",
+    "type": "sancion",
+    "title": "Congress Passes AI Chip Export Restrictions",
+    "url": "https://wmmbam.iheart.com/content/2026-12-21-congress-passes-ai-chip-export-restrictions/",
+    "domain": "wmmbam.iheart.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-21T23:30:00Z",
+    "countries": [],
+    "sectors": [
+     "tech"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "analysis follow gold import iranian isis times york",
+    "type": "sancion",
+    "title": "Analysis of Iranian Import of Gold ; A Follow - up to the New York Times | ISIS Reports | Institute For Science And International Security",
+    "url": "https://isis-online.org/isis-reports/analysis-of-iranian-import-of-gold-a-follow-up-to-the-new-york-times",
+    "domain": "isis-online.org",
+    "lang": "en",
+    "sourceCountry": "Iran",
+    "at": "2026-12-21T23:30:00Z",
+    "countries": [
+     "IR"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "chinese earth here magnets pentagon rare starts stock",
+    "type": "sancion",
+    "title": "The Pentagon Ban on Chinese Rare - Earth Magnets Starts Jan . 1 . Here the Stock With the Most to Gain -- and It Down About 80 %.",
+    "url": "https://www.fool.com/investing/2026/12/21/the-pentagon-s-ban-on-chinese-rare-earth-magnets-starts-jan-1-here-s-the-stock-with-the-most-to-gain-and-it-s-down-about-80/?source=iedfolrf0000001",
+    "domain": "fool.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-21T23:30:00Z",
+    "countries": [
+     "CN"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
     "id": "iran lead medicine sanctions shortages",
     "type": "geo",
     "title": "In Iran , war and U . S . sanctions lead to medicine shortages",
@@ -35,21 +271,6 @@
     ],
     "sectors": [],
     "severity": "media"
-   },
-   {
-    "id": "analysis follow gold import iranian isis times york",
-    "type": "geo",
-    "title": "Analysis of Iranian Import of Gold ; A Follow - up to the New York Times | ISIS Reports | Institute For Science And International Security",
-    "url": "https://isis-online.org/isis-reports/analysis-of-iranian-import-of-gold-a-follow-up-to-the-new-york-times",
-    "domain": "isis-online.org",
-    "lang": "en",
-    "sourceCountry": "Iran",
-    "at": "2026-12-21T23:30:00Z",
-    "countries": [
-     "IR"
-    ],
-    "sectors": [],
-    "severity": "baja"
    },
    {
     "id": "automakers canadian dark percent still tariffs threatened trump",
@@ -742,51 +963,18 @@
     ],
     "sectors": [],
     "severity": "baja"
-   },
-   {
-    "id": "boost deal exports india intensive jobs labour trade",
-    "type": "arancel",
-    "title": "India - US trade deal may boost exports , jobs in labour - intensive sectors : Experts",
-    "url": "https://ianslive.in/india-us-trade-deal-may-boost-exports-jobs-in-labour-intensive-sectors-experts--20261215154539",
-    "domain": "ianslive.in",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-12-15T11:45:00Z",
-    "countries": [
-     "US",
-     "IN"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "could crore deal india lakh market open trade",
-    "type": "arancel",
-    "title": "India - US trade deal could open Rs 39 lakh crore market for MSMEs , Rs 20 lakh crore for farmers : Vaishnaw",
-    "url": "http://www.russiaherald.com/news/279504928/india-us-trade-deal-could-open-rs-39-lakh-crore-market-for-msmes-rs-20-lakh-crore-for-farmers-vaishnaw",
-    "domain": "russiaherald.com",
-    "lang": "en",
-    "sourceCountry": "Russia",
-    "at": "2026-12-15T11:45:00Z",
-    "countries": [
-     "US",
-     "IN"
-    ],
-    "sectors": [
-     "alim"
-    ],
-    "severity": "media"
    }
   ],
   "partialErrors": [
    "arancel/english: fetch failed",
-   "arancel/spanish: fetch failed",
-   "sancion/english: fetch failed",
+   "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "logistica/english: fetch failed",
-   "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/english: fetch failed",
-   "geo/spanish: fetch failed"
+   "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "regulacion/english: fetch failed",
+   "regulacion/spanish: fetch failed",
+   "divisa/spanish: fetch failed",
+   "geo/english: fetch failed"
   ]
  }
 }
