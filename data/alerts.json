@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T00:49:24.281Z",
+ "updatedAt": "2026-12-23T07:14:31.795Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
@@ -1209,84 +1209,20 @@
     ],
     "sectors": [],
     "severity": "baja"
-   },
-   {
-    "id": "after concluding energy focus india sees tech ties",
-    "type": "arancel",
-    "title": "India sees focus on tech , energy in U . S . ties after concluding trade deal talks",
-    "url": "https://www.thehindu.com/news/national/india-sees-focus-on-tech-energy-in-us-ties-after-concluding-trade-deal-talks/article71820991.ece",
-    "domain": "thehindu.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-12-16T05:30:00Z",
-    "countries": [
-     "IN"
-    ],
-    "sectors": [
-     "energia",
-     "tech"
-    ],
-    "severity": "baja"
-   },
-   {
-    "id": "congress diya india narendra slams surrender trade trump",
-    "type": "arancel",
-    "title": "Trump ko surrender , kar diya Narendra : Congress slams PM on India - U . S . trade deal talks",
-    "url": "https://www.thehindu.com/news/national/trump-ko-surrender-kar-diya-narendra-congress-slams-pm-on-india-us-trade-deal-talks/article71821000.ece",
-    "domain": "thehindu.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-12-16T05:30:00Z",
-    "countries": [
-     "US",
-     "IN"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "deal future govt india over trade trading with",
-    "type": "regulacion",
-    "title": "Govt trading India future : Opp over trade deal with US",
-    "url": "https://theshillongtimes.com/2026/12/16/govt-trading-indias-future-opp-over-trade-deal-with-us/",
-    "domain": "theshillongtimes.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-12-16T05:30:00Z",
-    "countries": [
-     "US",
-     "IN"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "aranceles cosmeticos eximir myung pide presidente sheinbaum surcoreano",
-    "type": "arancel",
-    "title": "El presidente surcoreano , Lee Jae - myung , pide a Sheinbaum eximir de aranceles a sus cosméticos en México",
-    "url": "https://lopezdoriga.com/internacional/el-presidente-surcoreano-lee-jae-myung-pide-a-sheinbaum-eximir-de-aranceles-a-sus-cosmeticos-en-mexico/",
-    "domain": "lopezdoriga.com",
-    "lang": "es",
-    "sourceCountry": "Mexico",
-    "at": "2026-12-16T05:30:00Z",
-    "countries": [
-     "MX"
-    ],
-    "sectors": [],
-    "severity": "baja"
    }
   ],
   "partialErrors": [
-   "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "arancel/spanish: fetch failed",
+   "sancion/english: fetch failed",
+   "sancion/spanish: fetch failed",
    "logistica/english: fetch failed",
    "logistica/spanish: fetch failed",
    "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "regulacion/spanish: fetch failed",
-   "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/spanish: fetch failed",
-   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/spanish: fetch failed"
+   "divisa/english: fetch failed",
+   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "geo/english: fetch failed",
+   "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
 }
