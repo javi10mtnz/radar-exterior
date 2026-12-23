@@ -1,11 +1,28 @@
 {
- "updatedAt": "2026-12-23T07:14:31.795Z",
+ "updatedAt": "2026-12-23T20:58:44.005Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
  "refresh": "Cada 15–30 minutos",
  "data": {
   "items": [
+   {
+    "id": "chip congress export fuse reportedly sees trade trump",
+    "type": "geo",
+    "title": "Trump reportedly sees a trade - war fuse in Congress chip - export bill · Digg",
+    "url": "https://digg.com/world-business/vw8koc3f",
+    "domain": "digg.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-23T14:30:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [
+     "tech"
+    ],
+    "severity": "baja"
+   },
    {
     "id": "canada canadian news press story tariff year",
     "type": "arancel",
@@ -1026,203 +1043,17 @@
     ],
     "sectors": [],
     "severity": "media"
-   },
-   {
-    "id": "china leave rare summits tariffs tensions trade trump",
-    "type": "geo",
-    "title": "US - China trade tensions : Trump - Xi summits leave tariffs , rare earth disputes unresolved",
-    "url": "https://www.thehindubusinessline.com/news/world/china-gains-upper-hand-in-trade-war-as-trump-xi-diplomacy-yields-few-results/article71821366.ece",
-    "domain": "thehindubusinessline.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-12-16T07:30:00Z",
-    "countries": [
-     "US",
-     "CN"
-    ],
-    "sectors": [
-     "tech"
-    ],
-    "severity": "media"
-   },
-   {
-    "id": "congres deal demands india rajput surendra terms trade",
-    "type": "arancel",
-    "title": "Congres Surendra Rajput demands terms of India - US trade deal be made public",
-    "url": "http://www.texasguardian.com/news/279506757/congress-surendra-rajput-demands-terms-of-india-us-trade-deal-be-made-public",
-    "domain": "texasguardian.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-12-16T07:30:00Z",
-    "countries": [
-     "US",
-     "IN"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "after capacity exporters higher indian orders textile utilisation",
-    "type": "arancel",
-    "title": "Indian textile exporters may see higher orders , capacity utilisation after US trade deal : Report",
-    "url": "http://www.shanghaisun.com/news/279506604/indian-textile-exporters-may-see-higher-orders-capacity-utilisation-after-us-trade-deal-report",
-    "domain": "shanghaisun.com",
-    "lang": "en",
-    "sourceCountry": "China",
-    "at": "2026-12-16T07:30:00Z",
-    "countries": [
-     "US",
-     "IN"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "agree brazil canada deepen fight mexico ties trade",
-    "type": "arancel",
-    "title": "Brazil , Canada and Mexico agree to deepen trade ties and fight organized crime",
-    "url": "https://www.manilatimes.net/2026/12/16/world/americas-emea/brazil-canada-and-mexico-agree-to-deepen-trade-ties-and-fight-organized-crime/2491121",
-    "domain": "manilatimes.net",
-    "lang": "en",
-    "sourceCountry": "Philippines",
-    "at": "2026-12-16T07:30:00Z",
-    "countries": [
-     "MX",
-     "BR",
-     "CA"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "agreement deal father india modi thanks trade trade",
-    "type": "arancel",
-    "title": "Father of trade deal : CTI thanks PM Modi for India - US trade agreement , projects 10 lakh new jobs",
-    "url": "http://www.indiagazette.com/news/279506606/father-of-trade-deal-cti-thanks-pm-modi-for-india-us-trade-agreement-projects-10-lakh-new-jobs",
-    "domain": "indiagazette.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-12-16T07:30:00Z",
-    "countries": [
-     "US",
-     "IN"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "china chips export more tells trump willing xinhua",
-    "type": "arancel",
-    "title": "Trump tells Xi U . S . is willing to export more chips to China : Xinhua",
-    "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
-    "domain": "cnbc.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-12-16T07:30:00Z",
-    "countries": [
-     "US",
-     "CN"
-    ],
-    "sectors": [
-     "tech"
-    ],
-    "severity": "media"
-   },
-   {
-    "id": "agreed claims eliminate india industrial reduce tariffs trump",
-    "type": "arancel",
-    "title": "Trump claims India agreed to reduce , eliminate tariffs on all US industrial goods",
-    "url": "https://scroll.in/latest/1097780/trump-claims-india-agreed-to-reduce-eliminate-tariffs-on-all-us-industrial-goods",
-    "domain": "scroll.in",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-12-16T07:30:00Z",
-    "countries": [
-     "US",
-     "IN"
-    ],
-    "sectors": [
-     "industria"
-    ],
-    "severity": "media"
-   },
-   {
-    "id": "electrical gain help india machinery market share tariff",
-    "type": "arancel",
-    "title": "17 % US tariff to help India gain market share in electrical machinery , pharma : SBI Research",
-    "url": "http://www.asiabulletin.com/news/279506650/17-us-tariff-to-help-india-gain-market-share-in-electrical-machinery-pharma-sbi-research",
-    "domain": "asiabulletin.com",
-    "lang": "en",
-    "sourceCountry": "China",
-    "at": "2026-12-16T07:30:00Z",
-    "countries": [
-     "US",
-     "IN"
-    ],
-    "sectors": [
-     "industria"
-    ],
-    "severity": "media"
-   },
-   {
-    "id": "again centre khera modi once pawan surrendered targets",
-    "type": "arancel",
-    "title": "PM Modi has once again surrendered : Pawan Khera targets Centre over US trade deal",
-    "url": "http://www.indiagazette.com/news/279506580/pm-modi-has-once-again-surrendered-pawan-khera-targets-centre-over-us-trade-deal",
-    "domain": "indiagazette.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-12-16T07:30:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "deals ghanamma india signed trade vietnam with",
-    "type": "arancel",
-    "title": "US trade deals with India and Vietnam signed at G20 – Ghanamma . com",
-    "url": "https://www.ghanamma.com/2026/12/16/us-trade-deals-with-india-and-vietnam-signed-at-g20-14/",
-    "domain": "ghanamma.com",
-    "lang": "en",
-    "sourceCountry": "Ghana",
-    "at": "2026-12-16T07:30:00Z",
-    "countries": [
-     "US",
-     "IN"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "after agreement albanese deal minister prime sign trade",
-    "type": "regulacion",
-    "title": "Prime Minister Albanese to sign EU trade deal after G20 agreement",
-    "url": "https://www.afr.com/policy/foreign-affairs/albanese-to-fly-to-brussels-to-ink-eu-trade-deal-20261216-p61ms8",
-    "domain": "afr.com",
-    "lang": "en",
-    "sourceCountry": "Australia",
-    "at": "2026-12-16T07:30:00Z",
-    "countries": [
-     "EU"
-    ],
-    "sectors": [],
-    "severity": "baja"
    }
   ],
   "partialErrors": [
    "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "arancel/spanish: fetch failed",
+   "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "sancion/english: fetch failed",
-   "sancion/spanish: fetch failed",
-   "logistica/english: fetch failed",
-   "logistica/spanish: fetch failed",
-   "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/english: fetch failed",
-   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/english: fetch failed",
-   "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
+   "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "regulacion/english: fetch failed",
+   "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
 }
