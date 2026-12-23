@@ -1,11 +1,71 @@
 {
- "updatedAt": "2026-12-22T20:37:53.998Z",
+ "updatedAt": "2026-12-23T00:49:24.281Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
  "refresh": "Cada 15–30 minutos",
  "data": {
   "items": [
+   {
+    "id": "canada canadian news press story tariff year",
+    "type": "arancel",
+    "title": "The Canada - U . S . tariff row is The Canadian Press News Story of the Year",
+    "url": "https://www.pentictonherald.ca/news/national_news/article_aca274a8-7f07-5b4a-833a-133fed7e433b.html",
+    "domain": "pentictonherald.ca",
+    "lang": "en",
+    "sourceCountry": "Canada",
+    "at": "2026-12-22T18:15:00Z",
+    "countries": [
+     "CA"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "commission imports international lamb proposes remedies trade trade",
+    "type": "arancel",
+    "title": "ASI proposes trade remedies on lamb imports to the US International Trade Commission",
+    "url": "https://www.thefencepost.com/news/asi-proposes-trade-remedies-on-lamb-imports-to-the-us-international-trade-commission/",
+    "domain": "thefencepost.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-22T18:15:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "2027 early electricity increases purc statesman tariffs water",
+    "type": "arancel",
+    "title": "PURC increases electricity and water tariffs for early 2027 – The New Statesman :: Ghana Oldest Mainstream Newspaper since 1949",
+    "url": "https://thestatesmanonline.com/purc-increases-electricity-and-water-tariffs-for-early-2027/",
+    "domain": "thestatesmanonline.com",
+    "lang": "en",
+    "sourceCountry": "Ghana",
+    "at": "2026-12-22T18:15:00Z",
+    "countries": [],
+    "sectors": [
+     "energia"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "chips control export highlights office rule secretive stalled",
+    "type": "arancel",
+    "title": "Stalled rule at secretive export control office highlights U . S . AI chips dysfunction",
+    "url": "https://www.krcu.org/2026-12-22/stalled-rule-at-secretive-export-control-office-highlights-u-s-ai-chips-dysfunction",
+    "domain": "krcu.org",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-22T18:15:00Z",
+    "countries": [],
+    "sectors": [
+     "tech"
+    ],
+    "severity": "baja"
+   },
    {
     "id": "acuerdo argentina cayo comercial entre estados senado sesion",
     "type": "arancel",
@@ -102,33 +162,18 @@
     "severity": "baja"
    },
    {
-    "id": "canada canadian news press story tariff year",
-    "type": "regulacion",
-    "title": "The Canada - U . S . tariff row is The Canadian Press News Story of the Year",
-    "url": "https://www.pentictonherald.ca/news/national_news/article_aca274a8-7f07-5b4a-833a-133fed7e433b.html",
-    "domain": "pentictonherald.ca",
+    "id": "access deals give india long markets trade wanted",
+    "type": "arancel",
+    "title": "Trade deals give India access to markets it has long wanted making the most of them is a job for policy at home",
+    "url": "https://www.livemint.com/opinion/online-views/trade-deals-open-the-door-but-india-still-has-to-walk-through-it-11797860204158.html",
+    "domain": "livemint.com",
     "lang": "en",
-    "sourceCountry": "Canada",
-    "at": "2026-12-22T18:15:00Z",
+    "sourceCountry": "India",
+    "at": "2026-12-22T06:30:00Z",
     "countries": [
-     "CA"
+     "IN"
     ],
     "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "2027 early electricity increases purc statesman tariffs water",
-    "type": "divisa",
-    "title": "PURC increases electricity and water tariffs for early 2027 – The New Statesman :: Ghana Oldest Mainstream Newspaper since 1949",
-    "url": "https://thestatesmanonline.com/purc-increases-electricity-and-water-tariffs-for-early-2027/",
-    "domain": "thestatesmanonline.com",
-    "lang": "en",
-    "sourceCountry": "Ghana",
-    "at": "2026-12-22T18:15:00Z",
-    "countries": [],
-    "sectors": [
-     "energia"
-    ],
     "severity": "baja"
    },
    {
@@ -152,21 +197,6 @@
     "title": "Piyush Goyal to brief Lok Sabha on India trade deals today",
     "url": "https://www.prokerala.com/news/articles/a1851999.html",
     "domain": "prokerala.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-12-22T06:30:00Z",
-    "countries": [
-     "IN"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "access deals give india long markets trade wanted",
-    "type": "regulacion",
-    "title": "Trade deals give India access to markets it has long wanted making the most of them is a job for policy at home",
-    "url": "https://www.livemint.com/opinion/online-views/trade-deals-open-the-door-but-india-still-has-to-walk-through-it-11797860204158.html",
-    "domain": "livemint.com",
     "lang": "en",
     "sourceCountry": "India",
     "at": "2026-12-22T06:30:00Z",
@@ -211,6 +241,21 @@
     "severity": "baja"
    },
    {
+    "id": "chief china deputy joined severely system undermined years",
+    "type": "arancel",
+    "title": "Ex - WTO Deputy Chief : China Has Severely Undermined The System It Joined 25 Years Ago",
+    "url": "https://www.zerohedge.com/markets/ex-wto-deputy-chief-china-has-severely-undermined-system-it-joined-25-years-ago",
+    "domain": "zerohedge.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-22T04:00:00Z",
+    "countries": [
+     "CN"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
     "id": "arancel cero colombia entornointeligente logra para productos salvador",
     "type": "arancel",
     "title": "Colombia logra arancel cero para 16 productos con El Salvador – EntornoInteligente . com",
@@ -221,21 +266,6 @@
     "at": "2026-12-22T04:00:00Z",
     "countries": [
      "CO"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "chief china deputy joined severely system undermined years",
-    "type": "regulacion",
-    "title": "Ex - WTO Deputy Chief : China Has Severely Undermined The System It Joined 25 Years Ago",
-    "url": "https://www.zerohedge.com/markets/ex-wto-deputy-chief-china-has-severely-undermined-system-it-joined-25-years-ago",
-    "domain": "zerohedge.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-12-22T04:00:00Z",
-    "countries": [
-     "CN"
     ],
     "sectors": [],
     "severity": "baja"
@@ -1247,14 +1277,16 @@
    }
   ],
   "partialErrors": [
-   "arancel/english: fetch failed",
-   "sancion/english: fetch failed",
+   "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "logistica/english: fetch failed",
-   "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "logistica/spanish: fetch failed",
+   "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "regulacion/spanish: fetch failed",
+   "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "divisa/spanish: fetch failed",
-   "geo/english: fetch failed",
-   "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
+   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "geo/spanish: fetch failed"
   ]
  }
 }
