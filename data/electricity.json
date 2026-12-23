@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T07:08:30.314Z",
+ "updatedAt": "2026-12-23T15:09:29.439Z",
  "file": "electricity.json",
  "source": "Red Eléctrica (REData)",
  "sourceUrl": "https://www.ree.es/es/datos/apidatos",
@@ -13,7 +13,12 @@
    "max": 175.78
   },
   "change1d": 20.53808567830292,
-  "tomorrow": null,
+  "tomorrow": {
+   "date": "2026-12-24",
+   "avg": 147.90802083333332,
+   "min": 98.74,
+   "max": 244.25
+  },
   "days": [
    {
     "date": "2026-12-16",
@@ -62,6 +67,12 @@
     "avg": 140.97406250000003,
     "min": 108.06,
     "max": 175.78
+   },
+   {
+    "date": "2026-12-24",
+    "avg": 147.90802083333332,
+    "min": 98.74,
+    "max": 244.25
    }
   ],
   "hours": [
