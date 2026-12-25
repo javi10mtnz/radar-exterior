@@ -1,11 +1,189 @@
 {
- "updatedAt": "2026-12-25T01:50:14.164Z",
+ "updatedAt": "2026-12-25T09:00:00.836Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
  "refresh": "Cada 15–30 minutos",
  "data": {
   "items": [
+   {
+    "id": "china economic stable ties trade uphold urges",
+    "type": "sancion",
+    "title": "China urges US to uphold stable economic , trade ties",
+    "url": "https://www.pakistantoday.com.pk/2026/12/24/china-urges-us-to-uphold-stable-economic-trade-ties",
+    "domain": "pakistantoday.com.pk",
+    "lang": "en",
+    "sourceCountry": "Pakistan",
+    "at": "2026-12-24T16:45:00Z",
+    "countries": [
+     "US",
+     "CN"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "billion china chipmaking equipment imports pivot record suppliers",
+    "type": "sancion",
+    "title": "China chipmaking equipment imports hit a record $31 . 5 billion US suppliers pivot to Southeast Asia as tight ASML supply limits lithography buys",
+    "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-chipmaking-equipment-imports-hit-a-record-usd31-5-billion-us-suppliers-pivot-to-southeast-asia-as-tight-asml-supply-limits-lithography-buys",
+    "domain": "tomshardware.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-24T16:45:00Z",
+    "countries": [
+     "US",
+     "CN"
+    ],
+    "sectors": [
+     "tech"
+    ],
+    "severity": "media"
+   },
+   {
+    "id": "2027 china extend july sports through trade truce",
+    "type": "sancion",
+    "title": "U . S . And China Extend Trade Truce Through July 2027 | Sports Radio 800 KXIC",
+    "url": "https://kxic.iheart.com/content/2026-12-24-us-and-china-extend-trade-truce-through-july-2027/",
+    "domain": "kxic.iheart.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-24T16:45:00Z",
+    "countries": [
+     "CN"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "2027 china extend july through trade truce",
+    "type": "sancion",
+    "title": "U . S . And China Extend Trade Truce Through July 2027",
+    "url": "https://wmrn.iheart.com/content/2026-12-24-us-and-china-extend-trade-truce-through-july-2027/",
+    "domain": "wmrn.iheart.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-24T16:45:00Z",
+    "countries": [
+     "CN"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "ablakwa arabia exit ghanaians lifting over saudi thanks",
+    "type": "sancion",
+    "title": "Ablakwa thanks Saudi Arabia for lifting exit ban on 7 Ghanaians over Hajj",
+    "url": "https://www.myjoyonline.com/ablakwa-thanks-saudi-arabia-for-lifting-exit-ban-on-7-ghanaians-over-hajj/",
+    "domain": "myjoyonline.com",
+    "lang": "en",
+    "sourceCountry": "Ghana",
+    "at": "2026-12-24T16:45:00Z",
+    "countries": [
+     "SA"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "agree china chip despite extend months trade truce",
+    "type": "sancion",
+    "title": "US , China agree to extend trade truce for six months despite chip tensions",
+    "url": "https://www.newstribune.com/news/2026/dec/24/us-china-agree-to-extend-trade-truce-for-six-months-despite-chip-tensions/",
+    "domain": "newstribune.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-24T16:00:00Z",
+    "countries": [
+     "US",
+     "CN"
+    ],
+    "sectors": [
+     "tech"
+    ],
+    "severity": "media"
+   },
+   {
+    "id": "borewells farmers karnataka sanctions summer",
+    "type": "sancion",
+    "title": "Karnataka Sanctions 5 , 600 Borewells For SC / ST Farmers For Summer",
+    "url": "https://www.oneindia.com/bengaluru/karnataka-sanctions-5-600-borewells-for-sc-st-farmers-for-summer-8299017.html",
+    "domain": "oneindia.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-12-24T16:00:00Z",
+    "countries": [],
+    "sectors": [
+     "alim"
+    ],
+    "severity": "media"
+   },
+   {
+    "id": "2027 china extend july through trade truce twin",
+    "type": "sancion",
+    "title": "U . S . And China Extend Trade Truce Through July 2027 | Twin Cities News Talk",
+    "url": "https://twincitiesnewstalk.iheart.com/content/2026-12-24-us-and-china-extend-trade-truce-through-july-2027/",
+    "domain": "twincitiesnewstalk.iheart.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-24T16:00:00Z",
+    "countries": [
+     "CN"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "actions against communists condemn cuba puerto rican",
+    "type": "sancion",
+    "title": "Puerto Rican Communists condemn US actions against Cuba",
+    "url": "https://www.plenglish.com/news/2026/12/24/puerto-rican-communists-condemn-us-actions-against-cuba/",
+    "domain": "plenglish.com",
+    "lang": "en",
+    "sourceCountry": "Cuba",
+    "at": "2026-12-24T16:00:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [
+     "transporte"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "bill chip congress control export sends sweeping trump",
+    "type": "sancion",
+    "title": "US Congress sends sweeping chip export control bill to Trump with potential exception for South Korean plants in China",
+    "url": "https://www.voanews.com/a/us-congress-sends-sweeping-chip-export-control-bill-to-trump-with-potential-exception-for-south-korean-plants-in-china/8239625.html",
+    "domain": "voanews.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-24T16:00:00Z",
+    "countries": [
+     "US",
+     "CN",
+     "KR"
+    ],
+    "sectors": [
+     "tech"
+    ],
+    "severity": "media"
+   },
+   {
+    "id": "2027 china extend july newsradio through trade truce",
+    "type": "sancion",
+    "title": "U . S . And China Extend Trade Truce Through July 2027 | NewsRadio 1370 AM & 92 . 9 FM WSPD",
+    "url": "https://wspd.iheart.com/content/2026-12-24-us-and-china-extend-trade-truce-through-july-2027/",
+    "domain": "wspd.iheart.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-24T16:00:00Z",
+    "countries": [
+     "CN"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
    {
     "id": "billionaire celebrate family festive heir socialite tzaneros wife",
     "type": "logistica",
@@ -1002,12 +1180,16 @@
   ],
   "partialErrors": [
    "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "sancion/english: fetch failed",
+   "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
+   "divisa/spanish: fetch failed",
+   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
 }
