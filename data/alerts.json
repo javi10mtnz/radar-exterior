@@ -1,11 +1,43 @@
 {
- "updatedAt": "2026-12-26T19:45:00.639Z",
+ "updatedAt": "2026-12-26T23:41:26.640Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
  "refresh": "Cada 15–30 minutos",
  "data": {
   "items": [
+   {
+    "id": "consumers electricity exchange gyampo must questions rate risks",
+    "type": "divisa",
+    "title": "Gyampo questions why electricity consumers must pay for exchange rate risks",
+    "url": "https://www.myjoyonline.com/gyampo-questions-why-electricity-consumers-must-pay-for-exchange-rate-risks/",
+    "domain": "myjoyonline.com",
+    "lang": "en",
+    "sourceCountry": "Ghana",
+    "at": "2026-12-26T23:30:00Z",
+    "countries": [],
+    "sectors": [
+     "energia"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "bill chip chip export keep sales sign trump",
+    "type": "geo",
+    "title": "Trump to sign chip export bill but keep say on chip sales",
+    "url": "http://www.theusnews.com/news/279525153/trump-to-sign-chip-export-bill-but-keep-say-on-chip-sales",
+    "domain": "theusnews.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-26T23:30:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [
+     "tech"
+    ],
+    "severity": "baja"
+   },
    {
     "id": "beyond india next pond revolution seafood starts tariffs",
     "type": "arancel",
@@ -1141,13 +1173,13 @@
    }
   ],
   "partialErrors": [
-   "arancel/english: fetch failed",
+   "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "arancel/spanish: fetch failed",
    "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
+   "divisa/spanish: fetch failed"
   ]
  }
 }
