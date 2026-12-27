@@ -1,37 +1,34 @@
 {
  "fx": {
   "ok": true,
-  "updatedAt": "2026-12-27T16:55:55.451Z",
-  "ms": 351
+  "updatedAt": "2026-12-27T21:24:06.057Z",
+  "ms": 204
  },
  "chokepoints": {
   "ok": true,
-  "updatedAt": "2026-12-27T16:55:57.864Z",
-  "ms": 2411
+  "updatedAt": "2026-12-27T21:24:08.378Z",
+  "ms": 2320
  },
  "electricity": {
   "ok": true,
-  "updatedAt": "2026-12-27T16:55:59.331Z",
-  "ms": 1468
+  "updatedAt": "2026-12-27T21:24:10.170Z",
+  "ms": 1791
  },
  "alerts": {
-  "ok": false,
-  "updatedAt": "2026-12-27T10:10:32.118Z",
-  "ms": 349166,
-  "warnings": 7,
-  "skipped": false,
-  "error": "GDELT no respondió: arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the | arancel/spanish: HTTP 429: Please limit requests t",
-  "failedAt": "2026-12-27T17:02:04.760Z"
+  "ok": true,
+  "updatedAt": "2026-12-27T21:30:14.183Z",
+  "ms": 364014,
+  "warnings": 10
  },
  "tenders": {
   "ok": true,
-  "updatedAt": "2026-12-27T17:02:14.791Z",
-  "ms": 10033
+  "updatedAt": "2026-12-27T21:30:23.086Z",
+  "ms": 8904
  },
  "commodities": {
   "ok": false,
   "skipped": true,
   "error": "SKIP: falta FRED_API_KEY (opcional)",
-  "failedAt": "2026-12-27T17:02:14.794Z"
+  "failedAt": "2026-12-27T21:30:23.088Z"
  }
 }

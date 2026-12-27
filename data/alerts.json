@@ -1,11 +1,136 @@
 {
- "updatedAt": "2026-12-27T10:10:32.118Z",
+ "updatedAt": "2026-12-27T21:30:14.183Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
  "refresh": "Cada 15–30 minutos",
  "data": {
   "items": [
+   {
+    "id": "african eyes gateway gulf markets oman pakistan signs",
+    "type": "regulacion",
+    "title": "Pakistan eyes Oman as gateway to Gulf , African markets , signs port and ferry deals",
+    "url": "https://www.hellenicshippingnews.com/pakistan-eyes-oman-as-gateway-to-gulf-african-markets-signs-port-and-ferry-deals/",
+    "domain": "hellenicshippingnews.com",
+    "lang": "en",
+    "sourceCountry": "China",
+    "at": "2026-12-27T20:00:00Z",
+    "countries": [],
+    "sectors": [
+     "transporte"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "benefits built china games hellenic mutual trade zero",
+    "type": "regulacion",
+    "title": "China trade built on mutual benefits , not zero - sum games | Hellenic Shipping News Worldwide",
+    "url": "https://www.hellenicshippingnews.com/chinas-trade-built-on-mutual-benefits-not-zero-sum-games/",
+    "domain": "hellenicshippingnews.com",
+    "lang": "en",
+    "sourceCountry": "China",
+    "at": "2026-12-27T20:00:00Z",
+    "countries": [
+     "CN"
+    ],
+    "sectors": [
+     "transporte"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "deals diversified india into networks opportunity trade turn",
+    "type": "regulacion",
+    "title": "FTA deals : India big opportunity to turn trade networks into diversified manufacturing and investment platform",
+    "url": "https://www.prokerala.com/news/articles/a1854266.html",
+    "domain": "prokerala.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-12-27T19:00:00Z",
+    "countries": [
+     "IN"
+    ],
+    "sectors": [
+     "industria"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "agreements exports fy27 growth india momentum sustain trade",
+    "type": "regulacion",
+    "title": "India exports may sustain growth momentum in FY27 as trade agreements widen market access : Govt",
+    "url": "http://www.australianherald.com/news/279527708/india-exports-may-sustain-growth-momentum-in-fy27-as-trade-agreements-widen-market-access-govt",
+    "domain": "australianherald.com",
+    "lang": "en",
+    "sourceCountry": "Australia",
+    "at": "2026-12-27T16:00:00Z",
+    "countries": [
+     "IN"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "agreements free hails modi nations several trade with",
+    "type": "regulacion",
+    "title": "PM Modi hails Free Trade Agreements with several nations in his Mann ki Baat – The Indian Awaaz",
+    "url": "https://theindianawaaz.com/pm-modi-hails-free-trade-agreements-with-several-nations-in-his-mann-ki-baat/",
+    "domain": "theindianawaaz.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-12-27T16:00:00Z",
+    "countries": [
+     "IN"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "back china findings from holding investigations trade",
+    "type": "regulacion",
+    "title": "Why China is holding back findings from US trade investigations",
+    "url": "https://news.az/news/why-china-is-holding-back-findings-from-us-trade-investigations",
+    "domain": "news.az",
+    "lang": "en",
+    "sourceCountry": "Azerbaijan",
+    "at": "2026-12-27T15:30:00Z",
+    "countries": [
+     "US",
+     "CN"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "2026 calendar expands footprint global india trade year",
+    "type": "regulacion",
+    "title": "India expands global trade footprint in calendar year 2026",
+    "url": "https://organiser.org/2026/12/27/434859/bharat/bharat-expands-global-trade-footprint-in-calendar-year-2026-exports-reach-862-8-billion-dollars/",
+    "domain": "organiser.org",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-12-27T14:45:00Z",
+    "countries": [
+     "IN"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "2026 billion exports growth highlights india modi",
+    "type": "regulacion",
+    "title": "Modi Highlights India $860 Billion Exports , 8 % Growth in 2026",
+    "url": "https://www.deccanchronicle.com/nation/modi-highlights-indias-860-billion-exports-8-growth-in-2026-2017792",
+    "domain": "deccanchronicle.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-12-27T10:00:00Z",
+    "countries": [
+     "IN"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
    {
     "id": "2026 advances growth industrial investment qatar trade",
     "type": "regulacion",
@@ -39,7 +164,7 @@
    },
    {
     "id": "benefits built china china games mutual trade zero",
-    "type": "arancel",
+    "type": "regulacion",
     "title": "China trade built on mutual benefits , not zero - sum games -- China Economic Net",
     "url": "http://en.ce.cn/main/latest/202612/t20261227_3343427.shtml",
     "domain": "en.ce.cn",
@@ -1109,123 +1234,19 @@
     ],
     "sectors": [],
     "severity": "baja"
-   },
-   {
-    "id": "aplicara competiciones confirma europeas paquete participara rusia sanciones",
-    "type": "sancion",
-    "title": "La EHF confirma que aplicará el paquete de sanciones de la UE y Rusia no participará en competiciones europeas",
-    "url": "https://www.europapress.es/deportes/balonmano-00167/noticia-ehf-confirma-aplicara-paquete-sanciones-ue-rusia-no-participara-competiciones-europeas-20261220142328.html",
-    "domain": "europapress.es",
-    "lang": "es",
-    "sourceCountry": "Spain",
-    "at": "2026-12-20T17:45:00Z",
-    "countries": [
-     "RU",
-     "EU"
-    ],
-    "sectors": [],
-    "severity": "alta"
-   },
-   {
-    "id": "after deal goal india make modi sets trade",
-    "type": "regulacion",
-    "title": "After trade deal , PM Modi sets a new goal for India Inc : Make Made in India the world most trusted brand",
-    "url": "https://www.businesstoday.in/india/story/after-trade-deals-pm-modi-sets-a-new-goal-for-india-inc-make-made-in-india-the-worlds-most-trusted-brand-574589-2026-12-20",
-    "domain": "businesstoday.in",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-12-20T17:45:00Z",
-    "countries": [
-     "IN"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "canada diversifies exports global rise sees trade",
-    "type": "regulacion",
-    "title": "Canada sees non - US exports rise as it diversifies global trade",
-    "url": "https://www.thenews.com.pk/latest/1428449-canada-sees-non-us-exports-rise-as-it-diversifies-global-trade",
-    "domain": "thenews.com.pk",
-    "lang": "en",
-    "sourceCountry": "Pakistan",
-    "at": "2026-12-20T17:45:00Z",
-    "countries": [
-     "US",
-     "CA"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "biscuits explains from modi month oman tonnes varanasi",
-    "type": "regulacion",
-    "title": "40 tonnes of biscuits from Varanasi to Oman in a month : PM Modi explains the power of trade deals",
-    "url": "https://www.businesstoday.in/india/story/40-tonnes-of-biscuits-from-varanasi-to-oman-in-a-month-pm-modi-explains-the-power-of-trade-deals-574591-2026-12-20",
-    "domain": "businesstoday.in",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-12-20T17:45:00Z",
-    "countries": [],
-    "sectors": [
-     "energia"
-    ],
-    "severity": "baja"
-   },
-   {
-    "id": "2027 encaran espanoles estrategico mantener puertos reto valor",
-    "type": "arancel",
-    "title": "Los puertos españoles encaran 2027 con el reto de mantener su « valor estratégico » para los próximos años",
-    "url": "https://cronicadecantabria.com/cr/los-puertos-espaoles-encaran-2027-con-el-reto-de-mantener-su-valor-estratgico-para-los-prximos-aos/",
-    "domain": "cronicadecantabria.com",
-    "lang": "es",
-    "sourceCountry": "Spain",
-    "at": "2026-12-20T12:15:00Z",
-    "countries": [],
-    "sectors": [
-     "transporte"
-    ],
-    "severity": "baja"
-   },
-   {
-    "id": "canada diversify exports global soar trade tries works",
-    "type": "regulacion",
-    "title": "Non - U . S . exports soar as Canada works to diversify its global trade tries",
-    "url": "https://www.niagarafallsreview.ca/business/non-u-s-exports-soar-as-canada-works-to-diversify-its-global-trade-tries/article_002124d2-596e-5da4-86b3-cd93591f980e.html",
-    "domain": "niagarafallsreview.ca",
-    "lang": "en",
-    "sourceCountry": "Canada",
-    "at": "2026-12-20T12:15:00Z",
-    "countries": [
-     "CA"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "businessworld could exempt from import meat pork processors",
-    "type": "regulacion",
-    "title": "Meat processors could be exempt from pork import ban - BusinessWorld Online",
-    "url": "https://bworldonline.com/economy/2026/12/20/802413/meat-processors-could-be-exempt-from-pork-import-ban/",
-    "domain": "bworldonline.com",
-    "lang": "en",
-    "sourceCountry": "Philippines",
-    "at": "2026-12-20T12:15:00Z",
-    "countries": [],
-    "sectors": [
-     "alim"
-    ],
-    "severity": "media"
    }
   ],
   "partialErrors": [
+   "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/spanish: fetch failed"
+   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
 }
