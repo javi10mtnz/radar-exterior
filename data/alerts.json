@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T02:56:56.191Z",
+ "updatedAt": "2026-12-27T10:10:32.118Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
@@ -7,8 +7,71 @@
  "data": {
   "items": [
    {
+    "id": "2026 advances growth industrial investment qatar trade",
+    "type": "regulacion",
+    "title": "Qatar advances industrial growth , trade and investment in 2026",
+    "url": "http://thepeninsulaqatar.com/article/27/12/2026/qatar-advances-industrial-growth-trade-and-investment-in-2026",
+    "domain": "thepeninsulaqatar.com",
+    "lang": "en",
+    "sourceCountry": "Qatar",
+    "at": "2026-12-27T07:00:00Z",
+    "countries": [],
+    "sectors": [
+     "industria"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "argentina built china could ford tesla",
+    "type": "arancel",
+    "title": "Argentina China - built EV ban could hit Ford , GM , and Tesla",
+    "url": "https://carnewschina.com/2026/12/27/argentina-china-built-ev-ban-ford-gm-tesla/",
+    "domain": "carnewschina.com",
+    "lang": "en",
+    "sourceCountry": "China",
+    "at": "2026-12-27T06:45:00Z",
+    "countries": [
+     "CN",
+     "AR"
+    ],
+    "sectors": [],
+    "severity": "alta"
+   },
+   {
+    "id": "benefits built china china games mutual trade zero",
+    "type": "arancel",
+    "title": "China trade built on mutual benefits , not zero - sum games -- China Economic Net",
+    "url": "http://en.ce.cn/main/latest/202612/t20261227_3343427.shtml",
+    "domain": "en.ce.cn",
+    "lang": "en",
+    "sourceCountry": "China",
+    "at": "2026-12-27T02:00:00Z",
+    "countries": [
+     "CN"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "bill chip chip export keep sales sign trump",
+    "type": "arancel",
+    "title": "Trump to sign chip export bill but keep say on chip sales",
+    "url": "http://www.shanghaisun.com/news/279525153/trump-to-sign-chip-export-bill-but-keep-say-on-chip-sales",
+    "domain": "shanghaisun.com",
+    "lang": "en",
+    "sourceCountry": "China",
+    "at": "2026-12-27T01:45:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [
+     "tech"
+    ],
+    "severity": "baja"
+   },
+   {
     "id": "consumers electricity exchange gyampo must questions rate risks",
-    "type": "divisa",
+    "type": "arancel",
     "title": "Gyampo questions why electricity consumers must pay for exchange rate risks",
     "url": "https://www.myjoyonline.com/gyampo-questions-why-electricity-consumers-must-pay-for-exchange-rate-risks/",
     "domain": "myjoyonline.com",
@@ -18,23 +81,6 @@
     "countries": [],
     "sectors": [
      "energia"
-    ],
-    "severity": "baja"
-   },
-   {
-    "id": "bill chip chip export keep sales sign trump",
-    "type": "geo",
-    "title": "Trump to sign chip export bill but keep say on chip sales",
-    "url": "http://www.theusnews.com/news/279525153/trump-to-sign-chip-export-bill-but-keep-say-on-chip-sales",
-    "domain": "theusnews.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-12-26T23:30:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [
-     "tech"
     ],
     "severity": "baja"
    },
@@ -1173,14 +1219,13 @@
    }
   ],
   "partialErrors": [
-   "arancel/english: fetch failed",
    "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "sancion/english: fetch failed",
-   "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
+   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "geo/spanish: fetch failed"
   ]
  }
 }
