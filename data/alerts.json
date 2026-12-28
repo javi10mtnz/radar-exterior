@@ -1,11 +1,60 @@
 {
- "updatedAt": "2026-12-28T01:44:27.337Z",
+ "updatedAt": "2026-12-28T09:46:55.469Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
  "refresh": "Cada 15–30 minutos",
  "data": {
   "items": [
+   {
+    "id": "bill chip controls exports refuses sign toughen trump",
+    "type": "sancion",
+    "title": "Trump refuses to sign Bill to toughen controls on AI chip exports",
+    "url": "https://www.breakingnews.ie/world/trump-refuses-to-sign-bill-to-toughen-controls-on-ai-chip-exports-1233666510.html",
+    "domain": "breakingnews.ie",
+    "lang": "en",
+    "sourceCountry": "Ireland",
+    "at": "2026-12-28T08:30:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [
+     "tech"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "chips controla exportacion firma medida nvidia telemundo trump",
+    "type": "sancion",
+    "title": "Trump no firma medida que controla exportación de chips de Nvidia – Telemundo Area de la Bahía 48",
+    "url": "https://www.telemundoareadelabahia.com/noticias/eeuu/trump-no-firmara-controles-exportaciones/2581220/",
+    "domain": "telemundoareadelabahia.com",
+    "lang": "es",
+    "sourceCountry": "United States",
+    "at": "2026-12-28T06:30:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [
+     "tech"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "banks global hindubusinessline resilience shipping",
+    "type": "logistica",
+    "title": "Global shipping banks on resilience - The HinduBusinessLine",
+    "url": "https://www.thehindubusinessline.com/economy/logistics/global-shipping-banks-on-resilience/article71862333.ece",
+    "domain": "thehindubusinessline.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-12-28T06:15:00Z",
+    "countries": [],
+    "sectors": [
+     "transporte"
+    ],
+    "severity": "baja"
+   },
    {
     "id": "2026 iran sanctions through weathering xinhua yearender",
     "type": "geo",
@@ -66,6 +115,23 @@
      "US"
     ],
     "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "asia chem freight rates remain strong tanker while",
+    "type": "logistica",
+    "title": "US chem tanker freight rates to remain strong while Asia - US container rates should fall , but volatility remains",
+    "url": "https://www.hellenicshippingnews.com/us-chem-tanker-freight-rates-to-remain-strong-while-asia-us-container-rates-should-fall-but-volatility-remains/",
+    "domain": "hellenicshippingnews.com",
+    "lang": "en",
+    "sourceCountry": "China",
+    "at": "2026-12-28T00:30:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [
+     "transporte"
+    ],
     "severity": "baja"
    },
    {
@@ -134,7 +200,7 @@
    },
    {
     "id": "bulkers capesize climb hellenic panamax sectors values vessel",
-    "type": "regulacion",
+    "type": "logistica",
     "title": "Bulkers : Vessel Values Climb , Led by Capesize and Panamax Sectors | Hellenic Shipping News Worldwide",
     "url": "https://www.hellenicshippingnews.com/bulkers-vessel-values-climb-led-by-capesize-and-panamax-sectors/",
     "domain": "hellenicshippingnews.com",
@@ -1485,31 +1551,18 @@
     ],
     "sectors": [],
     "severity": "media"
-   },
-   {
-    "id": "activo afirma arancel dialogo estados gobierno mantiene unidos",
-    "type": "regulacion",
-    "title": "Gobierno afirma mantiene un diálogo activo con Estados Unidos por el arancel del 12 . 5 %, dice el MICM",
-    "url": "https://listindiario.com/economia/empleo/20261221/gobierno-afirma-mantiene-dialogo-activo-estados-unidos-arancel-12-5-dice-micm_934448.html",
-    "domain": "listindiario.com",
-    "lang": "es",
-    "sourceCountry": "United States",
-    "at": "2026-12-21T06:15:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [],
-    "severity": "baja"
    }
   ],
   "partialErrors": [
    "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "sancion/spanish: fetch failed",
-   "logistica/english: fetch failed",
-   "logistica/spanish: fetch failed",
+   "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
+   "divisa/english: fetch failed",
+   "divisa/spanish: fetch failed",
+   "geo/english: fetch failed",
+   "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
 }
