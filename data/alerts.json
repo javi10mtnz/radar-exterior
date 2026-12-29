@@ -1,11 +1,411 @@
 {
- "updatedAt": "2026-12-28T20:51:39.778Z",
+ "updatedAt": "2026-12-29T03:43:13.914Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
  "refresh": "Cada 15–30 minutos",
  "data": {
   "items": [
+   {
+    "id": "adjust china from import lines rates tariff tariff",
+    "type": "arancel",
+    "title": "China to adjust import tariff rates and tariff lines from 2027 -- Beijing Review",
+    "url": "http://www.bjreview.com.cn/Latest_Headlines/202612/t20261229_800454907.html",
+    "domain": "bjreview.com.cn",
+    "lang": "en",
+    "sourceCountry": "China",
+    "at": "2026-12-29T03:15:00Z",
+    "countries": [
+     "CN"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "adjust china import lines rates tariff tariff update",
+    "type": "arancel",
+    "title": "Update : China to adjust import tariff rates and tariff lines from 2027",
+    "url": "http://www.pakistantelegraph.com/news/279530832/update-china-to-adjust-import-tariff-rates-and-tariff-lines-from-2027",
+    "domain": "pakistantelegraph.com",
+    "lang": "en",
+    "sourceCountry": "Pakistan",
+    "at": "2026-12-29T03:15:00Z",
+    "countries": [
+     "CN"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "chip exports inside semiconductors soybeans taiwan trump turn",
+    "type": "arancel",
+    "title": "Semiconductors , soybeans and Taiwan : inside Trump U - turn on chip exports",
+    "url": "https://www.smh.com.au/technology/semiconductors-soybeans-and-taiwan-inside-trump-s-u-turn-on-chip-exports-20261229-p61p4o.html",
+    "domain": "smh.com.au",
+    "lang": "en",
+    "sourceCountry": "Australia",
+    "at": "2026-12-29T02:00:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [
+     "tech"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "2026 alemania armamento contabiliza exportaciones record",
+    "type": "geo",
+    "title": "Alemania contabiliza exportaciones récord de armamento en 2026",
+    "url": "https://ultimasnoticias.com.ve/actualidad/alemania-contabiliza-exportaciones-record-de-armamento-en-2026/",
+    "domain": "ultimasnoticias.com.ve",
+    "lang": "es",
+    "sourceCountry": "Venezuela",
+    "at": "2026-12-29T01:30:00Z",
+    "countries": [
+     "DE"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "nigeria port quarter third triple vehicles",
+    "type": "arancel",
+    "title": "Nigeria Port Vehicles Triple in Third Quarter",
+    "url": "https://www.riotimesonline.com/nigeria-ports-vehicle-traffic-third-quarter/",
+    "domain": "riotimesonline.com",
+    "lang": "en",
+    "sourceCountry": "Brazil",
+    "at": "2026-12-29T01:15:00Z",
+    "countries": [],
+    "sectors": [
+     "transporte"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "chica china chips comercial letra tregua trump",
+    "type": "arancel",
+    "title": "Trump , los chips y la letra chica de la tregua comercial con China",
+    "url": "https://www.elojodigital.com/web/contenido/20075-trump-los-chips-y-la-letra-chica-de-la-tregua-comercial-con-china",
+    "domain": "elojodigital.com",
+    "lang": "es",
+    "sourceCountry": "United States",
+    "at": "2026-12-29T01:15:00Z",
+    "countries": [
+     "US",
+     "CN"
+    ],
+    "sectors": [
+     "tech"
+    ],
+    "severity": "media"
+   },
+   {
+    "id": "argentine billion dollar hedges",
+    "type": "divisa",
+    "title": "Argentine Dollar Hedges Top US$19 . 8 Billion",
+    "url": "https://www.riotimesonline.com/argentina-private-fx-hedging-us19-8-billion-lcg-december-2026/",
+    "domain": "riotimesonline.com",
+    "lang": "en",
+    "sourceCountry": "Brazil",
+    "at": "2026-12-29T01:15:00Z",
+    "countries": [
+     "US",
+     "AR"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "chinese container continue increases large ports record volume",
+    "type": "arancel",
+    "title": "Chinese Ports Continue to Record Large Container Volume Increases",
+    "url": "https://maritime-executive.com/article/chinese-ports-continue-to-record-large-container-volume-increases",
+    "domain": "maritime-executive.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-29T01:00:00Z",
+    "countries": [
+     "CN"
+    ],
+    "sectors": [
+     "transporte"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "cbic concentrate eases imports kingdom scotch under united",
+    "type": "arancel",
+    "title": "CBIC eases Scotch concentrate imports under united kingdom trade pact",
+    "url": "https://dailypioneer.com/india/cbic-eases-scotch-concentrate-imports-under-uk-trade-pact",
+    "domain": "dailypioneer.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-12-29T01:00:00Z",
+    "countries": [
+     "GB"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "about chip curbs export impact know what would",
+    "type": "arancel",
+    "title": "What to know about how new U . S . chip export curbs would impact China and the world",
+    "url": "https://japantoday.com/category/tech/what-to-know-about-how-new-us-chip-export-curbs-would-impact-china-and-the-world",
+    "domain": "japantoday.com",
+    "lang": "en",
+    "sourceCountry": "Japan",
+    "at": "2026-12-29T01:00:00Z",
+    "countries": [
+     "CN"
+    ],
+    "sectors": [
+     "tech"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "abre consumidores corea mercado millones pais pequeno sudamerica",
+    "type": "arancel",
+    "title": "Corea del Sur abre su mercado de 51 millones de consumidores a un pequeño país de Sudamérica : casi 10 . 000 productos podrán ingresar sin aranceles | Mundo",
+    "url": "https://larepublica.pe:443/mundo/2026/12/28/corea-del-sur-abre-su-mercado-de-51-millones-de-consumidores-a-ecuador-casi-10000-productos-podran-ingresar-sin-aranceles-2773736",
+    "domain": "larepublica.pe",
+    "lang": "es",
+    "sourceCountry": "Peru",
+    "at": "2026-12-29T00:30:00Z",
+    "countries": [
+     "KR"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "china extension hopeful industry meat trade",
+    "type": "arancel",
+    "title": "U . S . red meat industry was hopeful to see U . S .- China trade extension",
+    "url": "https://kxel.com:443/news/2026/12/28/us-red-meat-industry-was-hopeful-to-see-us-china-trade-extension",
+    "domain": "kxel.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-28T23:45:00Z",
+    "countries": [
+     "CN"
+    ],
+    "sectors": [
+     "alim"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "carmaker chinese domestic exports pass price profits slashes",
+    "type": "arancel",
+    "title": "Domestic price war slashes Chinese carmaker profits by 28 . 5 % as exports pass 10 million",
+    "url": "https://www.fleetpoint.org/fleet-industry-news/news-by-date/domestic-price-war-slashes-chinese-carmaker-profits-by-28-5-as-exports-pass-10-million/",
+    "domain": "fleetpoint.org",
+    "lang": "en",
+    "sourceCountry": "United Kingdom",
+    "at": "2026-12-28T23:30:00Z",
+    "countries": [
+     "CN"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "acuerdo amplia comercio corea ecuador entra seca vigor",
+    "type": "arancel",
+    "title": "Entra en vigor el acuerdo SECA y amplía el comercio de Ecuador con Corea del Sur",
+    "url": "https://tctelevision.com/lo-ultimo/politica/entra-en-vigor-el-acuerdo-seca-y-amplia-el-comercio-de-ecuador-con-corea-del-sur/",
+    "domain": "tctelevision.com",
+    "lang": "es",
+    "sourceCountry": "",
+    "at": "2026-12-28T23:30:00Z",
+    "countries": [
+     "KR"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "campo granos importacion mexico otro pierde record rompe",
+    "type": "arancel",
+    "title": "México rompe otro récord en importación de granos y el campo pierde terreno : GCMA",
+    "url": "https://www.eleconomista.com.mx/empresas/mexico-rompe-record-importacion-granos-campo-pierde-terreno-gcma-20261228-850957.html",
+    "domain": "eleconomista.com.mx",
+    "lang": "es",
+    "sourceCountry": "Mexico",
+    "at": "2026-12-28T23:00:00Z",
+    "countries": [
+     "MX"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "above america ends freight grain south well year",
+    "type": "logistica",
+    "title": "South America Grain Freight Ends The Year Well Above Expectations | Hellenic Shipping News Worldwide",
+    "url": "https://www.hellenicshippingnews.com/south-america-grain-freight-ends-the-year-well-above-expectations/",
+    "domain": "hellenicshippingnews.com",
+    "lang": "en",
+    "sourceCountry": "China",
+    "at": "2026-12-28T23:00:00Z",
+    "countries": [],
+    "sectors": [
+     "alim",
+     "transporte"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "2027 early hellenic outlook policy reshape shipping trade",
+    "type": "logistica",
+    "title": "US Trade Policy Set to Reshape Shipping Outlook in Early 2027 | Hellenic Shipping News Worldwide",
+    "url": "https://www.hellenicshippingnews.com/us-trade-policy-set-to-reshape-shipping-outlook-in-early-2027/",
+    "domain": "hellenicshippingnews.com",
+    "lang": "en",
+    "sourceCountry": "China",
+    "at": "2026-12-28T23:00:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [
+     "transporte"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "average expanded from imported iron profit yuan yuan",
+    "type": "logistica",
+    "title": "The average profit of imported iron ore expanded from 0 . 18 yuan / mt to 1 . 29 yuan / mt – Shanghai Metals Market ( SMM )",
+    "url": "https://www.hellenicshippingnews.com/the-average-profit-of-imported-iron-ore-expanded-from-0-18-yuan-mt-to-1-29-yuan-mt-shanghai-metals-market-smm/",
+    "domain": "hellenicshippingnews.com",
+    "lang": "en",
+    "sourceCountry": "China",
+    "at": "2026-12-28T23:00:00Z",
+    "countries": [],
+    "sectors": [
+     "industria"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "capacity captures china dilemma face korean more shipbuilders",
+    "type": "logistica",
+    "title": "Korean shipbuilders face capacity dilemma as China captures more orders | Hellenic Shipping News Worldwide",
+    "url": "https://www.hellenicshippingnews.com/korean-shipbuilders-face-capacity-dilemma-as-china-captures-more-orders/",
+    "domain": "hellenicshippingnews.com",
+    "lang": "en",
+    "sourceCountry": "China",
+    "at": "2026-12-28T23:00:00Z",
+    "countries": [
+     "CN",
+     "KR"
+    ],
+    "sectors": [
+     "transporte"
+    ],
+    "severity": "media"
+   },
+   {
+    "id": "automate carrier integration keelvar launch ocean scorecard xeneta",
+    "type": "logistica",
+    "title": "Xeneta and Keelvar launch Carrier Scorecard integration to automate ocean freight awards on price and performance",
+    "url": "https://www.hellenicshippingnews.com/xeneta-and-keelvar-launch-carrier-scorecard-integration-to-automate-ocean-freight-awards-on-price-and-performance/",
+    "domain": "hellenicshippingnews.com",
+    "lang": "en",
+    "sourceCountry": "China",
+    "at": "2026-12-28T23:00:00Z",
+    "countries": [],
+    "sectors": [
+     "transporte"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "boost coal could deal employment hellenic india panamax",
+    "type": "logistica",
+    "title": "US - India Coal Deal Could Boost Panamax Employment | Hellenic Shipping News Worldwide",
+    "url": "https://www.hellenicshippingnews.com/us-india-coal-deal-could-boost-panamax-employment/",
+    "domain": "hellenicshippingnews.com",
+    "lang": "en",
+    "sourceCountry": "China",
+    "at": "2026-12-28T23:00:00Z",
+    "countries": [
+     "US",
+     "IN"
+    ],
+    "sectors": [
+     "transporte"
+    ],
+    "severity": "media"
+   },
+   {
+    "id": "1406 bill budget crude hellenic iran revenue zero",
+    "type": "divisa",
+    "title": "Iran : Crude oil revenue set at zero in 1406 budget bill | Hellenic Shipping News Worldwide",
+    "url": "https://www.hellenicshippingnews.com/iran-crude-oil-revenue-set-at-zero-in-1406-budget-bill/",
+    "domain": "hellenicshippingnews.com",
+    "lang": "en",
+    "sourceCountry": "China",
+    "at": "2026-12-28T23:00:00Z",
+    "countries": [
+     "IR"
+    ],
+    "sectors": [
+     "energia",
+     "transporte"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "hellenic liability limit news right shipping worldwide",
+    "type": "divisa",
+    "title": "The right to limit liability | Hellenic Shipping News Worldwide",
+    "url": "https://www.hellenicshippingnews.com/the-right-to-limit-liability/",
+    "domain": "hellenicshippingnews.com",
+    "lang": "en",
+    "sourceCountry": "China",
+    "at": "2026-12-28T23:00:00Z",
+    "countries": [],
+    "sectors": [
+     "transporte"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "america apuesta china desde directos envios latina pricesmart",
+    "type": "arancel",
+    "title": "PriceSmart apuesta por envíos directos desde China a América Latina para reducir costos y evitar aranceles de EEUU",
+    "url": "https://www.df.cl/df-sud/pricesmart-apuesta-por-envios-directos-desde-china-a-america-latina-para",
+    "domain": "df.cl",
+    "lang": "es",
+    "sourceCountry": "Chile",
+    "at": "2026-12-28T20:00:00Z",
+    "countries": [
+     "US",
+     "CN"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "activan arancel cero corea ecuador exportaciones gradual para",
+    "type": "arancel",
+    "title": "Ecuador y Corea del Sur activan arancel cero gradual para exportaciones",
+    "url": "https://noticiassin.com/mundo/2026/12/28/ecuador-y-corea-del-sur-activan-arancel-cero-gradual-para-exportaciones-2196781/",
+    "domain": "noticiassin.com",
+    "lang": "es",
+    "sourceCountry": "United States",
+    "at": "2026-12-28T20:00:00Z",
+    "countries": [
+     "KR"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
    {
     "id": "adjust china economic import rates tariff watch writethru",
     "type": "regulacion",
@@ -54,21 +454,6 @@
     "severity": "media"
    },
    {
-    "id": "adjust china from import lines rates tariff tariff",
-    "type": "regulacion",
-    "title": "China to adjust import tariff rates and tariff lines from 2027 - Xinhua",
-    "url": "https://english.news.cn/20261228/c12f871e6417416293465c623f94e274/c.html",
-    "domain": "english.news.cn",
-    "lang": "en",
-    "sourceCountry": "",
-    "at": "2026-12-28T18:00:00Z",
-    "countries": [
-     "CN"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
     "id": "agreements global historic india indian opportunity trade transform",
     "type": "regulacion",
     "title": "India Global Trade Agreements : A Historic Opportunity to Transform Indian Manufacturing",
@@ -87,7 +472,7 @@
    },
    {
     "id": "attack chip cuba dollar falter lifts stocks woes",
-    "type": "regulacion",
+    "type": "divisa",
     "title": "Stocks falter on chip woes ; attack on Cuba lifts dollar",
     "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/29/2003870239",
     "domain": "taipeitimes.com",
@@ -195,6 +580,21 @@
     "severity": "baja"
    },
    {
+    "id": "businessworld dollar online peso sinks",
+    "type": "divisa",
+    "title": "Peso sinks to new low vs US dollar - BusinessWorld Online",
+    "url": "https://bworldonline.com/top-stories/2026/12/28/803575/peso-sinks-to-new-low-vs-us-dollar/",
+    "domain": "bworldonline.com",
+    "lang": "en",
+    "sourceCountry": "Philippines",
+    "at": "2026-12-28T14:00:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
     "id": "businessworld extended import online pork",
     "type": "regulacion",
     "title": "Pork import ban extended to Feb . 25 - BusinessWorld Online",
@@ -293,6 +693,38 @@
      "IN"
     ],
     "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "debt irfc japanese million refinance rupee secures taps",
+    "type": "divisa",
+    "title": "IRFC taps Japanese yen to refinance rupee debt , secures $100 million loan from DBS Bank",
+    "url": "https://www.moneycontrol.com/news/business/irfc-taps-japanese-yen-to-refinance-rupee-debt-secures-100-million-loan-from-dbs-bank-14112563.html",
+    "domain": "moneycontrol.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-12-28T12:00:00Z",
+    "countries": [
+     "JP"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "chip curbs export fears fuel kospi slides trade",
+    "type": "divisa",
+    "title": "KOSPI slides as US chip export curbs fuel trade fears",
+    "url": "https://www.koreatimes.co.kr/economy/20261228/kospi-slides-as-us-chip-export-curbs-fuel-trade-fears",
+    "domain": "koreatimes.co.kr",
+    "lang": "en",
+    "sourceCountry": "South Korea",
+    "at": "2026-12-28T11:15:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [
+     "tech"
+    ],
     "severity": "baja"
    },
    {
@@ -1573,314 +2005,16 @@
      "tech"
     ],
     "severity": "baja"
-   },
-   {
-    "id": "aleman asesta bundesbank china exportador golpe motor segun",
-    "type": "arancel",
-    "title": "China asesta un golpe al motor exportador alemán , según el Bundesbank",
-    "url": "https://www.negocios.com/mercados/china-asesta-golpe-motor-exportador-aleman-bundesbank/20261221143702500207.html",
-    "domain": "negocios.com",
-    "lang": "es",
-    "sourceCountry": "Spain",
-    "at": "2026-12-22T01:15:00Z",
-    "countries": [
-     "CN",
-     "DE"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "aprueba apuntan chips congreso estados exportaciones restricciones unidos",
-    "type": "arancel",
-    "title": "Congreso de Estados Unidos aprueba más restricciones a exportaciones de chips que apuntan a China",
-    "url": "https://www.nacion.com/el-mundo/congreso-de-estados-unidos-aprueba-mas/S7YITUCP5RHNDHFNCGFDNFW5VE/story/",
-    "domain": "nacion.com",
-    "lang": "es",
-    "sourceCountry": "United States",
-    "at": "2026-12-22T01:15:00Z",
-    "countries": [
-     "US",
-     "CN"
-    ],
-    "sectors": [
-     "tech"
-    ],
-    "severity": "media"
-   },
-   {
-    "id": "aprovechar arancel cero colombiana estados moda necesita para",
-    "type": "arancel",
-    "title": "¿ Qué necesita la moda colombiana para aprovechar el arancel cero en Estados Unidos ?",
-    "url": "https://www.elespectador.com/moda-e-industria/que-necesita-la-moda-colombiana-para-aprovechar-el-arancel-cero-en-estados-unidos/",
-    "domain": "elespectador.com",
-    "lang": "es",
-    "sourceCountry": "Colombia",
-    "at": "2026-12-22T01:15:00Z",
-    "countries": [
-     "US",
-     "CO"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "aranceles importaciones petroleras preve reducir venezuela",
-    "type": "arancel",
-    "title": "UE prevé reducir aranceles a importaciones no petroleras de Venezuela",
-    "url": "https://www.nacion.com/economia/ue-preve-reducir-aranceles-a-importaciones-no/DEZ6JSQ7AVFTDJIY7B4PVVIZ2I/story/",
-    "domain": "nacion.com",
-    "lang": "es",
-    "sourceCountry": "United States",
-    "at": "2026-12-22T01:15:00Z",
-    "countries": [
-     "EU"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "antracita arancel corea impone limite para trump",
-    "type": "arancel",
-    "title": "Trump impone arancel del 100 % a la antracita , con un límite del 15 % para Corea del Sur",
-    "url": "https://world.kbs.co.kr/service/news_view.htm?lang=s&Seq_Code=100603",
-    "domain": "world.kbs.co.kr",
-    "lang": "es",
-    "sourceCountry": "South Korea",
-    "at": "2026-12-22T01:15:00Z",
-    "countries": [
-     "US",
-     "KR"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "chip congress export kcol newstalk passes restrictions",
-    "type": "sancion",
-    "title": "Congress Passes AI Chip Export Restrictions | NewsTalk 600 KCOL",
-    "url": "https://600kcol.iheart.com/content/2026-12-21-congress-passes-ai-chip-export-restrictions/",
-    "domain": "600kcol.iheart.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-12-22T01:15:00Z",
-    "countries": [],
-    "sectors": [
-     "tech"
-    ],
-    "severity": "baja"
-   },
-   {
-    "id": "1300 chip congress export newsradio passes restrictions wood",
-    "type": "sancion",
-    "title": "Congress Passes AI Chip Export Restrictions | Newsradio WOOD 1300 and 106 . 9 FM",
-    "url": "https://woodradio.iheart.com/content/2026-12-21-congress-passes-ai-chip-export-restrictions/",
-    "domain": "woodradio.iheart.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-12-22T01:15:00Z",
-    "countries": [],
-    "sectors": [
-     "tech"
-    ],
-    "severity": "baja"
-   },
-   {
-    "id": "accounts attract billions chips contributions house passes trump",
-    "type": "sancion",
-    "title": "Trump Accounts Attract Billions in Contributions ; House Passes AI Chips Export Controls",
-    "url": "https://www.theepochtimes.com/epochtv/trump-accounts-attract-billions-in-contributions-house-passes-ai-chips-export-controls-6139667",
-    "domain": "theepochtimes.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-12-22T01:15:00Z",
-    "countries": [
-     "US"
-    ],
-    "sectors": [
-     "tech"
-    ],
-    "severity": "baja"
-   },
-   {
-    "id": "1180 chip congress export newsradio passes restrictions wham",
-    "type": "sancion",
-    "title": "Congress Passes AI Chip Export Restrictions | NewsRadio WHAM 1180",
-    "url": "https://wham1180.iheart.com/content/2026-12-21-congress-passes-ai-chip-export-restrictions/",
-    "domain": "wham1180.iheart.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-12-22T01:15:00Z",
-    "countries": [],
-    "sectors": [
-     "tech"
-    ],
-    "severity": "baja"
-   },
-   {
-    "id": "aduanas alcanza efectivo flujo mexicanas recaudacion",
-    "type": "arancel",
-    "title": "Recaudación en flujo de efectivo en aduanas mexicanas alcanza los 124 mil 409 mdp",
-    "url": "https://www.excelsior.com.mx/finanzas/recaudacion-flujo-efectivo-aduanas-mexicanas-alcanza-124-mil-409-mdp",
-    "domain": "excelsior.com.mx",
-    "lang": "es",
-    "sourceCountry": "Mexico",
-    "at": "2026-12-21T23:30:00Z",
-    "countries": [
-     "MX"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "amid china chip exports house nvidia tighten votes",
-    "type": "sancion",
-    "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
-    "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal",
-    "domain": "aljazeera.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-12-21T23:30:00Z",
-    "countries": [
-     "US",
-     "CN"
-    ],
-    "sectors": [
-     "tech"
-    ],
-    "severity": "media"
-   },
-   {
-    "id": "chip congress export newstalk passes restrictions wmeq",
-    "type": "sancion",
-    "title": "Congress Passes AI Chip Export Restrictions | NewsTalk WMEQ",
-    "url": "https://wmeq.iheart.com/content/2026-12-21-congress-passes-ai-chip-export-restrictions/",
-    "domain": "wmeq.iheart.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-12-21T23:30:00Z",
-    "countries": [],
-    "sectors": [
-     "tech"
-    ],
-    "severity": "baja"
-   },
-   {
-    "id": "1410 chip congress export news passes radio restrictions",
-    "type": "sancion",
-    "title": "Congress Passes AI Chip Export Restrictions | News Radio 1410 WDOV",
-    "url": "https://wdov.iheart.com/content/2026-12-21-congress-passes-ai-chip-export-restrictions/",
-    "domain": "wdov.iheart.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-12-21T23:30:00Z",
-    "countries": [],
-    "sectors": [
-     "tech"
-    ],
-    "severity": "baja"
-   },
-   {
-    "id": "aftermath bill control export hearings house nvidia passes",
-    "type": "sancion",
-    "title": "House passes AI export control bill in aftermath of Nvidia hearings",
-    "url": "https://www.wmur.com/article/house-passes-ai-export-control-bill-nvidia/74764046",
-    "domain": "wmur.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-12-21T23:30:00Z",
-    "countries": [],
-    "sectors": [
-     "tech"
-    ],
-    "severity": "baja"
-   },
-   {
-    "id": "chip congress export passes restrictions",
-    "type": "sancion",
-    "title": "Congress Passes AI Chip Export Restrictions",
-    "url": "https://wmmbam.iheart.com/content/2026-12-21-congress-passes-ai-chip-export-restrictions/",
-    "domain": "wmmbam.iheart.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-12-21T23:30:00Z",
-    "countries": [],
-    "sectors": [
-     "tech"
-    ],
-    "severity": "baja"
-   },
-   {
-    "id": "analysis follow gold import iranian isis times york",
-    "type": "sancion",
-    "title": "Analysis of Iranian Import of Gold ; A Follow - up to the New York Times | ISIS Reports | Institute For Science And International Security",
-    "url": "https://isis-online.org/isis-reports/analysis-of-iranian-import-of-gold-a-follow-up-to-the-new-york-times",
-    "domain": "isis-online.org",
-    "lang": "en",
-    "sourceCountry": "Iran",
-    "at": "2026-12-21T23:30:00Z",
-    "countries": [
-     "IR"
-    ],
-    "sectors": [],
-    "severity": "baja"
-   },
-   {
-    "id": "chinese earth here magnets pentagon rare starts stock",
-    "type": "sancion",
-    "title": "The Pentagon Ban on Chinese Rare - Earth Magnets Starts Jan . 1 . Here the Stock With the Most to Gain -- and It Down About 80 %.",
-    "url": "https://www.fool.com/investing/2026/12/21/the-pentagon-s-ban-on-chinese-rare-earth-magnets-starts-jan-1-here-s-the-stock-with-the-most-to-gain-and-it-s-down-about-80/?source=iedfolrf0000001",
-    "domain": "fool.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-12-21T23:30:00Z",
-    "countries": [
-     "CN"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "iran lead medicine sanctions shortages",
-    "type": "geo",
-    "title": "In Iran , war and U . S . sanctions lead to medicine shortages",
-    "url": "https://www.publicradioeast.org/2026-12-21/in-iran-war-and-u-s-sanctions-lead-to-medicine-shortages",
-    "domain": "publicradioeast.org",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-12-21T23:30:00Z",
-    "countries": [
-     "IR"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "automakers canadian dark percent still tariffs threatened trump",
-    "type": "regulacion",
-    "title": "Automakers Still in the Dark on Trump Threatened 50 Percent Tariffs on Canadian Cars and Parts , With the January 1 Deadline Less Than Two Weeks Away",
-    "url": "https://www.autospies.com/news/index.aspx?submissionid=133194",
-    "domain": "autospies.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-12-21T23:15:00Z",
-    "countries": [
-     "US",
-     "CA"
-    ],
-    "sectors": [],
-    "severity": "media"
    }
   ],
   "partialErrors": [
-   "arancel/english: fetch failed",
-   "arancel/spanish: fetch failed",
-   "sancion/english: fetch failed",
-   "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "sancion/spanish: fetch failed",
+   "logistica/spanish: fetch failed",
+   "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "regulacion/spanish: fetch failed",
-   "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
+   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
 }
