@@ -1,11 +1,168 @@
 {
- "updatedAt": "2026-12-30T16:35:14.210Z",
+ "updatedAt": "2026-12-30T22:31:39.436Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
  "refresh": "Cada 15–30 minutos",
  "data": {
   "items": [
+   {
+    "id": "challenges cuts industrial package relief tariff",
+    "type": "arancel",
+    "title": "Industrial Relief Package : Tariff Cuts and Tax Challenges in",
+    "url": "https://www.pakistantoday.com.pk/2026/12/31/relief-for-industry",
+    "domain": "pakistantoday.com.pk",
+    "lang": "en",
+    "sourceCountry": "Pakistan",
+    "at": "2026-12-30T22:00:00Z",
+    "countries": [],
+    "sectors": [
+     "industria"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "access africa duty free lose south",
+    "type": "arancel",
+    "title": "South Africa to Lose Duty - Free US Access",
+    "url": "https://www.riotimesonline.com/south-africa-agoa-exit-rand-2026/",
+    "domain": "riotimesonline.com",
+    "lang": "en",
+    "sourceCountry": "Brazil",
+    "at": "2026-12-30T22:00:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "1994 cambiaron colosio devaluacion ezln mexico momentos",
+    "type": "regulacion",
+    "title": "EZLN , Colosio y la devaluación : 10 momentos que cambiaron a México en 1994",
+    "url": "https://www.sopitas.com/noticias/1994-mexico-cosas-cambiaron/",
+    "domain": "sopitas.com",
+    "lang": "es",
+    "sourceCountry": "Mexico",
+    "at": "2026-12-30T22:00:00Z",
+    "countries": [
+     "MX"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "backed china could expose plant restrictions trade vietnam",
+    "type": "arancel",
+    "title": "China - backed car plant could expose Vietnam to U . S . and EU trade restrictions",
+    "url": "https://www.rfa.org/english/vietnam/2026/12/30/vietnam-china-automotive-plant/",
+    "domain": "rfa.org",
+    "lang": "en",
+    "sourceCountry": "China",
+    "at": "2026-12-30T21:45:00Z",
+    "countries": [
+     "CN",
+     "EU"
+    ],
+    "sectors": [
+     "industria"
+    ],
+    "severity": "media"
+   },
+   {
+    "id": "comparison hipg international media misleading refutes report tariff",
+    "type": "arancel",
+    "title": "HIPG refutes misleading tariff comparison in international media report | Hellenic Shipping News Worldwide",
+    "url": "https://www.hellenicshippingnews.com/hipg-refutes-misleading-tariff-comparison-in-international-media-report/",
+    "domain": "hellenicshippingnews.com",
+    "lang": "en",
+    "sourceCountry": "China",
+    "at": "2026-12-30T21:30:00Z",
+    "countries": [],
+    "sectors": [
+     "transporte"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "deals hype india padma plain push sundarji trade",
+    "type": "arancel",
+    "title": "Padma Rao Sundarji | India New Trade Push : Big Deals or Plain Hype ?",
+    "url": "https://www.deccanchronicle.com/opinion/columnists/padma-rao-sundarji-indias-new-trade-push-big-deals-or-plain-hype-2018756",
+    "domain": "deccanchronicle.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-12-30T21:30:00Z",
+    "countries": [
+     "IN"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "algorithms beyond chain china global gravity reshaping supply",
+    "type": "arancel",
+    "title": "Beyond Algorithms : How China Supply Chain Gravity Is Reshaping Global Robotics",
+    "url": "https://www.mumbrella.asia/2026/12/beyond-algorithms-how-chinas-supply.html",
+    "domain": "mumbrella.asia",
+    "lang": "en",
+    "sourceCountry": "Singapore",
+    "at": "2026-12-30T20:30:00Z",
+    "countries": [
+     "CN"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "editorial lawmakers over power reclaim tariffs their time",
+    "type": "arancel",
+    "title": "Editorial : It time for lawmakers to reclaim their power over tariffs",
+    "url": "https://www.citizensvoice.com/2026/12/30/editorial-its-time-for-lawmakers-to-reclaim-their-power-over-tariffs/",
+    "domain": "citizensvoice.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-30T20:15:00Z",
+    "countries": [],
+    "sectors": [
+     "energia"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "anuncia avances colombia estados exportar huevos para pollo",
+    "type": "regulacion",
+    "title": "Colombia anuncia avances para exportar pollo y huevos a Estados Unidos y Venezuela",
+    "url": "https://ultimasnoticias.com.ve/mundo/colombia-anuncia-avances-para-exportar-pollo-y-huevos-a-estados-unidos-y-venezuela/",
+    "domain": "ultimasnoticias.com.ve",
+    "lang": "es",
+    "sourceCountry": "Venezuela",
+    "at": "2026-12-30T20:00:00Z",
+    "countries": [
+     "US",
+     "CO"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "activara brasil contra europea medidas reciprocas tras union",
+    "type": "regulacion",
+    "title": "Brasil activará medidas recíprocas contra la Unión Europea tras el veto injustificado de sus exportaciones de carne",
+    "url": "https://www.ambito.com/economia/brasil-activara-medidas-reciprocas-contra-la-union-europea-el-veto-injustificado-sus-carnes-n6360889",
+    "domain": "ambito.com",
+    "lang": "es",
+    "sourceCountry": "Argentina",
+    "at": "2026-12-30T16:00:00Z",
+    "countries": [
+     "BR",
+     "EU"
+    ],
+    "sectors": [
+     "alim"
+    ],
+    "severity": "media"
+   },
    {
     "id": "coffee from hikes russia seafood sweets tariffs unfriendly",
     "type": "arancel",
@@ -83,6 +240,24 @@
     "severity": "media"
    },
    {
+    "id": "brasil imponer marcha medidas para proceso puso reciprocas",
+    "type": "regulacion",
+    "title": "Brasil puso en marcha un proceso para imponer medidas recíprocas al veto de la UE a sus carnes",
+    "url": "https://www.infobae.com/america/mundo/2026/12/30/brasil-puso-en-marcha-un-proceso-para-imponer-medidas-reciprocas-al-veto-de-la-ue-a-sus-carnes/",
+    "domain": "infobae.com",
+    "lang": "es",
+    "sourceCountry": "Argentina",
+    "at": "2026-12-30T08:30:00Z",
+    "countries": [
+     "BR",
+     "EU"
+    ],
+    "sectors": [
+     "alim"
+    ],
+    "severity": "media"
+   },
+   {
     "id": "bust christmas customs eight intercepted rubber trucks uncovers",
     "type": "sancion",
     "title": "Christmas Rubber Bust : Eight Trucks Intercepted as Customs Uncovers Suspected Export Ban Evasion in Tema – Ghanamma . com",
@@ -143,6 +318,53 @@
     ],
     "sectors": [],
     "severity": "media"
+   },
+   {
+    "id": "castrista cuba eeuu embargo mentiras propaganda sobre todas",
+    "type": "regulacion",
+    "title": "Todas las mentiras de la propaganda castrista sobre el embargo de EEUU a Cuba",
+    "url": "https://www.libertaddigital.com/libremercado/2026-12-30/mitos-y-mentiras-de-la-propaganda-castrista-sobre-el-embargo-de-eeuu-a-cuba-7510975/",
+    "domain": "libertaddigital.com",
+    "lang": "es",
+    "sourceCountry": "Spain",
+    "at": "2026-12-30T04:45:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "aranceles harina mexico pavo pollo regresa trigo",
+    "type": "regulacion",
+    "title": "Regresa México aranceles al pollo , pavo y harina de trigo",
+    "url": "https://puentelibre.mx/nacional/regresa-mexico-aranceles-al-pollo-pavo-y-harina-de-trigo/",
+    "domain": "puentelibre.mx",
+    "lang": "es",
+    "sourceCountry": "Mexico",
+    "at": "2026-12-30T02:15:00Z",
+    "countries": [
+     "MX"
+    ],
+    "sectors": [
+     "alim"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "2027 buscando dolares fichas juega milei para trump",
+    "type": "regulacion",
+    "title": "Milei juega fichas con Trump buscando más dólares para el 2027",
+    "url": "https://www.iprofesional.com/politica/473696-milei-mira-mas-alla-de-cuba-y-juega-fichas-con-trump-buscando-mayor-respaldo-financiero",
+    "domain": "iprofesional.com",
+    "lang": "es",
+    "sourceCountry": "Argentina",
+    "at": "2026-12-30T01:00:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "baja"
    },
    {
     "id": "2026 canada congressman politics trade with",
@@ -1962,70 +2184,18 @@
     ],
     "sectors": [],
     "severity": "media"
-   },
-   {
-    "id": "china chip could curbs export proposed trump warns",
-    "type": "sancion",
-    "title": "Trump warns proposed US chip export curbs to China could trigger large - scale trade war",
-    "url": "http://www.batonrougepost.com/news/279521219/trump-warns-proposed-us-chip-export-curbs-to-china-could-trigger-large-scale-trade-war",
-    "domain": "batonrougepost.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-12-23T21:15:00Z",
-    "countries": [
-     "US",
-     "CN"
-    ],
-    "sectors": [
-     "tech"
-    ],
-    "severity": "media"
-   },
-   {
-    "id": "after china earth miners rally rare report reuters",
-    "type": "sancion",
-    "title": "US rare earth miners rally after Reuters report on China export curbs",
-    "url": "https://www.933thedrive.com/2026/12/23/us-rare-earth-miners-rally-after-reuters-report-on-china-export-curbs/",
-    "domain": "933thedrive.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-12-23T21:15:00Z",
-    "countries": [
-     "US",
-     "CN"
-    ],
-    "sectors": [
-     "tech"
-    ],
-    "severity": "media"
-   },
-   {
-    "id": "farmer fertiliser hapur highlights modi rally sankalp welfare",
-    "type": "arancel",
-    "title": "Hapur Sankalp Rally : PM Modi highlights farmer welfare , fertiliser subsidy , trade deals ; targets Congress - SP over supply rumours",
-    "url": "http://www.bangladeshsun.com/news/279521247/hapur-sankalp-rally-pm-modi-highlights-farmer-welfare-fertiliser-subsidy-trade-deals-targets-congress-sp-over-supply-rumours",
-    "domain": "bangladeshsun.com",
-    "lang": "en",
-    "sourceCountry": "Bangladesh",
-    "at": "2026-12-23T21:15:00Z",
-    "countries": [],
-    "sectors": [
-     "alim"
-    ],
-    "severity": "baja"
    }
   ],
   "partialErrors": [
-   "arancel/spanish: fetch failed",
-   "sancion/english: fetch failed",
-   "sancion/spanish: fetch failed",
-   "logistica/english: fetch failed",
-   "logistica/spanish: fetch failed",
+   "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "regulacion/spanish: fetch failed",
    "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "divisa/spanish: fetch failed",
-   "geo/english: fetch failed"
+   "geo/english: fetch failed",
+   "geo/spanish: fetch failed"
   ]
  }
 }
