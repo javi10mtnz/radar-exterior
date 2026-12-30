@@ -1,11 +1,58 @@
 {
- "updatedAt": "2026-12-30T01:23:51.698Z",
+ "updatedAt": "2026-12-30T08:40:48.999Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
  "refresh": "Cada 15–30 minutos",
  "data": {
   "items": [
+   {
+    "id": "bust christmas customs eight intercepted rubber trucks uncovers",
+    "type": "sancion",
+    "title": "Christmas Rubber Bust : Eight Trucks Intercepted as Customs Uncovers Suspected Export Ban Evasion in Tema – Ghanamma . com",
+    "url": "https://www.ghanamma.com/2026/12/30/christmas-rubber-bust-eight-trucks-intercepted-as-customs-uncovers-suspected-export-ban-evasion-in-tema-22/",
+    "domain": "ghanamma.com",
+    "lang": "en",
+    "sourceCountry": "Ghana",
+    "at": "2026-12-30T08:00:00Z",
+    "countries": [],
+    "sectors": [
+     "transporte"
+    ],
+    "severity": "media"
+   },
+   {
+    "id": "affiliation bears change china chinese shipping wash your",
+    "type": "sancion",
+    "title": "China - Wash Your Shipping ? How Chinese Affiliation Can Change Who Bears the Risk",
+    "url": "https://www.theepochtimes.com/opinion/china-wash-your-shipping-how-chinese-affiliation-can-change-who-bears-the-risk-6133294",
+    "domain": "theepochtimes.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-30T08:00:00Z",
+    "countries": [
+     "CN"
+    ],
+    "sectors": [
+     "transporte"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "fico meets moscow putin sanctions slams slovakia",
+    "type": "sancion",
+    "title": "Slovakia Fico Meets Putin in Moscow , Slams EU Sanctions",
+    "url": "https://voiceofvienna.org/slovakias-fico-meets-putin-in-moscow-slams-eu-sanctions/",
+    "domain": "voiceofvienna.org",
+    "lang": "en",
+    "sourceCountry": "Pakistan",
+    "at": "2026-12-30T06:15:00Z",
+    "countries": [
+     "EU"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
    {
     "id": "2026 canada congressman politics trade with",
     "type": "geo",
@@ -1896,15 +1943,14 @@
   ],
   "partialErrors": [
    "arancel/english: fetch failed",
-   "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "sancion/english: fetch failed",
-   "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "logistica/english: fetch failed",
-   "logistica/spanish: fetch failed",
-   "regulacion/english: fetch failed",
+   "arancel/spanish: fetch failed",
+   "sancion/spanish: fetch failed",
+   "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "geo/english: fetch failed",
    "geo/spanish: fetch failed"
   ]
  }
