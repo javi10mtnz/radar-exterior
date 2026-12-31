@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T22:31:39.436Z",
+ "updatedAt": "2026-12-31T03:06:37.449Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
@@ -2057,145 +2057,20 @@
     ],
     "sectors": [],
     "severity": "baja"
-   },
-   {
-    "id": "billionaire celebrate family festive heir socialite tzaneros wife",
-    "type": "logistica",
-    "title": "Billionaire Tzaneros family heir and socialite wife celebrate festive season at exclusive Sydney venue amid last ditch effort to keep collapsed shipping empire",
-    "url": "https://www.dailymail.com/news/article-16391749/Billionaire-Tzaneros-family-heir-socialite-wife-celebrate-festive-season-exclusive-Sydney-venue-amid-ditch-effort-shipping-empire.html",
-    "domain": "dailymail.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-12-24T01:15:00Z",
-    "countries": [],
-    "sectors": [
-     "transporte"
-    ],
-    "severity": "baja"
-   },
-   {
-    "id": "deal ends hindubusinessline india loose trade",
-    "type": "regulacion",
-    "title": "Loose ends in India - US trade deal - The HinduBusinessLine",
-    "url": "https://www.thehindubusinessline.com/opinion/loose-ends-in-india-us-trade-deal/article71849825.ece",
-    "domain": "thehindubusinessline.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-12-24T01:15:00Z",
-    "countries": [
-     "US",
-     "IN"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "china down extends holding tariffs trade truce trump",
-    "type": "sancion",
-    "title": "Trump extends China trade truce , holding down tariffs",
-    "url": "https://www.inquisitr.com/trump-extends-china-trade-truce/",
-    "domain": "inquisitr.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-12-24T01:15:00Z",
-    "countries": [
-     "US",
-     "CN"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "agree busan china extend july pact till trade",
-    "type": "sancion",
-    "title": "US and China agree to extend Busan trade pact till July 2027",
-    "url": "https://www.afr.com/world/north-america/us-and-china-agree-six-month-extension-of-busan-trade-pact-20261224-p61olz",
-    "domain": "afr.com",
-    "lang": "en",
-    "sourceCountry": "Australia",
-    "at": "2026-12-24T01:15:00Z",
-    "countries": [
-     "US",
-     "CN"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "administration agreed china extend have says their trump",
-    "type": "geo",
-    "title": "Trump administration says the US , China have agreed to extend their trade truce",
-    "url": "https://www.wcvb.com/article/us-china-tariff-truce-extended-until-2027/74785538",
-    "domain": "wcvb.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-12-24T01:15:00Z",
-    "countries": [
-     "US",
-     "CN"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "administration agree china extend says their trade trump",
-    "type": "geo",
-    "title": "Trump administration says the US and China agree to extend their trade truce for 6 months",
-    "url": "http://www.dailyadvance.com/news/national/trump-administration-says-the-us-and-china-agree-to-extend-their-trade-truce-for-6/article_1b74bb4a-d729-5e52-a1aa-26051c962e0f.html",
-    "domain": "dailyadvance.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-12-24T01:15:00Z",
-    "countries": [
-     "US",
-     "CN"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "agree china extend months their trade truce",
-    "type": "geo",
-    "title": "US and China agree to extend their trade truce for 6 months",
-    "url": "https://www.wsbradio.com/news/politics/trump-administration/GWCYN7M6MU4IROT3EVMNQSHTUI/",
-    "domain": "wsbradio.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2026-12-24T01:15:00Z",
-    "countries": [
-     "US",
-     "CN"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "acuerdan china estados extender meses seis tregua unidos",
-    "type": "geo",
-    "title": "Estados Unidos y China acuerdan extender por seis meses la tregua comercial",
-    "url": "https://www.df.cl/internacional/ft/estados-unidos-y-china-acuerdan-extender-por-seis-meses-la-tregua-comercial",
-    "domain": "df.cl",
-    "lang": "es",
-    "sourceCountry": "Chile",
-    "at": "2026-12-24T01:15:00Z",
-    "countries": [
-     "US",
-     "CN"
-    ],
-    "sectors": [],
-    "severity": "media"
    }
   ],
   "partialErrors": [
-   "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "arancel/english: fetch failed",
+   "arancel/spanish: fetch failed",
+   "sancion/english: fetch failed",
+   "sancion/spanish: fetch failed",
+   "logistica/english: fetch failed",
+   "logistica/spanish: fetch failed",
+   "regulacion/english: fetch failed",
+   "regulacion/spanish: fetch failed",
    "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "divisa/spanish: fetch failed",
-   "geo/english: fetch failed",
-   "geo/spanish: fetch failed"
+   "geo/english: fetch failed"
   ]
  }
 }
