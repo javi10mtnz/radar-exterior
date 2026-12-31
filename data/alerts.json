@@ -1,11 +1,89 @@
 {
- "updatedAt": "2026-12-31T18:18:15.028Z",
+ "updatedAt": "2026-12-31T23:57:36.300Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
  "refresh": "Cada 15–30 minutos",
  "data": {
   "items": [
+   {
+    "id": "collapses continue could currency finishing iran reportedly strikes",
+    "type": "sancion",
+    "title": "Finishing the Job ? Iran Strikes Could Reportedly Continue As Its Currency Collapses",
+    "url": "https://townhall.com/news/cameron-arcand/2026/12/31/finishing-the-job-iran-strikes-could-reportedly-continue-as-their-currency-collapses-n2689007",
+    "domain": "townhall.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-31T23:30:00Z",
+    "countries": [
+     "IR"
+    ],
+    "sectors": [
+     "transporte"
+    ],
+    "severity": "media"
+   },
+   {
+    "id": "crisis drug iran mafia medicine psychiatric sanctions shortages",
+    "type": "sancion",
+    "title": "Iran Medicine Crisis : Sanctions , the Drug Mafia , and Shortages of Psychiatric Medications – NIAC",
+    "url": "https://niacouncil.org/irans-medicine-crisis-sanctions-the-drug-mafia-and-shortages-of-psychiatric-medications/",
+    "domain": "niacouncil.org",
+    "lang": "en",
+    "sourceCountry": "Iran",
+    "at": "2026-12-31T23:00:00Z",
+    "countries": [
+     "IR"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "barcelona conflicto febrero intensifica laboral marzo paros puerto",
+    "type": "logistica",
+    "title": "El conflicto laboral en el Puerto de Barcelona se intensifica con paros en febrero y marzo",
+    "url": "https://www.economiadigital.es/economia/conflicto-laboral-autoridad-portuaria-barcelona-intensifica-paros-febrero-marzo.html",
+    "domain": "economiadigital.es",
+    "lang": "es",
+    "sourceCountry": "Spain",
+    "at": "2026-12-31T17:15:00Z",
+    "countries": [],
+    "sectors": [
+     "transporte"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "chinos fabricacion firma importacion restringe trump vehiculos venta",
+    "type": "geo",
+    "title": "Trump firma ley que restringe la importación , fabricación y venta de vehículos chinos en EE . UU . por 15 años",
+    "url": "https://lahora.gt/lh-economia/la-hora/2026/12/31/trump-firma-ley-que-restringe-la-importacion-fabricacion-y-venta-de-vehiculos-chinos-en-ee-uu-por-15-anos/",
+    "domain": "lahora.gt",
+    "lang": "es",
+    "sourceCountry": "Guatemala",
+    "at": "2026-12-31T14:15:00Z",
+    "countries": [
+     "US",
+     "CN"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "2027 acumulan cobertura crece devaluacion inversores millones temor",
+    "type": "divisa",
+    "title": "Crece el temor a una devaluación en 2027 : inversores ya acumulan US$20 . 000 millones en cobertura",
+    "url": "https://www.minutouno.com/economia/crece-el-temor-una-devaluacion-2027-inversores-ya-acumulan-us20000-millones-cobertura-n6361296",
+    "domain": "minutouno.com",
+    "lang": "es",
+    "sourceCountry": "Argentina",
+    "at": "2026-12-31T11:00:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
    {
     "id": "cars chinese from legislation market signs trump until",
     "type": "arancel",
@@ -2402,16 +2480,13 @@
   ],
   "partialErrors": [
    "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "arancel/spanish: fetch failed",
-   "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "sancion/spanish: fetch failed",
    "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "regulacion/english: fetch failed",
-   "regulacion/spanish: fetch failed",
-   "divisa/english: fetch failed",
-   "divisa/spanish: fetch failed",
-   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/spanish: fetch failed"
+   "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
 }
