@@ -1,11 +1,545 @@
 {
- "updatedAt": "2026-12-31T03:06:37.449Z",
+ "updatedAt": "2026-12-31T10:42:53.787Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
  "refresh": "Cada 15–30 minutos",
  "data": {
   "items": [
+   {
+    "id": "cars chinese from legislation market signs trump until",
+    "type": "arancel",
+    "title": "Trump signs legislation to ban Chinese cars from US market until 2042 – Ghanamma . com",
+    "url": "https://www.ghanamma.com/2026/12/31/trump-signs-legislation-to-ban-chinese-cars-from-us-market-until-2042/",
+    "domain": "ghanamma.com",
+    "lang": "en",
+    "sourceCountry": "Ghana",
+    "at": "2026-12-31T10:15:00Z",
+    "countries": [
+     "US",
+     "CN"
+    ],
+    "sectors": [],
+    "severity": "alta"
+   },
+   {
+    "id": "dollar drift loom stands stocks tall worries",
+    "type": "arancel",
+    "title": "Stocks drift , dollar stands tall as AI worries loom",
+    "url": "https://www.thecourier.com.au/story/9415767/stocks-drift-dollar-stands-tall-as-ai-worries-loom/",
+    "domain": "thecourier.com.au",
+    "lang": "en",
+    "sourceCountry": "Australia",
+    "at": "2026-12-31T10:15:00Z",
+    "countries": [],
+    "sectors": [
+     "tech"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "copper from imports imposes january refined tariff trump",
+    "type": "arancel",
+    "title": "Trump imposes 15 % tariff on refined copper imports from January 1",
+    "url": "https://www.businessday.co.za/markets/2026-12-31-trump-imposes-15-tariff-on-refined-copper-imports-from-january-1/",
+    "domain": "businessday.co.za",
+    "lang": "en",
+    "sourceCountry": "South Africa",
+    "at": "2026-12-31T10:15:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [
+     "industria"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "2042 cars chinese least legislation signs through trump",
+    "type": "arancel",
+    "title": "Trump Signs Legislation to Ban Chinese Cars Through at Least 2042",
+    "url": "https://www.chronicle.lu/category/international-news/65465-trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042",
+    "domain": "chronicle.lu",
+    "lang": "en",
+    "sourceCountry": "Luxembourg",
+    "at": "2026-12-31T10:15:00Z",
+    "countries": [
+     "US",
+     "CN"
+    ],
+    "sectors": [],
+    "severity": "alta"
+   },
+   {
+    "id": "cars chinese donald least legislation signs trump until",
+    "type": "arancel",
+    "title": "Donald Trump signs legislation to ban Chinese cars in the US until at least 2042",
+    "url": "https://www.sbs.com.au/news/article/trump-bans-chinese-cars-until-2042/4oe9iuxi2",
+    "domain": "sbs.com.au",
+    "lang": "en",
+    "sourceCountry": "Australia",
+    "at": "2026-12-31T10:15:00Z",
+    "countries": [
+     "US",
+     "CN"
+    ],
+    "sectors": [],
+    "severity": "alta"
+   },
+   {
+    "id": "dollar drift loom over stands stocks tall worries",
+    "type": "arancel",
+    "title": "Stocks drift , dollar stands tall as AI worries loom over 2027",
+    "url": "https://www.businessday.co.za/markets/2026-12-31-stocks-drift-dollar-stands-tall-as-ai-worries-loom-over-2027/",
+    "domain": "businessday.co.za",
+    "lang": "en",
+    "sourceCountry": "South Africa",
+    "at": "2026-12-31T10:15:00Z",
+    "countries": [],
+    "sectors": [
+     "tech"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "european muted stocks trade year",
+    "type": "arancel",
+    "title": "European stocks muted in year - end trade",
+    "url": "https://www.businessday.co.za/markets/2026-12-31-european-stocks-muted-in-year-end-trade/",
+    "domain": "businessday.co.za",
+    "lang": "en",
+    "sourceCountry": "South Africa",
+    "at": "2026-12-31T10:15:00Z",
+    "countries": [
+     "EU"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "2026 blew canada from relationship tensions trade trade",
+    "type": "arancel",
+    "title": "From trade tensions to trade war : How the Canada - U . S . relationship blew up in 2026",
+    "url": "https://lethbridgeherald.com/news/national-news/2026/12/31/from-trade-tensions-to-trade-war-how-the-canada-u-s-relationship-blew-up-in-2026/",
+    "domain": "lethbridgeherald.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-31T10:15:00Z",
+    "countries": [
+     "CA"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "antofagasta copper ftse glencore sends soaring tariff trump",
+    "type": "arancel",
+    "title": "Trump Copper Tariff Sends Antofagasta and Glencore Soaring as FTSE 100 Nears Record",
+    "url": "https://www.ibtimes.co.uk/ftse-100-copper-miners-us-tariff-sixth-gain-1842113",
+    "domain": "ibtimes.co.uk",
+    "lang": "en",
+    "sourceCountry": "United Kingdom",
+    "at": "2026-12-31T10:15:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [
+     "industria"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "cargo costs expo focus freight nairobi soaring",
+    "type": "regulacion",
+    "title": "Nairobi cargo expo to focus on soaring air freight costs",
+    "url": "https://www.standardmedia.co.ke/business/business/article/2001565164/nairobi-cargo-expo-to-focus-on-soaring-air-freight-costs",
+    "domain": "standardmedia.co.ke",
+    "lang": "en",
+    "sourceCountry": "Kenya",
+    "at": "2026-12-31T10:15:00Z",
+    "countries": [],
+    "sectors": [
+     "transporte"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "chinese lose signs stands trump",
+    "type": "arancel",
+    "title": "Trump Signs Chinese Car Ban : Who Stands to Lose",
+    "url": "https://www.inferse.com/871197/trump-signs-law-banning-chinese-cars/",
+    "domain": "inferse.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2026-12-31T09:45:00Z",
+    "countries": [
+     "US",
+     "CN"
+    ],
+    "sectors": [
+     "industria"
+    ],
+    "severity": "alta"
+   },
+   {
+    "id": "copper duty from import imposes january refined trump",
+    "type": "arancel",
+    "title": "Trump imposes 15 % import duty on refined copper from January 1",
+    "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/31/trump-imposes-15-import-duty-on-refined-copper-from-january-1",
+    "domain": "internazionale.it",
+    "lang": "en",
+    "sourceCountry": "Italy",
+    "at": "2026-12-31T09:45:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [
+     "industria"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "benz cars chinese mercedes navigated signs trump year",
+    "type": "arancel",
+    "title": "Trump Signs 15 - Year Ban on Chinese Cars : How Mercedes - Benz Navigated the Restrictions",
+    "url": "https://openthemagazine.com/business/explained-trump-signs-15-year-ban-on-chinese-cars-in-america-how-did-mercedes-benz-escape",
+    "domain": "openthemagazine.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-12-31T09:30:00Z",
+    "countries": [
+     "US",
+     "CN"
+    ],
+    "sectors": [],
+    "severity": "alta"
+   },
+   {
+    "id": "after dollar gains holds meeting minutes",
+    "type": "arancel",
+    "title": "US dollar holds gains after Fed meeting minutes",
+    "url": "https://www.businesstimes.com.sg/international/us-dollar-holds-gains-after-fed-meeting-minutes",
+    "domain": "businesstimes.com.sg",
+    "lang": "en",
+    "sourceCountry": "Singapore",
+    "at": "2026-12-31T09:30:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "bissau china export ghanamma guinea opens route seafood",
+    "type": "arancel",
+    "title": "Guinea - Bissau opens new seafood export route to China – Ghanamma . com",
+    "url": "https://www.ghanamma.com/2026/12/31/guinea-bissau-opens-new-seafood-export-route-to-china-4/",
+    "domain": "ghanamma.com",
+    "lang": "en",
+    "sourceCountry": "Ghana",
+    "at": "2026-12-31T09:30:00Z",
+    "countries": [
+     "CN"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "british cuts duty fresh india pact spirits trade",
+    "type": "regulacion",
+    "title": "India - UK trade pact : Fresh duty cuts on British spirits from Jan 1",
+    "url": "https://theshillongtimes.com/2026/12/31/india-uk-trade-pact-fresh-duty-cuts-on-british-spirits-from-jan-1/",
+    "domain": "theshillongtimes.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-12-31T09:30:00Z",
+    "countries": [
+     "GB",
+     "IN"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "album china export market overtakes value",
+    "type": "regulacion",
+    "title": "China overtakes US as top K - pop album export market by value",
+    "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261231/china-overtakes-us-as-top-k-pop-album-export-market-by-value",
+    "domain": "koreatimes.co.kr",
+    "lang": "en",
+    "sourceCountry": "South Korea",
+    "at": "2026-12-31T09:15:00Z",
+    "countries": [
+     "US",
+     "CN"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "details electricity indian know nepal states supply which",
+    "type": "regulacion",
+    "title": "Which Indian States Supply Electricity to Nepal ? Know the Details of IndiaNepal Power Trade",
+    "url": "https://www.jagranjosh.com/general-knowledge/india-nepal-electricity-trade-bihar-up-uttarakhand-transmission-capacity-1820015420-1",
+    "domain": "jagranjosh.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-12-31T09:00:00Z",
+    "countries": [
+     "IN"
+    ],
+    "sectors": [
+     "energia"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "cheaper cuts from imported india items january tariffs",
+    "type": "regulacion",
+    "title": "Imported Items to Get Cheaper From January 1 ? India Cuts Tariffs on These united kingdom Products : Check New Rates , What Gets Cheaper",
+    "url": "https://www.jagranjosh.com/general-knowledge/imported-items-to-get-cheaper-from-january-1-india-cuts-tariffs-on-these-uk-products-ceta-trade-deal-check-new-rates-what-gets-cheaper-1820015422-1",
+    "domain": "jagranjosh.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-12-31T09:00:00Z",
+    "countries": [
+     "GB",
+     "IN"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "december discounts imports india million recover russian wider",
+    "type": "regulacion",
+    "title": "India Russian oil imports recover to 1 . 8 million bpd in December as wider discounts boost competitiveness : Kpler",
+    "url": "https://www.moneycontrol.com/news/business/economy/india-s-russian-oil-imports-recover-to-1-8-million-bpd-in-december-as-wider-discounts-boost-competitiveness-kpler-14114471.html",
+    "domain": "moneycontrol.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-12-31T09:00:00Z",
+    "countries": [
+     "IN",
+     "RU"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "africa duty expels free from rwanda south trump",
+    "type": "regulacion",
+    "title": "Trump Expels Rwanda , South Africa from U . S . Duty - Free Trade Programme AGOA",
+    "url": "https://chimpreports.com/trump-expels-rwanda-south-africa-from-u-s-duty-free-trade-programme-agoa/",
+    "domain": "chimpreports.com",
+    "lang": "en",
+    "sourceCountry": "Uganda",
+    "at": "2026-12-31T09:00:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "free pact target tariff trade trade turkiye ukraine",
+    "type": "regulacion",
+    "title": "Türkiye , Ukraine eye $10 bln trade target as free trade pact tariff cuts take effect Jan 1",
+    "url": "https://www.hurriyetdailynews.com/turkiye-ukraine-eye-10-bln-trade-target-as-free-trade-pact-tariff-cuts-take-effect-jan-1-231231",
+    "domain": "hurriyetdailynews.com",
+    "lang": "en",
+    "sourceCountry": "Turkey",
+    "at": "2026-12-31T07:30:00Z",
+    "countries": [
+     "TR"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "copper imposes more price soars than trump york",
+    "type": "regulacion",
+    "title": "Copper price soars more than 18 % in New York as Trump imposes tariff on refined metal",
+    "url": "https://www.mining.com/copper-price-soars-17-in-new-york-as-trump-imposes-tariff-on-refined-metal/",
+    "domain": "mining.com",
+    "lang": "en",
+    "sourceCountry": "Canada",
+    "at": "2026-12-31T07:00:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [
+     "industria"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "duties govt import rise shares slashes spirits united",
+    "type": "regulacion",
+    "title": "United Spirits shares rise as govt slashes import duties on united kingdom alcohol from Jan 1",
+    "url": "https://www.moneycontrol.com/news/business/markets/united-spirits-piccadily-agro-shares-gain-as-govt-slashes-import-duties-on-uk-alcohol-from-jan-1-14114340.html",
+    "domain": "moneycontrol.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-12-31T06:45:00Z",
+    "countries": [
+     "GB"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "cuts deal fresh from india tariff trade under",
+    "type": "regulacion",
+    "title": "Fresh tariff cuts under India - UK trade deal from January 1 : Johnnie Walker , Glenfiddich , Rolls - Royce and Charlotte Tilbury could get cheaper",
+    "url": "https://www.moneycontrol.com/news/business/fresh-tariff-cuts-under-india-uk-trade-deal-from-january-1-johnnie-walker-glenfiddich-rolls-royce-and-charlotte-tilbury-could-get-cheaper-14114282.html",
+    "domain": "moneycontrol.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-12-31T06:00:00Z",
+    "countries": [
+     "GB",
+     "IN"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "africa beneficiary ends rwanda south status trade trump",
+    "type": "regulacion",
+    "title": "Trump ends Rwanda and South Africa beneficiary trade status from January 1",
+    "url": "https://www.thehindubusinessline.com/news/world/trump-ends-rwanda-and-south-africas-beneficiary-trade-status-from-january-1/article71875253.ece",
+    "domain": "thehindubusinessline.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-12-31T06:00:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "clawback deal editor india interim pick provisions trade",
+    "type": "regulacion",
+    "title": "Editor Pick : No clawback provisions in India - U . S . interim trade deal",
+    "url": "https://www.thehindu.com/newsletter/editors-pick-no-clawback-provisions-in-india-us-interim-trade-deal/article71873152.ece",
+    "domain": "thehindu.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-12-31T05:45:00Z",
+    "countries": [
+     "IN"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "billion chip exports nearly pellet surge vietnam wood",
+    "type": "regulacion",
+    "title": "Vietnam wood chip and pellet exports surge to nearly $4 billion",
+    "url": "https://vietnamnet.vn/en/vietnam-s-wood-chip-and-pellet-exports-surge-to-nearly-4-billion-2589989.html",
+    "domain": "vietnamnet.vn",
+    "lang": "en",
+    "sourceCountry": "Vietnam",
+    "at": "2026-12-31T04:00:00Z",
+    "countries": [],
+    "sectors": [
+     "tech"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "deals hype india padma plain push sundarji trade",
+    "type": "regulacion",
+    "title": "Padma Rao Sundarji | India New Trade Push : Big Deals or Plain Hype ?",
+    "url": "https://www.asianage.com/opinion/columnists/padma-rao-sundarji-indias-new-trade-push-big-deals-or-plain-hype-2018757",
+    "domain": "asianage.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-12-31T03:45:00Z",
+    "countries": [
+     "IN"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "canada canadians deal goldstein have lost plot trade",
+    "type": "regulacion",
+    "title": "GOLDSTEIN : Canadians have lost plot on Canada - U . S . trade deal",
+    "url": "https://calgarysun.com/opinion/columnists/goldstein-canadians-lost-plot-us-trade-deal/",
+    "domain": "calgarysun.com",
+    "lang": "en",
+    "sourceCountry": "Canada",
+    "at": "2026-12-31T03:00:00Z",
+    "countries": [
+     "CA"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "2030 able dependence import india over says will",
+    "type": "regulacion",
+    "title": "India will be able to cut oil import dependence by over 20 % by 2030 , says NITI Aayog member Gobardhan Das",
+    "url": "https://www.moneycontrol.com/news/business/economy/india-will-be-able-to-cut-oil-import-dependence-by-over-20-by-2030-says-niti-aayog-member-gobardhan-das-14114160.html",
+    "domain": "moneycontrol.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-12-31T03:00:00Z",
+    "countries": [
+     "IN"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "2026 breakthroughs from india kingdom trade united year",
+    "type": "regulacion",
+    "title": "From US to united kingdom : Why 2026 was India year of trade breakthroughs and what next in 2027",
+    "url": "https://www.moneycontrol.com/news/business/from-us-to-uk-why-2026-was-india-s-year-of-trade-breakthroughs-and-what-s-next-in-2027-14110133.html",
+    "domain": "moneycontrol.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-12-31T03:00:00Z",
+    "countries": [
+     "US",
+     "GB",
+     "IN"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "atacama cargo chile contra formula incumplir minerals plan",
+    "type": "sancion",
+    "title": "SMA formula cargo contra Atacama Minerals Chile SCM por incumplir plan de prevención para proteger fauna silvestre en Antofagasta",
+    "url": "https://puranoticia.pnt.cl/regiones/sma-formula-cargo-contra-atacama-minerals-chile-scm-por-incumplir-plan-de",
+    "domain": "puranoticia.pnt.cl",
+    "lang": "es",
+    "sourceCountry": "",
+    "at": "2026-12-31T02:00:00Z",
+    "countries": [
+     "CL"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "arriesga atacama cargo chile formula millones minerals multa",
+    "type": "sancion",
+    "title": "SMA formula cargo a Atacama Minerals Chile y arriesga multa de $834 millones",
+    "url": "https://www.lanacion.cl/sma-formula-cargo-a-atacama-minerals-chile-y-arriesga-multa-de-834-millones/",
+    "domain": "lanacion.cl",
+    "lang": "es",
+    "sourceCountry": "Chile",
+    "at": "2026-12-30T23:00:00Z",
+    "countries": [
+     "CL"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
    {
     "id": "challenges cuts industrial package relief tariff",
     "type": "arancel",
@@ -82,21 +616,6 @@
     "sectors": [
      "transporte"
     ],
-    "severity": "baja"
-   },
-   {
-    "id": "deals hype india padma plain push sundarji trade",
-    "type": "arancel",
-    "title": "Padma Rao Sundarji | India New Trade Push : Big Deals or Plain Hype ?",
-    "url": "https://www.deccanchronicle.com/opinion/columnists/padma-rao-sundarji-indias-new-trade-push-big-deals-or-plain-hype-2018756",
-    "domain": "deccanchronicle.com",
-    "lang": "en",
-    "sourceCountry": "India",
-    "at": "2026-12-30T21:30:00Z",
-    "countries": [
-     "IN"
-    ],
-    "sectors": [],
     "severity": "baja"
    },
    {
@@ -2060,17 +2579,15 @@
    }
   ],
   "partialErrors": [
-   "arancel/english: fetch failed",
-   "arancel/spanish: fetch failed",
-   "sancion/english: fetch failed",
-   "sancion/spanish: fetch failed",
-   "logistica/english: fetch failed",
-   "logistica/spanish: fetch failed",
-   "regulacion/english: fetch failed",
+   "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "regulacion/spanish: fetch failed",
-   "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/spanish: fetch failed",
-   "geo/english: fetch failed"
+   "divisa/english: fetch failed",
+   "divisa/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "geo/spanish: fetch failed"
   ]
  }
 }
