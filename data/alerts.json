@@ -1,11 +1,186 @@
 {
- "updatedAt": "2026-12-31T23:57:36.300Z",
+ "updatedAt": "2027-01-01T06:43:52.081Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
  "refresh": "Cada 15–30 minutos",
  "data": {
   "items": [
+   {
+    "id": "chains secure signs supply trump",
+    "type": "sancion",
+    "title": "Trump signs law to secure US supply chains",
+    "url": "https://www.prokerala.com/news/articles/a1856017.html",
+    "domain": "prokerala.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2027-01-01T06:30:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "autos canadian raises spat tariffs trade",
+    "type": "geo",
+    "title": "US raises tariffs on Canadian autos in new trade spat",
+    "url": "https://www.dailyliberal.com.au/story/9415954/us-raises-tariffs-on-canadian-autos-in-new-trade-spat/",
+    "domain": "dailyliberal.com.au",
+    "lang": "en",
+    "sourceCountry": "Australia",
+    "at": "2027-01-01T04:30:00Z",
+    "countries": [
+     "US",
+     "CA"
+    ],
+    "sectors": [],
+    "severity": "alta"
+   },
+   {
+    "id": "autos boosts canada from from latest tariff trump",
+    "type": "geo",
+    "title": "Trump boosts tariff on autos from Canada to 35 % from 25 % in latest protectionist move",
+    "url": "https://isp.netscape.com:443/pf/story/0001/20270101/19cc3ebc5afa68049d39ff267957380b",
+    "domain": "isp.netscape.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2027-01-01T04:30:00Z",
+    "countries": [
+     "US",
+     "CA"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "canadian cars parts raises tariffs trump",
+    "type": "geo",
+    "title": "Trump raises tariffs on Canadian cars and parts to 35 %",
+    "url": "https://www.azfamily.com/2026/12/31/trump-raises-tariffs-canadian-autos-25-35/",
+    "domain": "azfamily.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2027-01-01T04:00:00Z",
+    "countries": [
+     "US",
+     "CA"
+    ],
+    "sectors": [],
+    "severity": "alta"
+   },
+   {
+    "id": "autos canadian intensifying raises tariff trade",
+    "type": "geo",
+    "title": "US raises tariff on Canadian autos , intensifying trade war",
+    "url": "https://dunyanews.tv/en/World/991295-us-raises-tariff-on-canadian-autos-intensifying-trade-war",
+    "domain": "dunyanews.tv",
+    "lang": "en",
+    "sourceCountry": "Pakistan",
+    "at": "2027-01-01T04:00:00Z",
+    "countries": [
+     "US",
+     "CA"
+    ],
+    "sectors": [],
+    "severity": "alta"
+   },
+   {
+    "id": "auto canada raises tariffs trump",
+    "type": "geo",
+    "title": "Trump raises Canada auto tariffs to 35 %",
+    "url": "https://www.wlwt.com/article/trump-raises-canada-auto-tariffs-to-35-percent/74825162",
+    "domain": "wlwt.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2027-01-01T03:45:00Z",
+    "countries": [
+     "US",
+     "CA"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "canadian cars hikes reigniting tariffs trade trump",
+    "type": "geo",
+    "title": "Trump hikes tariffs on Canadian cars to 35 %, reigniting trade war",
+    "url": "https://kfoxtv.com/news/nation-world/trump-hikes-tariffs-on-canadian-cars-to-35-reigniting-trade-war",
+    "domain": "kfoxtv.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2027-01-01T03:45:00Z",
+    "countries": [
+     "US",
+     "CA"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "autos boosts canada from from tariff trump",
+    "type": "geo",
+    "title": "Trump boosts tariff on autos from Canada to 35 % from 25 %",
+    "url": "https://www.paradisepost.com/2026/12/31/trump-canada-auto-tariffs/",
+    "domain": "paradisepost.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2027-01-01T03:00:00Z",
+    "countries": [
+     "US",
+     "CA"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "amid auto canadian cars parts raises tariffs trump",
+    "type": "geo",
+    "title": "Trump raises tariffs on Canadian cars and auto parts to 35 % amid trade tensions",
+    "url": "https://www.thehindubusinessline.com/news/world/trump-hikes-tariffs-on-canadian-cars-to-35-amid-escalating-trade-tensions/article71878022.ece",
+    "domain": "thehindubusinessline.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2027-01-01T02:30:00Z",
+    "countries": [
+     "US",
+     "CA"
+    ],
+    "sectors": [],
+    "severity": "alta"
+   },
+   {
+    "id": "auto canadian cars parts raises tariffs trump",
+    "type": "geo",
+    "title": "Trump raises US tariffs on Canadian cars and auto parts",
+    "url": "https://www.northerndailyleader.com.au/story/9415954/trump-raises-us-tariffs-on-canadian-cars-and-auto-parts/",
+    "domain": "northerndailyleader.com.au",
+    "lang": "en",
+    "sourceCountry": "Australia",
+    "at": "2027-01-01T01:00:00Z",
+    "countries": [
+     "US",
+     "CA"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "autos canadian from percent raises tariffs",
+    "type": "geo",
+    "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
+    "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent",
+    "domain": "aljazeera.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2027-01-01T01:00:00Z",
+    "countries": [
+     "US",
+     "CA"
+    ],
+    "sectors": [],
+    "severity": "alta"
+   },
    {
     "id": "collapses continue could currency finishing iran reportedly strikes",
     "type": "sancion",
@@ -39,6 +214,36 @@
     "severity": "media"
    },
    {
+    "id": "argentina bank curbs dollar plan silent",
+    "type": "divisa",
+    "title": "Argentina Bank Plan Silent on Dollar Curbs",
+    "url": "https://www.riotimesonline.com/argentina-central-bank-2027-plan-no-end-date-dollar-limits/",
+    "domain": "riotimesonline.com",
+    "lang": "en",
+    "sourceCountry": "Brazil",
+    "at": "2026-12-31T21:30:00Z",
+    "countries": [
+     "AR"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "2026 european holiday mixed quiet stocks trade",
+    "type": "divisa",
+    "title": "European stocks end 2026 mixed in quiet holiday trade",
+    "url": "https://aa.com.tr/en/economy/european-stocks-end-2026-mixed-in-quiet-holiday-trade/4177418",
+    "domain": "aa.com.tr",
+    "lang": "en",
+    "sourceCountry": "Turkey",
+    "at": "2026-12-31T19:30:00Z",
+    "countries": [
+     "EU"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
     "id": "barcelona conflicto febrero intensifica laboral marzo paros puerto",
     "type": "logistica",
     "title": "El conflicto laboral en el Puerto de Barcelona se intensifica con paros en febrero y marzo",
@@ -54,6 +259,21 @@
     "severity": "baja"
    },
    {
+    "id": "abroad absurd ahluwalia just montek singh these weddings",
+    "type": "divisa",
+    "title": "These weddings abroad are just absurd , but ...: Montek Singh Ahluwalia explains why India shouldnt fear a weaker rupee",
+    "url": "https://www.businesstoday.in/latest/economy/story/these-weddings-abroad-are-just-absurd-montek-singh-ahluwalia-explains-why-india-shouldnt-fear-a-weaker-rupee-576680-2026-12-31",
+    "domain": "businesstoday.in",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-12-31T14:15:00Z",
+    "countries": [
+     "IN"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
     "id": "chinos fabricacion firma importacion restringe trump vehiculos venta",
     "type": "geo",
     "title": "Trump firma ley que restringe la importación , fabricación y venta de vehículos chinos en EE . UU . por 15 años",
@@ -65,6 +285,22 @@
     "countries": [
      "US",
      "CN"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "2027 from import johnnie kingdom rules united walker",
+    "type": "divisa",
+    "title": "New united kingdom import rules from Jan 1 , 2027 : Johnnie Walker , Cadbury & more - Which British goods are getting cheaper in India ?",
+    "url": "https://www.livemint.com/economy/new-uk-import-rules-from-jan-1-2027-johnnie-walker-cadbury-more-which-british-goods-are-getting-cheaper-in-ind-11798711003009.html",
+    "domain": "livemint.com",
+    "lang": "en",
+    "sourceCountry": "India",
+    "at": "2026-12-31T12:30:00Z",
+    "countries": [
+     "GB",
+     "IN"
     ],
     "sectors": [],
     "severity": "media"
@@ -2481,12 +2717,11 @@
   "partialErrors": [
    "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "sancion/spanish: fetch failed",
-   "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "logistica/english: fetch failed",
+   "regulacion/english: fetch failed",
    "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
+   "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
 }
