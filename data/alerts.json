@@ -1,11 +1,170 @@
 {
- "updatedAt": "2027-01-01T06:43:52.081Z",
+ "updatedAt": "2027-01-01T15:51:26.918Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
  "refresh": "Cada 15–30 minutos",
  "data": {
   "items": [
+   {
+    "id": "canadian cars parts raises tariffs trump",
+    "type": "regulacion",
+    "title": "Trump raises tariffs on Canadian cars and parts to 35 %",
+    "url": "https://www.kplctv.com/2026/12/31/trump-raises-tariffs-canadian-autos-25-35/",
+    "domain": "kplctv.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2027-01-01T15:00:00Z",
+    "countries": [
+     "US",
+     "CA"
+    ],
+    "sectors": [],
+    "severity": "alta"
+   },
+   {
+    "id": "begins cent copper prices soar tariff",
+    "type": "regulacion",
+    "title": "Copper tariff of 15 per cent begins in US as prices soar",
+    "url": "https://www.newdelhitimes.com/us-refined-copper-tariff-15-per-cent-january-2027-prices-india/",
+    "domain": "newdelhitimes.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2027-01-01T15:00:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [
+     "industria"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "2026 deals india king major real three trade",
+    "type": "regulacion",
+    "title": "India is Real King of 2026 as three major trade deals announced in five days , says Piyush Goyal",
+    "url": "http://www.australianherald.com/news/279537006/india-is-real-king-of-2026-as-three-major-trade-deals-announced-in-five-days-says-piyush-goyal",
+    "domain": "australianherald.com",
+    "lang": "en",
+    "sourceCountry": "Australia",
+    "at": "2027-01-01T14:15:00Z",
+    "countries": [
+     "IN"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "come effect indonesia into investment pacts trade",
+    "type": "regulacion",
+    "title": "EU - Indonesia Trade and Investment Pacts Come Into Effect",
+    "url": "https://english.aawsat.com/business/5359184-eu-indonesia-trade-and-investment-pacts-come-effect",
+    "domain": "english.aawsat.com",
+    "lang": "en",
+    "sourceCountry": "Syria",
+    "at": "2027-01-01T14:00:00Z",
+    "countries": [
+     "EU"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "against back calls cars doug fight ford tariffs",
+    "type": "regulacion",
+    "title": "Doug Ford Calls for 35 % Tariffs on US Cars to Fight Back Against Trump",
+    "url": "https://www.newsweek.com/doug-ford-35-tariffs-us-cars-fight-back-trump-12908326",
+    "domain": "newsweek.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2027-01-01T13:30:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "canadian escalation hikes parts tariffs trade trump vehicles",
+    "type": "regulacion",
+    "title": "Trump hikes tariffs on Canadian vehicles and parts to 35 % in trade war escalation",
+    "url": "https://www.thejournal.ie:443/trump-hikes-tariffs-canada-vehicles-auto-parts-trade-war-7272261-Jan2027/",
+    "domain": "thejournal.ie",
+    "lang": "en",
+    "sourceCountry": "Ireland",
+    "at": "2027-01-01T13:00:00Z",
+    "countries": [
+     "US",
+     "CA"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "auto canada higher options tariffs weighing",
+    "type": "regulacion",
+    "title": "Canada Weighing Options to Higher U - S Auto Tariffs",
+    "url": "https://vocm.com/2027/01/01/canada-weighing-options-to-higher-u-s-auto-tariffs/",
+    "domain": "vocm.com",
+    "lang": "en",
+    "sourceCountry": "Canada",
+    "at": "2027-01-01T12:45:00Z",
+    "countries": [
+     "CA"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "auto canadian ottawa response rise tariffs weighs",
+    "type": "regulacion",
+    "title": "Canadian auto tariffs set to rise to 35 % as Ottawa weighs a response",
+    "url": "https://finchannel.com/canadian-auto-tariffs-set-to-rise-to-35-as-ottawa-weighs-a-response/146595/american-business-trends/auto-en/2027/01/",
+    "domain": "finchannel.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2027-01-01T12:45:00Z",
+    "countries": [
+     "CA"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "exporters face mounting pork pressures report trade weekly",
+    "type": "regulacion",
+    "title": "Weekly pig report : US pork exporters face mounting trade pressures heading into 2027",
+    "url": "https://www.thepigsite.com/articles/weekly-pig-report-us-pork-exporters-face-mounting-trade-pressures-heading-into-2027",
+    "domain": "thepigsite.com",
+    "lang": "en",
+    "sourceCountry": "United Kingdom",
+    "at": "2027-01-01T12:15:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [
+     "alim"
+    ],
+    "severity": "baja"
+   },
+   {
+    "id": "backed china could expose plant restrictions trade vietnam",
+    "type": "regulacion",
+    "title": "China - Backed Car Plant Could Expose Vietnam To U . S . And EU Trade Restrictions – Indonesia Tribune",
+    "url": "https://indonesiatribune.com/china-backed-car-plant-could-expose-vietnam-to-u-s-and-eu-trade-restrictions/",
+    "domain": "indonesiatribune.com",
+    "lang": "en",
+    "sourceCountry": "Indonesia",
+    "at": "2027-01-01T10:00:00Z",
+    "countries": [
+     "CN",
+     "EU"
+    ],
+    "sectors": [
+     "industria"
+    ],
+    "severity": "media"
+   },
    {
     "id": "chains secure signs supply trump",
     "type": "sancion",
@@ -52,22 +211,6 @@
     ],
     "sectors": [],
     "severity": "media"
-   },
-   {
-    "id": "canadian cars parts raises tariffs trump",
-    "type": "geo",
-    "title": "Trump raises tariffs on Canadian cars and parts to 35 %",
-    "url": "https://www.azfamily.com/2026/12/31/trump-raises-tariffs-canadian-autos-25-35/",
-    "domain": "azfamily.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2027-01-01T04:00:00Z",
-    "countries": [
-     "US",
-     "CA"
-    ],
-    "sectors": [],
-    "severity": "alta"
    },
    {
     "id": "autos canadian intensifying raises tariff trade",
@@ -898,24 +1041,6 @@
     ],
     "sectors": [],
     "severity": "baja"
-   },
-   {
-    "id": "backed china could expose plant restrictions trade vietnam",
-    "type": "arancel",
-    "title": "China - backed car plant could expose Vietnam to U . S . and EU trade restrictions",
-    "url": "https://www.rfa.org/english/vietnam/2026/12/30/vietnam-china-automotive-plant/",
-    "domain": "rfa.org",
-    "lang": "en",
-    "sourceCountry": "China",
-    "at": "2026-12-30T21:45:00Z",
-    "countries": [
-     "CN",
-     "EU"
-    ],
-    "sectors": [
-     "industria"
-    ],
-    "severity": "media"
    },
    {
     "id": "comparison hipg international media misleading refutes report tariff",
@@ -2682,45 +2807,19 @@
     ],
     "sectors": [],
     "severity": "baja"
-   },
-   {
-    "id": "anos autos importacion para pichetto presento prohibir proyecto",
-    "type": "arancel",
-    "title": "Pichetto presentó un proyecto para prohibir 10 años la importación de autos eléctricos e híbridos chinos",
-    "url": "https://www.contextotucuman.com/nota/432429/pichetto-presento-un-proyecto-para-prohibir-10-anos-la-importacion-de-autos-electricos-e-hibridos-chinos.html",
-    "domain": "contextotucuman.com",
-    "lang": "es",
-    "sourceCountry": "Argentina",
-    "at": "2026-12-25T12:00:00Z",
-    "countries": [
-     "CN"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
-    "id": "asia congestion costs europe month port shipping surge",
-    "type": "logistica",
-    "title": "Asia - Europe shipping costs surge 39 % in a month as port congestion , demand push rates up : Emkay",
-    "url": "http://www.beijingbulletin.com/news/279524240/asia-europe-shipping-costs-surge-39-in-a-month-as-port-congestion-demand-push-rates-up-emkay",
-    "domain": "beijingbulletin.com",
-    "lang": "en",
-    "sourceCountry": "China",
-    "at": "2026-12-25T10:15:00Z",
-    "countries": [],
-    "sectors": [
-     "transporte"
-    ],
-    "severity": "baja"
    }
   ],
   "partialErrors": [
-   "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "sancion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "logistica/english: fetch failed",
-   "regulacion/english: fetch failed",
-   "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "arancel/english: fetch failed",
+   "arancel/spanish: fetch failed",
+   "sancion/english: fetch failed",
+   "sancion/spanish: fetch failed",
+   "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "logistica/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "regulacion/spanish: fetch failed",
+   "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
+   "divisa/spanish: fetch failed",
+   "geo/english: fetch failed",
    "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
