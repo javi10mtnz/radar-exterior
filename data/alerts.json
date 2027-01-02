@@ -1,11 +1,278 @@
 {
- "updatedAt": "2027-01-01T22:17:13.213Z",
+ "updatedAt": "2027-01-02T02:59:43.648Z",
  "file": "alerts.json",
  "source": "GDELT Project (noticias de todo el mundo)",
  "sourceUrl": "https://www.gdeltproject.org/",
  "refresh": "Cada 15–30 minutos",
  "data": {
   "items": [
+   {
+    "id": "canadian effort leading mcdonald repeal rivet some tariffs",
+    "type": "arancel",
+    "title": "McDonald Rivet leading effort to repeal some Canadian tariffs",
+    "url": "https://www.wnem.com/2027/01/02/mcdonald-rivet-leading-effort-repeal-some-canadian-tariffs/",
+    "domain": "wnem.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2027-01-02T01:45:00Z",
+    "countries": [
+     "CA"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "auto canadian parts raises tariffs trump vehicles",
+    "type": "arancel",
+    "title": "Trump raises tariffs on Canadian vehicles , auto parts to 35 %",
+    "url": "https://www.wnem.com/2027/01/01/trump-raises-tariffs-canadian-vehicles-auto-parts-35/",
+    "domain": "wnem.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2027-01-02T01:45:00Z",
+    "countries": [
+     "US",
+     "CA"
+    ],
+    "sectors": [],
+    "severity": "alta"
+   },
+   {
+    "id": "bill calls canada congresswoman harmful michigan tariffs works",
+    "type": "arancel",
+    "title": "Michigan Congresswoman calls tariffs on Canada harmful , works on bill to repeal them",
+    "url": "https://midmichigannow.com/news/local/michigan-congresswoman-calls-tariffs-on-canada-harmful-works-on-bill-to-repeal-them",
+    "domain": "midmichigannow.com",
+    "lang": "en",
+    "sourceCountry": "",
+    "at": "2027-01-02T00:45:00Z",
+    "countries": [
+     "CA"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "auto canada from parts raises tariffs vehicles",
+    "type": "arancel",
+    "title": "The U . S . raises tariffs on vehicles and auto parts from Canada to 35 %",
+    "url": "https://www.nhpr.org/2026-12-31/the-u-s-raises-tariffs-on-vehicles-and-auto-parts-from-canada-to-35",
+    "domain": "nhpr.org",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2027-01-02T00:45:00Z",
+    "countries": [
+     "CA"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "autos boosts canada from from latest tariff trump",
+    "type": "arancel",
+    "title": "Trump boosts tariff on autos from Canada to 35 % from 25 % in latest protectionist move",
+    "url": "https://www.butlereagle.com/20270101/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move/",
+    "domain": "butlereagle.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2027-01-02T00:15:00Z",
+    "countries": [
+     "US",
+     "CA"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "chile coming copper sees talks tariff",
+    "type": "arancel",
+    "title": "Chile Sees Talks Coming on US Copper Tariff",
+    "url": "https://www.riotimesonline.com/chile-expects-us-copper-tariff-talks-mining-minister/",
+    "domain": "riotimesonline.com",
+    "lang": "en",
+    "sourceCountry": "Brazil",
+    "at": "2027-01-02T00:15:00Z",
+    "countries": [
+     "US",
+     "CL"
+    ],
+    "sectors": [
+     "industria"
+    ],
+    "severity": "media"
+   },
+   {
+    "id": "american american canadian part question raise tariffs trump",
+    "type": "arancel",
+    "title": "Trump New Canadian Tariffs Raise a Question : How American Is an American Part ? – PJ Media",
+    "url": "https://pjmedia.com/david-manney/2027/01/01/trumps-new-canadian-tariffs-raise-a-question-how-american-is-an-american-part-n4961002",
+    "domain": "pjmedia.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2027-01-02T00:00:00Z",
+    "countries": [
+     "US",
+     "CA"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "barriers european indonesia reduce trade union",
+    "type": "arancel",
+    "title": "Indonesia , European Union act to reduce trade barriers",
+    "url": "https://www.thecourier.com.au/story/9416277/indonesia-european-union-act-to-reduce-trade-barriers/",
+    "domain": "thecourier.com.au",
+    "lang": "en",
+    "sourceCountry": "Australia",
+    "at": "2027-01-01T23:45:00Z",
+    "countries": [
+     "EU"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "canadian cars escalating foolish jacks tariffs trade trump",
+    "type": "arancel",
+    "title": "Escalating Foolish Trade War , Trump Jacks Up Tariffs on Canadian Cars , Auto Parts to 35 % – Alaska Native News",
+    "url": "https://alaska-native-news.com/escalating-foolish-trade-war-trump-jacks-up-tariffs-on-canadian-cars-auto-parts-to-35/87921/",
+    "domain": "alaska-native-news.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2027-01-01T23:00:00Z",
+    "countries": [
+     "US",
+     "CA"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "auto canadian parts rise says tariffs vehicles",
+    "type": "arancel",
+    "title": "US says tariffs on Canadian vehicles and auto parts to rise to 35 %",
+    "url": "https://www.digitaljournal.com/article/us-says-tariffs-on-canadian-vehicles-and-auto-parts-to-rise-to-35/",
+    "domain": "digitaljournal.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2027-01-01T23:00:00Z",
+    "countries": [
+     "US",
+     "CA"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "auto boost expert industry tariff trump upside",
+    "type": "arancel",
+    "title": "Trump auto tariff boost has no upside for U . S .: industry expert",
+    "url": "https://www.cp24.com/news/world/2027/01/01/trump-threat-to-boost-auto-tariffs-on-canada-has-no-upside-for-united-states-volpe/",
+    "domain": "cp24.com",
+    "lang": "en",
+    "sourceCountry": "Canada",
+    "at": "2027-01-01T22:45:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "combat congress democrats have limited over sway tariffs",
+    "type": "arancel",
+    "title": "Democrats to combat tariffs in Congress , but have limited sway over Trump auto rate hikes",
+    "url": "https://www.cbc.ca/news/world/democrats-combat-tariffs-congress-9.7479037",
+    "domain": "cbc.ca",
+    "lang": "en",
+    "sourceCountry": "Canada",
+    "at": "2027-01-01T22:45:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
+   {
+    "id": "canada reignites trade trump with",
+    "type": "arancel",
+    "title": "Trump reignites trade war with Canada",
+    "url": "http://www.torontotelegraph.com/news/279537848/trump-reignites-trade-war-with-canada",
+    "domain": "torontotelegraph.com",
+    "lang": "en",
+    "sourceCountry": "Canada",
+    "at": "2027-01-01T22:45:00Z",
+    "countries": [
+     "US",
+     "CA"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "autos canadian intensifying raises tariff trade",
+    "type": "arancel",
+    "title": "US raises tariff on Canadian autos , intensifying trade war",
+    "url": "https://www.omanobserver.om/article/1201931/business/us-raises-tariff-on-canadian-autos-intensifying-trade-war",
+    "domain": "omanobserver.om",
+    "lang": "en",
+    "sourceCountry": "Oman",
+    "at": "2027-01-01T22:15:00Z",
+    "countries": [
+     "US",
+     "CA"
+    ],
+    "sectors": [],
+    "severity": "alta"
+   },
+   {
+    "id": "americans auto canada hits price tariffs trump with",
+    "type": "arancel",
+    "title": "Trump hits Canada with 35 % auto tariffs . Americans are set to pay the price",
+    "url": "https://www.kpax.com/us-news/trump-hits-canada-with-35-auto-tariffs-americans-are-set-to-pay-the-price",
+    "domain": "kpax.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2027-01-01T22:15:00Z",
+    "countries": [
+     "US",
+     "CA"
+    ],
+    "sectors": [],
+    "severity": "media"
+   },
+   {
+    "id": "auto back canada present scaled tariff trump year",
+    "type": "arancel",
+    "title": "Trump New Year Present to Canada Is a Scaled - Back Auto Tariff Hike",
+    "url": "https://redstate.com/wardclark/2027/01/01/trump-gives-canada-a-35-percent-new-years-present-instead-of-a-50-percent-one-n2211133",
+    "domain": "redstate.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2027-01-01T21:15:00Z",
+    "countries": [
+     "US",
+     "CA"
+    ],
+    "sectors": [],
+    "severity": "alta"
+   },
+   {
+    "id": "africa benefits ends preferential rwanda south trade trump",
+    "type": "arancel",
+    "title": "Trump ends preferential trade benefits for South Africa , Rwanda",
+    "url": "https://signalscv.com/2027/01/trump-ends-preferential-trade-benefits-for-south-africa-rwanda/",
+    "domain": "signalscv.com",
+    "lang": "en",
+    "sourceCountry": "United States",
+    "at": "2027-01-01T21:15:00Z",
+    "countries": [
+     "US"
+    ],
+    "sectors": [],
+    "severity": "baja"
+   },
    {
     "id": "amenaza arancel automoviles canada contra represalias trump",
     "type": "regulacion",
@@ -415,22 +682,6 @@
     "severity": "alta"
    },
    {
-    "id": "autos boosts canada from from latest tariff trump",
-    "type": "geo",
-    "title": "Trump boosts tariff on autos from Canada to 35 % from 25 % in latest protectionist move",
-    "url": "https://isp.netscape.com:443/pf/story/0001/20270101/19cc3ebc5afa68049d39ff267957380b",
-    "domain": "isp.netscape.com",
-    "lang": "en",
-    "sourceCountry": "United States",
-    "at": "2027-01-01T04:30:00Z",
-    "countries": [
-     "US",
-     "CA"
-    ],
-    "sectors": [],
-    "severity": "media"
-   },
-   {
     "id": "aranceles aumento autopartes desde estados importados unidos vehiculos",
     "type": "regulacion",
     "title": "Estados Unidos aumentó al 35 % los aranceles a los vehículos y las autopartes importados desde Canadá",
@@ -445,22 +696,6 @@
     ],
     "sectors": [],
     "severity": "media"
-   },
-   {
-    "id": "autos canadian intensifying raises tariff trade",
-    "type": "geo",
-    "title": "US raises tariff on Canadian autos , intensifying trade war",
-    "url": "https://dunyanews.tv/en/World/991295-us-raises-tariff-on-canadian-autos-intensifying-trade-war",
-    "domain": "dunyanews.tv",
-    "lang": "en",
-    "sourceCountry": "Pakistan",
-    "at": "2027-01-01T04:00:00Z",
-    "countries": [
-     "US",
-     "CA"
-    ],
-    "sectors": [],
-    "severity": "alta"
    },
    {
     "id": "aranceles automotriz carney golpearan industria",
@@ -3033,15 +3268,15 @@
    }
   ],
   "partialErrors": [
-   "arancel/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "arancel/spanish: fetch failed",
+   "arancel/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "sancion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "logistica/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "regulacion/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "divisa/spanish: fetch failed",
+   "sancion/spanish: fetch failed",
+   "logistica/english: fetch failed",
+   "logistica/spanish: fetch failed",
+   "regulacion/english: fetch failed",
+   "regulacion/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
    "geo/english: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the",
-   "geo/spanish: fetch failed"
+   "geo/spanish: HTTP 429: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the"
   ]
  }
 }
